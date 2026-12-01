@@ -1,0 +1,18 @@
+{
+  "id": "1e6050b1-631b-4348-8087-aec05e2fe7a9",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q24a_connaissezvous_la_notion_de_consentement_sexuel",
+  "label": "Q24a. Connaissez-vous la notion de consentement sexuel ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "d87184dd-fc25-4ec7-9fda-b30d4290e952",
+  "tags": []
+}

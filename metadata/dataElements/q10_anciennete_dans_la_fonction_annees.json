@@ -1,0 +1,18 @@
+{
+  "id": "f29ea731-57eb-4ecc-a7c3-f950c123a9bf",
+  "dataType": "int",
+  "organisation": "Shellit",
+  "name": "q10_anciennete_dans_la_fonction_annees",
+  "label": "Q10. Ancienneté dans la fonction (années)",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

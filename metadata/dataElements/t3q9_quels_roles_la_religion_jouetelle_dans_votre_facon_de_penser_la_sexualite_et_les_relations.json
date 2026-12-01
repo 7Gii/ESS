@@ -1,0 +1,18 @@
+{
+  "id": "15c57467-ec8e-498f-b685-78344bd3687f",
+  "dataType": "comment",
+  "organisation": "Shellit",
+  "name": "t3q9_quels_roles_la_religion_jouetelle_dans_votre_facon_de_penser_la_sexualite_et_les_relations",
+  "label": "T3-Q9. Quels rôles la religion joue-t-elle dans votre façon de penser la sexualité et les relations ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

@@ -1,0 +1,18 @@
+{
+  "id": "77f37828-2d7c-4dc7-babe-974f3a7d0c9a",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q31_qui_est_responsable_de_la_contraception_dans_un_couple",
+  "label": "Q31. Qui est responsable de la contraception dans un couple ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "3c8c6e1d-376b-473f-b581-0f27417a7320",
+  "tags": []
+}

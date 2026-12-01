@@ -1,0 +1,18 @@
+{
+  "id": "2363c6f4-61ed-460e-9651-ed7f72e80689",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "g2_apres_avoir_recu_de_less_jutilise_plus_systematiquement_le_preservatif",
+  "label": "G2. Après avoir reçu de l'ESS, j'utilise plus systématiquement le préservatif",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "222a3f78-f8e3-4fd9-970e-469a2c123e46",
+  "tags": []
+}

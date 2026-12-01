@@ -1,0 +1,18 @@
+{
+  "id": "e6700331-c0c6-4326-8e70-ae1be50b9ac5",
+  "dataType": "comment",
+  "organisation": "Shellit",
+  "name": "t5q15_en_quoi_les_reseaux_sociaux_changentils_la_facon_de_penser_les_relations_et_la_sexualite",
+  "label": "T5-Q15. En quoi les réseaux sociaux changent-ils la façon de penser les relations et la sexualité ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

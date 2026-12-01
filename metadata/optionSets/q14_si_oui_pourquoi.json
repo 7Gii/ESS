@@ -1,0 +1,49 @@
+{
+  "id": "bb948baa-503d-48e0-b65c-93c20fa416c5",
+  "name": "q14_si_oui_pourquoi",
+  "label": "Q14. Si oui, pourquoi ?",
+  "options": [
+    {
+      "id": "190fe0d0-8252-401b-a06a-77561a3b5950",
+      "name": "Critique, menace ou restriction de la direction de l'école",
+      "value": "critique_menace_ou_restriction_de_la_direction_de_lecole",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "f2d77be9-2db4-4504-ac79-f007310b288e",
+      "name": "Critique, menace ou restriction des enseignants",
+      "value": "critique_menace_ou_restriction_des_enseignants",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "5671fd96-d438-46f6-bfc3-050dee22e2da",
+      "name": "Critique, menace ou restriction des parents",
+      "value": "critique_menace_ou_restriction_des_parents",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "465b414a-a610-436b-be95-abdb22ff10c2",
+      "name": "Manque de soutien de l'auteur de la grossesse",
+      "value": "manque_de_soutien_de_lauteur_de_la_grossesse",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "abdbd290-36d5-436b-a715-86a9b003797b",
+      "name": "Problème de santé personnelle",
+      "value": "probleme_de_sante_personnelle",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "c91597b3-246d-47f1-95b5-593f7d93d280",
+      "name": "Autre",
+      "value": "autre",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

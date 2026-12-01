@@ -1,0 +1,18 @@
+{
+  "id": "46870648-2807-4a2b-a52e-50ff5291e28b",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q47_aborder_la_sexualite_a_lecole_risquetil_dinciter_les_eleves_a_avoir_des_rapports_sexuels_plus_tot",
+  "label": "Q47. Aborder la sexualité à l'école risque-t-il d'inciter les élèves à avoir des rapports sexuels plus tôt ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "be53a584-3a30-4f6a-bf40-987fe7c81991",
+  "tags": []
+}

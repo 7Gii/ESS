@@ -1,0 +1,18 @@
+{
+  "id": "a302fb6f-645d-4592-ac54-a064b4461d97",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q23b_avezvous_le_sentiment_davoir_ete_punie_en_raison_de_votre_refus_detre_harcelee_sexuellement",
+  "label": "Q23b. Avez-vous le sentiment d'avoir été puni(e) en raison de votre refus d'être harcelé(e) sexuellement ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "0df847b4-39f8-4ca6-9bfc-a9fb36de503e",
+  "tags": []
+}

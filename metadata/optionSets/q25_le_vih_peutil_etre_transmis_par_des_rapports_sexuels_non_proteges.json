@@ -1,0 +1,28 @@
+{
+  "id": "9a424a36-d3d8-4fc7-a65f-a006cfe1b424",
+  "name": "q25_le_vih_peutil_etre_transmis_par_des_rapports_sexuels_non_proteges",
+  "label": "Q25. Le VIH peut-il être transmis par des rapports sexuels non protégés ?",
+  "options": [
+    {
+      "id": "dbeea3ae-e5a7-4945-818f-f5f4355746b1",
+      "name": "Oui",
+      "value": "oui",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "77a4f7be-e1ed-4408-b097-73fa81ff57ec",
+      "name": "Non",
+      "value": "non",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "f734b87c-3dab-44b4-b8f7-61f34045a92e",
+      "name": "Ne sais pas",
+      "value": "ne_sais_pas",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

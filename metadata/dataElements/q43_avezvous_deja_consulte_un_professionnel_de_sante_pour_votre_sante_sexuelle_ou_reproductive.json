@@ -1,0 +1,18 @@
+{
+  "id": "8e53324c-77f5-4016-8aa8-d18afc02245b",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q43_avezvous_deja_consulte_un_professionnel_de_sante_pour_votre_sante_sexuelle_ou_reproductive",
+  "label": "Q43. Avez-vous déjà consulté un professionnel de santé pour votre santé sexuelle ou reproductive ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "a990f4cd-75c3-4a04-8732-e8e25d84f090",
+  "tags": []
+}

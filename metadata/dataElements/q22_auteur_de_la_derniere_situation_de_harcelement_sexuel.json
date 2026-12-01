@@ -1,0 +1,18 @@
+{
+  "id": "e88e983e-4413-4664-9e9e-18501005b298",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q22_auteur_de_la_derniere_situation_de_harcelement_sexuel",
+  "label": "Q22. Auteur de la dernière situation de harcèlement sexuel",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "ec15ae38-ef02-4965-83fa-8aaa75a32b0a",
+  "tags": []
+}

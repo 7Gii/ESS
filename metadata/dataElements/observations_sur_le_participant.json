@@ -1,0 +1,18 @@
+{
+  "id": "a99faf36-114a-4572-b3fb-456163261e1b",
+  "dataType": "comment",
+  "organisation": "Shellit",
+  "name": "observations_sur_le_participant",
+  "label": "Observations sur le participant",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

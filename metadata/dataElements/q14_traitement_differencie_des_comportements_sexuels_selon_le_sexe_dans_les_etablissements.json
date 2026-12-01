@@ -1,0 +1,18 @@
+{
+  "id": "ee6b8862-086a-4961-b1d5-7b4608d41909",
+  "dataType": "comment",
+  "organisation": "Shellit",
+  "name": "q14_traitement_differencie_des_comportements_sexuels_selon_le_sexe_dans_les_etablissements",
+  "label": "Q14. Traitement différencié des comportements sexuels selon le sexe dans les établissements",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

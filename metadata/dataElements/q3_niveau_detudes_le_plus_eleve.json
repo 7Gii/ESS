@@ -1,0 +1,18 @@
+{
+  "id": "d365f0a5-633e-4808-b29b-96f3b0e19381",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q3_niveau_detudes_le_plus_eleve",
+  "label": "Q3. Niveau d'études le plus élevé",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "11da550b-1518-4c3a-908a-434526a82248",
+  "tags": []
+}

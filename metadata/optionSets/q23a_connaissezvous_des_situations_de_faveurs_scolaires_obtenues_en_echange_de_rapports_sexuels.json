@@ -1,0 +1,35 @@
+{
+  "id": "9c8d75a5-b484-48bb-b18c-e9972ef94bc2",
+  "name": "q23a_connaissezvous_des_situations_de_faveurs_scolaires_obtenues_en_echange_de_rapports_sexuels",
+  "label": "Q23a. Connaissez-vous des situations de faveurs scolaires obtenues en échange de rapports sexuels ?",
+  "options": [
+    {
+      "id": "9496df5f-79cf-40f4-b46c-4965c3b0d841",
+      "name": "Oui, c'est courant dans mon établissement",
+      "value": "oui_cest_courant_dans_mon_etablissement",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "79199e81-11bf-4b82-8edc-db9a839cd968",
+      "name": "Oui, c'est arrivé mais rarement",
+      "value": "oui_cest_arrive_mais_rarement",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "1474c69e-ccbf-435a-94a0-39ebd46fa133",
+      "name": "Non, jamais entendu parler",
+      "value": "non_jamais_entendu_parler",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "1764e0ff-7447-4372-8d9a-4a3079fce9ea",
+      "name": "Je ne sais pas",
+      "value": "je_ne_sais_pas",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

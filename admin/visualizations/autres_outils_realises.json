@@ -1,0 +1,51 @@
+{
+  "id": "406a8f15-f108-4736-9da9-13d354536ffd",
+  "name": "autres_outils_realises",
+  "version": 1,
+  "title": "Autres outils réalisés",
+  "description": "Nombre de rapports enregistrés pour chacun des autres outils de collecte",
+  "publicAccess": "VIEW",
+  "type": "COLUMN",
+  "definition": {
+    "data": [
+      {
+        "id": "questionnaire_enseignant",
+        "kind": "SUBMISSIONS",
+        "label": "Questionnaires enseignants",
+        "formId": "59c163e9-f99e-4bc7-a2b4-8024a3f9af66"
+      },
+      {
+        "id": "entretien_personne_ressource",
+        "kind": "SUBMISSIONS",
+        "label": "Entretiens personnes ressources",
+        "formId": "795b42a8-148a-48ae-829e-59ebb2dd0354"
+      },
+      {
+        "id": "entretien_individuel_eleve",
+        "kind": "SUBMISSIONS",
+        "label": "Entretiens individuels élèves",
+        "formId": "313fb96d-12bf-4287-989b-ab533e7cbc9e"
+      },
+      {
+        "id": "focus_group",
+        "kind": "SUBMISSIONS",
+        "label": "Focus groups",
+        "formId": "3eb176d2-908b-4252-8243-2b273b9ea3eb"
+      }
+    ],
+    "layout": {
+      "rows": [
+        "dx"
+      ],
+      "columns": []
+    },
+    "period": {
+      "type": "COLLECTION",
+      "relative": "THIS_COLLECTION"
+    },
+    "orgUnit": {
+      "units": [],
+      "userUnit": true
+    }
+  }
+}

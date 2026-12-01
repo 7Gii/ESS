@@ -1,0 +1,84 @@
+{
+  "id": "c5321fed-2b29-466e-bf9a-50942c5df72d",
+  "name": "q19_obstacles_majeurs_a_la_mise_en_uvre_de_less_3_maximum",
+  "label": "Q19. Obstacles majeurs à la mise en œuvre de l'ESS (3 maximum)",
+  "options": [
+    {
+      "id": "5ea38bf4-10ae-4117-a04d-346a27af1b58",
+      "name": "Insuffisance de la formation des enseignants",
+      "value": "insuffisance_de_la_formation_des_enseignants",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "499d1634-9f00-4113-a153-d3c22934d674",
+      "name": "Absence de supports pédagogiques adaptés au contexte béninois",
+      "value": "absence_de_supports_pedagogiques_adaptes_au_contexte_beninois",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "5a36a3a4-911d-4b48-b2ca-4a733bc5f659",
+      "name": "Pression des parents d'élèves opposés à l'ESS",
+      "value": "pression_des_parents_deleves_opposes_a_less",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "5e2948e1-fda3-4734-bcd3-7db420a7f435",
+      "name": "Réticences de la direction de l'établissement",
+      "value": "reticences_de_la_direction_de_letablissement",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "c4805bcd-f406-4ed3-87d6-818ec545fa42",
+      "name": "Normes religieuses (islam, christianisme, vodoun)",
+      "value": "normes_religieuses_islam_christianisme_vodoun",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "829d3390-a5c5-4b53-9fe8-81a252e37d35",
+      "name": "Normes culturelles locales sur la pudeur et la sexualité",
+      "value": "normes_culturelles_locales_sur_la_pudeur_et_la_sexualite",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "4e990249-b8e0-4a96-bcc7-4a30f931492d",
+      "name": "Surcharge horaire / manque de temps",
+      "value": "surcharge_horaire_manque_de_temps",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "2cdd15fc-c369-457d-85fe-fe1172032968",
+      "name": "Absence de politique institutionnelle claire du MESTFP",
+      "value": "absence_de_politique_institutionnelle_claire_du_mestfp",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "9bfe9f0f-4b44-49b4-a5ca-aaa39e4b1f20",
+      "name": "Crainte d'être jugé(e) par les collègues",
+      "value": "crainte_detre_jugee_par_les_collegues",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "ce0609aa-cb7b-48a3-a4de-3d8fc94f4149",
+      "name": "Manque de coordination entre les disciplines",
+      "value": "manque_de_coordination_entre_les_disciplines",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "8384bd95-fb5c-45b8-a725-5061a440517e",
+      "name": "Autre",
+      "value": "autre",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

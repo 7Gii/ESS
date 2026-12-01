@@ -1,0 +1,42 @@
+{
+  "id": "a990f4cd-75c3-4a04-8732-e8e25d84f090",
+  "name": "q43_avezvous_deja_consulte_un_professionnel_de_sante_pour_votre_sante_sexuelle_ou_reproductive",
+  "label": "Q43. Avez-vous déjà consulté un professionnel de santé pour votre santé sexuelle ou reproductive ?",
+  "options": [
+    {
+      "id": "9f880e63-44c6-47ba-b475-b7b2e8e69b42",
+      "name": "Oui",
+      "value": "oui",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "76d18345-a155-4bf0-869f-61ce97b10c16",
+      "name": "Non, par manque d'information sur où aller",
+      "value": "non_par_manque_dinformation_sur_ou_aller",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "54bff20f-1659-44fa-a1c4-fdb452250f45",
+      "name": "Non, par honte ou peur du jugement",
+      "value": "non_par_honte_ou_peur_du_jugement",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "d515f0d0-3ced-46d9-8e37-11a9244712cf",
+      "name": "Non, pour des raisons financières",
+      "value": "non_pour_des_raisons_financieres",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "75b79c5e-906b-45a7-bfb2-789287621bfe",
+      "name": "Non, pour une autre raison",
+      "value": "non_pour_une_autre_raison",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

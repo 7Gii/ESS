@@ -1,0 +1,18 @@
+{
+  "id": "ebc4c226-a2dc-4d67-ad03-6681b5bdce0f",
+  "dataType": "comment",
+  "organisation": "Shellit",
+  "name": "theme_5_le_numerique_comme_espace_dinformation",
+  "label": "Thème 5 — Le numérique comme espace d'information",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

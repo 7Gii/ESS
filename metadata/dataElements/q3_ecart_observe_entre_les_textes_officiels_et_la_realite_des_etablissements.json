@@ -1,0 +1,18 @@
+{
+  "id": "bebdf152-a389-4d1f-8727-afa2a830874c",
+  "dataType": "comment",
+  "organisation": "Shellit",
+  "name": "q3_ecart_observe_entre_les_textes_officiels_et_la_realite_des_etablissements",
+  "label": "Q3. Écart observé entre les textes officiels et la réalité des établissements",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

@@ -1,0 +1,18 @@
+{
+  "id": "33107583-8da4-44ef-afec-7461d7a1f938",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q7_nombre_dannees_dexperience_dans_lenseignement_secondaire",
+  "label": "Q7. Nombre d'années d'expérience dans l'enseignement secondaire",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "0da0857c-a7e7-4710-9d06-1451a8ef3326",
+  "tags": []
+}

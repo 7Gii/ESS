@@ -1,0 +1,35 @@
+{
+  "id": "00bbc459-8c25-4243-b548-0d29ee9f2388",
+  "name": "type_etablissement",
+  "label": "Type d'établissement",
+  "options": [
+    {
+      "id": "611e383e-4992-46d3-bcb7-bc24f4f18d8c",
+      "name": "Public",
+      "value": "public",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "d84c8310-fcb7-46c7-8a0f-d9a20cc1237a",
+      "name": "Privé laïc",
+      "value": "prive_laic",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "bcb76538-9e07-482c-a698-8c344e1d5dbd",
+      "name": "Privé confessionnel (chrétien)",
+      "value": "prive_chretien",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "ab727d43-7223-429a-aea9-2fcb3f38df30",
+      "name": "Privé confessionnel (islamique)",
+      "value": "prive_islamique",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

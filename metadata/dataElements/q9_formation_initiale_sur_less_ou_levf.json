@@ -1,0 +1,18 @@
+{
+  "id": "62ed2424-9f0d-4a42-8c93-e815530bbd8c",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q9_formation_initiale_sur_less_ou_levf",
+  "label": "Q9. Formation initiale sur l'ESS ou l'EVF",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "e860c0e3-f081-494f-969b-7bf29723d3f9",
+  "tags": []
+}

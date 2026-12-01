@@ -1,0 +1,18 @@
+{
+  "id": "e33a13a0-b6c3-43be-a000-b0a653750723",
+  "dataType": "comment",
+  "organisation": "Shellit",
+  "name": "t5q14_contenus_choquants_ou_troublants_rencontres_et_a_qui_en_avoir_parle",
+  "label": "T5-Q14. Contenus choquants ou troublants rencontrés, et à qui en avoir parlé",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

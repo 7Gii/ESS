@@ -1,0 +1,70 @@
+{
+  "id": "cf4812e8-f499-48a6-884c-b6220e6b2459",
+  "name": "discipline_enseignee",
+  "label": "Discipline principale enseignée",
+  "options": [
+    {
+      "id": "c56aacac-7db5-4bc6-959b-a883a414ec7e",
+      "name": "Sciences de la Vie et de la Terre (SVT)",
+      "value": "svt",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "7de57009-b70e-430a-9263-90dc926196fa",
+      "name": "Économie Familiale et Sociale (EFS)",
+      "value": "efs",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "ecf818d9-4dd1-4b38-ad65-b523ff647ab6",
+      "name": "Français / Lettres",
+      "value": "francais",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "41903028-daca-455f-9fb2-ad9990f9dcc5",
+      "name": "Philosophie",
+      "value": "philosophie",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "c9e77d3e-f56c-4e92-a639-12294fecf161",
+      "name": "Sciences Physiques et Chimiques",
+      "value": "physique_chimie",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "e05108e0-a0ec-43bb-ae4a-463e753160b5",
+      "name": "Mathématiques",
+      "value": "mathematiques",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "fa4f89f3-7980-44b4-9198-59e083f8d4c9",
+      "name": "EPS",
+      "value": "eps",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "49cb5bca-49bc-477a-9a66-e0a09b84c0d8",
+      "name": "Histoire-géographie",
+      "value": "histoire_geo",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "f00085ff-7a81-4d74-802d-589861515b21",
+      "name": "Autre",
+      "value": "autre",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

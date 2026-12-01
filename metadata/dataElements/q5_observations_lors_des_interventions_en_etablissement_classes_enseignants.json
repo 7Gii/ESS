@@ -1,0 +1,18 @@
+{
+  "id": "70673edd-1b45-4580-a177-cee40e735616",
+  "dataType": "comment",
+  "organisation": "Shellit",
+  "name": "q5_observations_lors_des_interventions_en_etablissement_classes_enseignants",
+  "label": "Q5. Observations lors des interventions en établissement (classes, enseignants)",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

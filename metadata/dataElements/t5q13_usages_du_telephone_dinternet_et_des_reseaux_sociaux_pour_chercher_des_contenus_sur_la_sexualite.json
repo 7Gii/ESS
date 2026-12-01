@@ -1,0 +1,18 @@
+{
+  "id": "f69c38a2-39c3-402a-978b-ceaac8409e14",
+  "dataType": "comment",
+  "organisation": "Shellit",
+  "name": "t5q13_usages_du_telephone_dinternet_et_des_reseaux_sociaux_pour_chercher_des_contenus_sur_la_sexualite",
+  "label": "T5-Q13. Usages du téléphone, d'internet et des réseaux sociaux pour chercher des contenus sur la sexualité",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

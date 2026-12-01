@@ -1,0 +1,42 @@
+{
+  "id": "b3bd8591-09e7-4be0-9218-198b5d97ba6e",
+  "name": "q9_qualite_des_informations_sur_la_sexualite_recues_a_lecole",
+  "label": "Q9. Qualité des informations sur la sexualité reçues à l'école",
+  "options": [
+    {
+      "id": "9ab7d1bd-e346-49f3-b643-3c3bc0e772ff",
+      "name": "Très satisfaisante",
+      "value": "tres_satisfaisante",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "c54475e6-09ce-49a8-900e-8c8c78219bbd",
+      "name": "Satisfaisante",
+      "value": "satisfaisante",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "7994da4b-4ad9-4f05-98f2-3eb6bce64c3f",
+      "name": "Insuffisante",
+      "value": "insuffisante",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "70aab510-f7ce-46df-bcce-d68138bd286a",
+      "name": "Très insuffisante",
+      "value": "tres_insuffisante",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "3f17f848-ca93-4cde-90f4-06e702c411ad",
+      "name": "Je n'ai reçu aucune information à l'école sur ce sujet",
+      "value": "je_nai_recu_aucune_information_a_lecole_sur_ce_sujet",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "5d9015bb-bb7a-4ad2-b754-94f6ffb92e9d",
+  "name": "q6b_cette_annee_scolaire_un_enseignant_vous_atil_dispense_un_tel_cours",
+  "label": "Q6b. Cette année scolaire, un enseignant vous a-t-il dispensé un tel cours ?",
+  "options": [
+    {
+      "id": "3f584266-3b3d-489b-ab81-a89db3f4d6ad",
+      "name": "Oui, plusieurs fois",
+      "value": "oui_plusieurs_fois",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "8959af8a-33b0-47fa-8857-5ffacd178a4e",
+      "name": "Oui, une seule fois",
+      "value": "oui_une_seule_fois",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "25995ab3-a2aa-45fc-8eff-f552696905f5",
+      "name": "Non, jamais",
+      "value": "non_jamais",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "d77f0f4f-7743-4ddf-9b8a-145b51135db0",
+      "name": "Je ne me souviens pas",
+      "value": "je_ne_me_souviens_pas",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

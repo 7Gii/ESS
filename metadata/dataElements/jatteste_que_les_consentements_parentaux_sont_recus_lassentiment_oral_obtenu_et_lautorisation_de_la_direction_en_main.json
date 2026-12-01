@@ -1,0 +1,18 @@
+{
+  "id": "dca01141-50c7-4653-a04d-2527757a75be",
+  "dataType": "boolean",
+  "organisation": "Shellit",
+  "name": "jatteste_que_les_consentements_parentaux_sont_recus_lassentiment_oral_obtenu_et_lautorisation_de_la_direction_en_main",
+  "label": "J'atteste que les consentements parentaux sont reçus, l'assentiment oral obtenu et l'autorisation de la direction en main",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

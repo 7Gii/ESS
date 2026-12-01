@@ -1,0 +1,42 @@
+{
+  "id": "371cebb2-a6f0-4d31-9ee2-da4693d76bcc",
+  "name": "q14_frequence_anatomie_et_physiologie_de_la_reproduction",
+  "label": "Q14. Fréquence : anatomie et physiologie de la reproduction",
+  "options": [
+    {
+      "id": "81b55a29-3e1d-4413-95dd-afe0b48f48e8",
+      "name": "Jamais",
+      "value": "jamais",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "83a0bc7a-7968-4e80-891f-ad083b8abf13",
+      "name": "Rarement (1-2x/an)",
+      "value": "rarement_12xan",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "4e401b27-8f86-4be2-9364-5915c6e839fe",
+      "name": "Parfois (3-5x/an)",
+      "value": "parfois_35xan",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "e60a5331-a691-4672-b544-6383000fbb6c",
+      "name": "Souvent (>5x/an)",
+      "value": "souvent_5xan",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "4ca61be8-bc27-41e2-9ac6-0b654dca65e0",
+      "name": "Systématiquement",
+      "value": "systematiquement",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

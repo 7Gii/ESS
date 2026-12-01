@@ -1,0 +1,42 @@
+{
+  "id": "2f491364-b9b9-4521-a2ce-1a4435a45f1b",
+  "name": "q26_acceptabilite_generale_de_less_percue_dans_votre_environnement",
+  "label": "Q26. Acceptabilité générale de l'ESS perçue dans votre environnement",
+  "options": [
+    {
+      "id": "1e1199fb-9dee-4754-b059-68c7b3fd4558",
+      "name": "Très bien acceptée",
+      "value": "tres_bien_acceptee",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "34f2e7aa-449a-4f6e-a53d-321d4e448260",
+      "name": "Plutôt bien acceptée",
+      "value": "plutot_bien_acceptee",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "961ee74c-8824-4d93-a07a-2acbdf88ce02",
+      "name": "Plutôt mal acceptée",
+      "value": "plutot_mal_acceptee",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "a78426c2-687a-45c9-9f66-c0fb12428371",
+      "name": "Très mal acceptée",
+      "value": "tres_mal_acceptee",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "7bdc73eb-884f-4ce2-88f0-8531aef5a94d",
+      "name": "Variable selon les établissements / les acteurs",
+      "value": "variable_selon_les_etablissements_les_acteurs",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

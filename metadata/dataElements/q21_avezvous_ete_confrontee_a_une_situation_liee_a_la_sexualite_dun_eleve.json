@@ -1,0 +1,18 @@
+{
+  "id": "6f38dde3-f7e0-4564-a480-d3acfa9647a1",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q21_avezvous_ete_confrontee_a_une_situation_liee_a_la_sexualite_dun_eleve",
+  "label": "Q21. Avez-vous été confronté(e) à une situation liée à la sexualité d'un élève ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "be91ab1f-79f3-46da-a81d-01879d0bc2a4",
+  "tags": []
+}

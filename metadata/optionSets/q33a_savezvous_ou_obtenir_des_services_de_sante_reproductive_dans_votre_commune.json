@@ -1,0 +1,28 @@
+{
+  "id": "10521d46-7fce-4869-b75d-0c4a4a28cdcd",
+  "name": "q33a_savezvous_ou_obtenir_des_services_de_sante_reproductive_dans_votre_commune",
+  "label": "Q33a. Savez-vous où obtenir des services de santé reproductive dans votre commune ?",
+  "options": [
+    {
+      "id": "558511f4-a7c6-449d-b651-5672f0a4d509",
+      "name": "Oui, je connais au moins un endroit",
+      "value": "oui_je_connais_au_moins_un_endroit",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "81d5702d-5dab-48b3-a41e-01c926176054",
+      "name": "Non, je ne sais pas où aller",
+      "value": "non_je_ne_sais_pas_ou_aller",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "57f87bda-1bb9-4046-af5d-4b84f74644d8",
+      "name": "Je sais que des services existent mais je n'oserais pas y aller",
+      "value": "je_sais_que_des_services_existent_mais_je_noserais_pas_y_aller",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

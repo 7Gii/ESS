@@ -1,0 +1,18 @@
+{
+  "id": "39e23624-9d5c-4aa6-a069-c924808ba32e",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q35_a_quel_age_avezvous_eu_votre_premier_rapport_sexuel",
+  "label": "Q35. À quel âge avez-vous eu votre premier rapport sexuel ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "92efd32b-a83b-4e34-a3ff-c6587636604e",
+  "tags": []
+}

@@ -1,0 +1,56 @@
+{
+  "id": "ec15ae38-ef02-4965-83fa-8aaa75a32b0a",
+  "name": "q22_auteur_de_la_derniere_situation_de_harcelement_sexuel",
+  "label": "Q22. Auteur de la dernière situation de harcèlement sexuel",
+  "options": [
+    {
+      "id": "36ee421b-b980-476f-b9d3-88efcc244937",
+      "name": "Enseignant",
+      "value": "enseignant",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "3fdabdcc-ebbc-4e11-9d4d-925575301986",
+      "name": "Membre de l'administration",
+      "value": "membre_de_ladministration",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "7cb016d7-41d8-4168-b9e8-3932dd29ae2f",
+      "name": "Camarade",
+      "value": "camarade",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "10758ab5-d224-415f-8f73-24c68c9de5d1",
+      "name": "Parent",
+      "value": "parent",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "1f30d3f7-d49f-4492-87e8-9e3d1c4e4527",
+      "name": "Répétiteur",
+      "value": "repetiteur",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "11128b87-af6a-4584-88ae-abe55e37a642",
+      "name": "Autres",
+      "value": "autres",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "304ddd87-a41d-471d-957b-64ebfdecea7d",
+      "name": "Sans objet — je n'ai pas vécu cette situation",
+      "value": "sans_objet_je_nai_pas_vecu_cette_situation",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

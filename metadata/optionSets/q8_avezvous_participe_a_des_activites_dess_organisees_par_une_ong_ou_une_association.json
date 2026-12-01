@@ -1,0 +1,28 @@
+{
+  "id": "dfc2240d-172e-41a9-8367-851db510260d",
+  "name": "q8_avezvous_participe_a_des_activites_dess_organisees_par_une_ong_ou_une_association",
+  "label": "Q8. Avez-vous participé à des activités d'ESS organisées par une ONG ou une association ?",
+  "options": [
+    {
+      "id": "fc0006b1-acbf-4469-b2c2-62e147ddb7c3",
+      "name": "Oui, au sein de l'établissement",
+      "value": "oui_au_sein_de_letablissement",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "c9ab59e1-b18f-42a6-8a29-3c6d43765965",
+      "name": "Oui, en dehors de l'établissement",
+      "value": "oui_en_dehors_de_letablissement",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "490ce71c-0eae-46a8-91d9-51ad1d54e864",
+      "name": "Non",
+      "value": "non",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

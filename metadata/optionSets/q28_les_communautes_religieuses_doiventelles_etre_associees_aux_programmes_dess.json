@@ -1,0 +1,35 @@
+{
+  "id": "a25f7ed5-f880-4928-8dd8-ccba0bc9e98b",
+  "name": "q28_les_communautes_religieuses_doiventelles_etre_associees_aux_programmes_dess",
+  "label": "Q28. Les communautés religieuses doivent-elles être associées aux programmes d'ESS ?",
+  "options": [
+    {
+      "id": "a76ddf9a-f820-4d13-94c8-184d12a0011b",
+      "name": "Oui, absolument",
+      "value": "oui_absolument",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "4f0a5514-06a2-4c4a-8f43-e5932be015c3",
+      "name": "Oui, dans une certaine mesure",
+      "value": "oui_dans_une_certaine_mesure",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "a8978d56-886d-405a-a575-d2efc715955e",
+      "name": "Non",
+      "value": "non",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "4f933b14-3a88-4d67-8183-095f9f3138aa",
+      "name": "Sans opinion",
+      "value": "sans_opinion",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "86d96365-595a-4f08-afc0-893815c65ef3",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q5_appartenance_religieuse_principale",
+  "label": "Q5. Appartenance religieuse principale",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "c3f48f79-e3de-4c2d-be56-b2772410f52c",
+  "tags": []
+}

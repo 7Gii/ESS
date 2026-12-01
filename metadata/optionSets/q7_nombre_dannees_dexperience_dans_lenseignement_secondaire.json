@@ -1,0 +1,35 @@
+{
+  "id": "0da0857c-a7e7-4710-9d06-1451a8ef3326",
+  "name": "q7_nombre_dannees_dexperience_dans_lenseignement_secondaire",
+  "label": "Q7. Nombre d'années d'expérience dans l'enseignement secondaire",
+  "options": [
+    {
+      "id": "c53a2f73-25b2-49dc-8b7b-46f1666dafd4",
+      "name": "Moins de 5 ans",
+      "value": "moins_de_5_ans",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "20badff4-3821-4016-8241-721cc69cdf96",
+      "name": "5–9 ans",
+      "value": "59_ans",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "af785b6b-c42c-4547-b07a-265fbc1c8fd2",
+      "name": "10–19 ans",
+      "value": "1019_ans",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "49ac6256-96f7-4ecc-b948-03d741e96cc5",
+      "name": "20 ans ou plus",
+      "value": "20_ans_ou_plus",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

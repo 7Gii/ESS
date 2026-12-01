@@ -1,0 +1,18 @@
+{
+  "id": "f685a661-1ae2-4a2a-9efd-42abf4f9d542",
+  "dataType": "string",
+  "organisation": "Shellit",
+  "name": "q08_religion",
+  "label": "Q08. Religion",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

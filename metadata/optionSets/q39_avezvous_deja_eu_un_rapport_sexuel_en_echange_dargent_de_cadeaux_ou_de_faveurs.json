@@ -1,0 +1,35 @@
+{
+  "id": "e6c8d9a8-74a7-45aa-961e-4db4c1d81ec7",
+  "name": "q39_avezvous_deja_eu_un_rapport_sexuel_en_echange_dargent_de_cadeaux_ou_de_faveurs",
+  "label": "Q39. Avez-vous déjà eu un rapport sexuel en échange d'argent, de cadeaux ou de faveurs ?",
+  "options": [
+    {
+      "id": "638cd551-431c-4b28-8d23-2dfff87338fd",
+      "name": "Oui, j'ai reçu quelque chose en échange",
+      "value": "oui_jai_recu_quelque_chose_en_echange",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "8c1d86e3-8f57-4e75-92e2-cccbd8edab77",
+      "name": "Oui, j'ai donné quelque chose en échange",
+      "value": "oui_jai_donne_quelque_chose_en_echange",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "c50a835b-985b-4957-9519-f4a9740e5117",
+      "name": "Non",
+      "value": "non",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "27850eee-3246-46ee-9d25-00e23dc9e076",
+      "name": "Préfère ne pas répondre",
+      "value": "prefere_ne_pas_repondre",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

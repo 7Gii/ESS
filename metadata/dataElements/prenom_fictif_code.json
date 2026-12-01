@@ -1,0 +1,18 @@
+{
+  "id": "ee961382-b302-4669-8475-e37222301559",
+  "dataType": "string",
+  "organisation": "Shellit",
+  "name": "prenom_fictif_code",
+  "label": "Prénom fictif / code",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

@@ -1,0 +1,18 @@
+{
+  "id": "6b21c66d-5295-45c8-a55c-4fd08f501810",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q25_le_vih_peutil_etre_transmis_par_des_rapports_sexuels_non_proteges",
+  "label": "Q25. Le VIH peut-il être transmis par des rapports sexuels non protégés ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "9a424a36-d3d8-4fc7-a65f-a006cfe1b424",
+  "tags": []
+}

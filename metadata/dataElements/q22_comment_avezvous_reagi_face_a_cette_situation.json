@@ -1,0 +1,18 @@
+{
+  "id": "7f5e0169-879d-41d7-a74b-a11fb63e1f26",
+  "dataType": "select_multiple",
+  "organisation": "Shellit",
+  "name": "q22_comment_avezvous_reagi_face_a_cette_situation",
+  "label": "Q22. Comment avez-vous réagi face à cette situation ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "d5e1edc7-be55-4a74-bb46-cc7235955476",
+  "tags": []
+}

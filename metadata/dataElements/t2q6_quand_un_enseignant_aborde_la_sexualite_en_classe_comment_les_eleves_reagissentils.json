@@ -1,0 +1,18 @@
+{
+  "id": "a5d3291a-18eb-412a-b517-1d1a64756cc3",
+  "dataType": "comment",
+  "organisation": "Shellit",
+  "name": "t2q6_quand_un_enseignant_aborde_la_sexualite_en_classe_comment_les_eleves_reagissentils",
+  "label": "T2-Q6. Quand un enseignant aborde la sexualité en classe, comment les élèves réagissent-ils ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

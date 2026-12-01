@@ -1,0 +1,18 @@
+{
+  "id": "3c7aadaf-7cb4-4f28-b253-9d7f47a0323b",
+  "dataType": "string",
+  "organisation": "Shellit",
+  "name": "responsabilite_dans_letablissement_le_cas_echeant",
+  "label": "Responsabilité dans l'établissement (le cas échéant)",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

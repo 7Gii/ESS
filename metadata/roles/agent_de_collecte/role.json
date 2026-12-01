@@ -1,0 +1,24 @@
+{
+  "id": "e5668ae4-bc54-42f5-9b0d-5d3d5eeb3632",
+  "name": "agent_de_collecte",
+  "label": "Agent de collecte",
+  "orgUnitLevelId": "3a8c224c-ea35-4afc-9095-8d863d130f59",
+  "permissions": [
+    "permission_view_tasks",
+    "permission_view_people",
+    "permission_view_reports",
+    "permission_view_indicators",
+    "permission_edit_report",
+    "permission_automatic_sync",
+    "permission_manual_sync",
+    "permission_deferred_collection",
+    "permission_create_ecole",
+    "permission_edit_ecole",
+    "permission_create_eleve",
+    "permission_edit_eleve",
+    "permission_create_personne_ressource_ecole",
+    "permission_edit_personne_ressource_ecole",
+    "permission_create_personne_ressource_ville",
+    "permission_edit_personne_ressource_ville"
+  ]
+}

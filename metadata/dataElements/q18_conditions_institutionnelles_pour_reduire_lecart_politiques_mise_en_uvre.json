@@ -1,0 +1,18 @@
+{
+  "id": "d5696d36-2a8f-4036-9193-e22e7264020b",
+  "dataType": "comment",
+  "organisation": "Shellit",
+  "name": "q18_conditions_institutionnelles_pour_reduire_lecart_politiques_mise_en_uvre",
+  "label": "Q18. Conditions institutionnelles pour réduire l'écart politiques / mise en œuvre",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

@@ -1,0 +1,35 @@
+{
+  "id": "e860c0e3-f081-494f-969b-7bf29723d3f9",
+  "name": "q9_formation_initiale_sur_less_ou_levf",
+  "label": "Q9. Formation initiale sur l'ESS ou l'EVF",
+  "options": [
+    {
+      "id": "246fe79f-b4ff-4675-9e21-9a0839d8f1dd",
+      "name": "Oui, une formation complète et approfondie",
+      "value": "oui_une_formation_complete_et_approfondie",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "9f9c0323-3308-4518-985d-60a859fb3e21",
+      "name": "Oui, mais seulement de manière superficielle / ponctuelle",
+      "value": "oui_mais_seulement_de_maniere_superficielle_ponctuelle",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "6054b5b1-8619-48d1-ae46-8940bbe8008a",
+      "name": "Non, aucune formation sur ce thème",
+      "value": "non_aucune_formation_sur_ce_theme",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "f7135928-2987-49f4-bdeb-cef132e0f079",
+      "name": "Je ne me souviens pas",
+      "value": "je_ne_me_souviens_pas",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

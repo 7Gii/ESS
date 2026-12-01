@@ -1,0 +1,18 @@
+{
+  "id": "a4e03266-00d4-44aa-a090-cfd9e73296c2",
+  "dataType": "string",
+  "organisation": "Shellit",
+  "name": "code_de_lobservateurtrice",
+  "label": "Code de l'observateur(trice)",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

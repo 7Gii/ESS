@@ -1,0 +1,18 @@
+{
+  "id": "7a6124b6-0dec-4db3-8cc2-86efded509b9",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "sexe_du_groupe",
+  "label": "Sexe du groupe",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "e78b4e28-b257-47e9-be76-841bd8c04346",
+  "tags": []
+}

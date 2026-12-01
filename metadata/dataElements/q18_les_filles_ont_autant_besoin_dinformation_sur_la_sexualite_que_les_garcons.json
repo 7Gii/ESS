@@ -1,0 +1,18 @@
+{
+  "id": "73ec7d3c-d8fe-465d-8992-75f7fdc9efc8",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q18_les_filles_ont_autant_besoin_dinformation_sur_la_sexualite_que_les_garcons",
+  "label": "Q18. Les filles ont autant besoin d'information sur la sexualité que les garçons",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "6b971a0b-ef5a-4759-900d-8f0437b2a1a6",
+  "tags": []
+}

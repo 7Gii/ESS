@@ -1,0 +1,18 @@
+{
+  "id": "f64af1d7-d9de-4eb3-b041-72facfecb041",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q40_avezvous_deja_subi_des_pressions_ou_contraintes_pour_un_rapport_sexuel_non_souhaite",
+  "label": "Q40. Avez-vous déjà subi des pressions ou contraintes pour un rapport sexuel non souhaité ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "de55ea02-03e3-4360-8308-0c98e562a4bc",
+  "tags": []
+}

@@ -1,0 +1,18 @@
+{
+  "id": "3955fd9c-3f57-4bc8-a555-a0261164f047",
+  "dataType": "date",
+  "organisation": "Shellit",
+  "name": "date_de_la_session",
+  "label": "Date de la session",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

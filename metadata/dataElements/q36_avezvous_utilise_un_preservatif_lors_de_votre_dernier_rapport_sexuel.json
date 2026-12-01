@@ -1,0 +1,18 @@
+{
+  "id": "343cf289-c670-4927-a71b-82f0f3f1ff96",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q36_avezvous_utilise_un_preservatif_lors_de_votre_dernier_rapport_sexuel",
+  "label": "Q36. Avez-vous utilisé un préservatif lors de votre dernier rapport sexuel ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "187f45e2-c729-4948-8e2d-c8181faf3bb1",
+  "tags": []
+}

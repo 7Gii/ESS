@@ -1,0 +1,35 @@
+{
+  "id": "46a6d871-b9e5-4f1e-86c2-e631f32a6453",
+  "name": "q19_avezvous_discute_de_sexualite_avec_vos_parents_ou_un_adulte_de_votre_famille",
+  "label": "Q19. Avez-vous discuté de sexualité avec vos parents ou un adulte de votre famille ?",
+  "options": [
+    {
+      "id": "a515bc23-50cb-4545-b71b-67d0f5e1d16f",
+      "name": "Oui, de façon ouverte et régulière",
+      "value": "oui_de_facon_ouverte_et_reguliere",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "3b676926-6c48-4225-8222-5f4de6d42afc",
+      "name": "Oui, mais de façon très rare et gênée",
+      "value": "oui_mais_de_facon_tres_rare_et_genee",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "af0f5228-0275-4f60-b698-d59aaf919651",
+      "name": "Non, ce sujet est un tabou absolu dans ma famille",
+      "value": "non_ce_sujet_est_un_tabou_absolu_dans_ma_famille",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "d6fa9add-4f56-4f5f-a493-3783429b7353",
+      "name": "Non, mais je l'aurais souhaité",
+      "value": "non_mais_je_laurais_souhaite",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

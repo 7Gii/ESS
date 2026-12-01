@@ -1,0 +1,49 @@
+{
+  "id": "23c99ee2-09d2-4ba0-9d4c-91bff9fd605f",
+  "name": "categorie_acteur",
+  "label": "Catégorie d'acteur",
+  "options": [
+    {
+      "id": "0ceb541f-87c2-469b-8778-82901acfcc8c",
+      "name": "Institutionnels (MESTFP, DEEB, DQIP, inspection)",
+      "value": "institutionnels",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "7d217130-4364-469d-a6a3-facf102fe623",
+      "name": "Santé publique (DNSP, PNSR, CSZ)",
+      "value": "sante_publique",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "a0b1feb8-3d82-44cc-b100-a687b5c7fcc8",
+      "name": "Organisations internationales (FNUAP, UNICEF, OMS)",
+      "value": "organisations_internationales",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "2f9712b7-ea46-453e-9e2d-a290d29900a4",
+      "name": "Société civile / ONG",
+      "value": "ong",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "ccc25f32-8631-4d51-bc4e-2022f34ce926",
+      "name": "Communautés religieuses",
+      "value": "communautes_religieuses",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "af95546c-7392-45c3-b739-d23d0beef9c3",
+      "name": "Associations de parents",
+      "value": "associations_parents",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

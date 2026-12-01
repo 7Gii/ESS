@@ -1,0 +1,18 @@
+{
+  "id": "e45a7c37-eb06-4975-b2d5-34d5ea626089",
+  "dataType": "comment",
+  "organisation": "Shellit",
+  "name": "notes_de_lobservateurtrice_dynamiques_de_groupe_nondits_verbatims",
+  "label": "Notes de l'observateur(trice) : dynamiques de groupe, non-dits, verbatims",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

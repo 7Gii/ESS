@@ -1,0 +1,18 @@
+{
+  "id": "93772dc4-33a7-4b99-b533-ddecbb728255",
+  "dataType": "int",
+  "organisation": "Shellit",
+  "name": "q10_nombre_approximatif_dheures_au_total",
+  "label": "Q10. Nombre approximatif d'heures au total",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

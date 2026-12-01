@@ -1,0 +1,18 @@
+{
+  "id": "021560ad-e908-467a-a434-eff0847eefc9",
+  "dataType": "audio",
+  "organisation": "Shellit",
+  "name": "enregistrement_audio_de_la_session",
+  "label": "Enregistrement audio de la session",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

@@ -1,0 +1,18 @@
+{
+  "id": "18674fd4-9bbc-4207-b3d0-43070104f2d5",
+  "dataType": "comment",
+  "organisation": "Shellit",
+  "name": "t4q10_si_vous_pouviez_decider_de_ce_qui_serait_enseigne_sur_la_sexualite_que_mettriezvous_en_priorite",
+  "label": "T4-Q10. Si vous pouviez décider de ce qui serait enseigné sur la sexualité, que mettriez-vous en priorité ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

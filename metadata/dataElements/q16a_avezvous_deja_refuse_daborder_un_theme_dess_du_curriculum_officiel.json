@@ -1,0 +1,18 @@
+{
+  "id": "fc8f7667-4a1d-4054-9763-2189cecd6839",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q16a_avezvous_deja_refuse_daborder_un_theme_dess_du_curriculum_officiel",
+  "label": "Q16a. Avez-vous déjà refusé d'aborder un thème d'ESS du curriculum officiel ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "55e6ee94-a7f0-4c1a-8717-7e3f2067aa9d",
+  "tags": []
+}

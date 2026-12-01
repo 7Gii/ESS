@@ -1,0 +1,42 @@
+{
+  "id": "6d2cd0a5-ea40-472e-82d4-491899054c81",
+  "name": "q12_comment_vos_enseignants_abordentils_les_questions_de_sexualite_en_classe",
+  "label": "Q12. Comment vos enseignants abordent-ils les questions de sexualité en classe ?",
+  "options": [
+    {
+      "id": "012c09e5-db9a-4bd8-b090-13ee0852ef34",
+      "name": "De façon ouverte et à l'aise",
+      "value": "de_facon_ouverte_et_a_laise",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "e54147dd-5f0b-4e6f-893a-8f4f8f95a624",
+      "name": "De façon rapide et gênée",
+      "value": "de_facon_rapide_et_genee",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "b695ae3a-721b-4931-85b8-5a2efb53378c",
+      "name": "En utilisant uniquement un vocabulaire médical très formel",
+      "value": "en_utilisant_uniquement_un_vocabulaire_medical_tres_formel",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "0bc18463-e5ef-4b10-a7bd-748d8b35b491",
+      "name": "En évitant le sujet ou en changeant de thème",
+      "value": "en_evitant_le_sujet_ou_en_changeant_de_theme",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "5ae8d304-b388-4241-a9ef-3cdc2eecb57f",
+      "name": "Je n'ai jamais observé un enseignant aborder ce sujet",
+      "value": "je_nai_jamais_observe_un_enseignant_aborder_ce_sujet",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

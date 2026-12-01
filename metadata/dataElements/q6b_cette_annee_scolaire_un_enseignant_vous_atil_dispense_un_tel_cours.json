@@ -1,0 +1,18 @@
+{
+  "id": "5d7dc8a6-0038-42af-8ac6-081dc815355a",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q6b_cette_annee_scolaire_un_enseignant_vous_atil_dispense_un_tel_cours",
+  "label": "Q6b. Cette année scolaire, un enseignant vous a-t-il dispensé un tel cours ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "5d9015bb-bb7a-4ad2-b754-94f6ffb92e9d",
+  "tags": []
+}

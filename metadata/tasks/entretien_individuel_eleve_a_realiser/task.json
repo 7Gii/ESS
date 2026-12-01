@@ -1,0 +1,27 @@
+{
+  "id": "d5e7e6f0-a07a-4c0a-ba22-ae8dcdc85da3",
+  "name": "entretien_individuel_eleve_a_realiser",
+  "title": "Entretien individuel élève à réaliser",
+  "icon": "entretien_individuel",
+  "description": [
+    "Relance : un entretien individuel a été annoncé à la fin du questionnaire élève mais n'a pas encore été enregistré."
+  ],
+  "appliesTo": "report",
+  "actionFormId": "313fb96d-12bf-4287-989b-ab533e7cbc9e",
+  "events": [
+    {
+      "id": "due",
+      "dueDays": 3,
+      "startDays": 3,
+      "endDays": 10
+    }
+  ],
+  "tags": [
+    "ess"
+  ],
+  "forms": [
+    "questionnaire_eleve"
+  ],
+  "prefill": "prefill",
+  "appliesIf": "appliesIf"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "0f986d01-e8aa-49c1-853f-4f3c74650d82",
+  "dataType": "comment",
+  "organisation": "Shellit",
+  "name": "t1q3_de_quoi_vos_parents_ou_votre_famille_vous_parlent_en_matiere_de_sexualite_comment_cela_se_passetil_a_la_maison",
+  "label": "T1-Q3. De quoi vos parents ou votre famille vous parlent en matière de sexualité ? Comment cela se passe-t-il à la maison ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

@@ -1,0 +1,18 @@
+{
+  "id": "f7e65f1d-510c-45e0-b17b-927202654e30",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q5c_habituellement_avec_qui_vivezvous_a_la_maison",
+  "label": "Q5c. Habituellement, avec qui vivez-vous à la maison ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "6736ebfc-d1cb-4b5a-8187-07e9d8b003f0",
+  "tags": []
+}

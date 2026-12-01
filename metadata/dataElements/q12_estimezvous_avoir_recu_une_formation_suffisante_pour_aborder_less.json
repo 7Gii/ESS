@@ -1,0 +1,18 @@
+{
+  "id": "23624c0d-19a0-4041-b1ed-4c56bf87c071",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q12_estimezvous_avoir_recu_une_formation_suffisante_pour_aborder_less",
+  "label": "Q12. Estimez-vous avoir reçu une formation suffisante pour aborder l'ESS ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "c2a8374a-da6e-4149-a89f-f900150e6fc3",
+  "tags": []
+}

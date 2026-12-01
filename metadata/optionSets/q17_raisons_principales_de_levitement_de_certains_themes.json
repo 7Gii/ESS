@@ -1,0 +1,70 @@
+{
+  "id": "3b1fd47a-3ffe-4860-a1c2-b1b38838e635",
+  "name": "q17_raisons_principales_de_levitement_de_certains_themes",
+  "label": "Q17. Raisons principales de l'évitement de certains thèmes",
+  "options": [
+    {
+      "id": "34276998-0c38-471c-855d-555a04f75ea1",
+      "name": "Je me sens mal à l'aise personnellement avec ce sujet",
+      "value": "je_me_sens_mal_a_laise_personnellement_avec_ce_sujet",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "2d823939-f8db-43cc-acac-1b25efc6b224",
+      "name": "Je manque de formation ou de connaissances sur le sujet",
+      "value": "je_manque_de_formation_ou_de_connaissances_sur_le_sujet",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "202cac52-12b6-408f-9845-d6a03eacd4c7",
+      "name": "Je crains les réactions négatives des élèves",
+      "value": "je_crains_les_reactions_negatives_des_eleves",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "8067e219-fde3-49f5-a255-43ca34321391",
+      "name": "Je crains les réactions négatives des parents d'élèves",
+      "value": "je_crains_les_reactions_negatives_des_parents_deleves",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "8ababaf2-c973-4511-88bf-0ee62063b5b3",
+      "name": "Je crains les réactions de la direction de l'établissement",
+      "value": "je_crains_les_reactions_de_la_direction_de_letablissement",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "77f2ed3c-def9-44ea-9b8d-c3d8d2f2b1ae",
+      "name": "Ce sujet est contraire à mes convictions religieuses ou culturelles",
+      "value": "ce_sujet_est_contraire_a_mes_convictions_religieuses_ou_culturelles",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "c6aa5ba3-1790-475c-b9e4-cd7a3b90a3b9",
+      "name": "Le temps pédagogique est insuffisant",
+      "value": "le_temps_pedagogique_est_insuffisant",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "c7a71186-f0d6-4ed4-acd1-bca8e6048ef5",
+      "name": "Il n'existe pas de supports pédagogiques adaptés",
+      "value": "il_nexiste_pas_de_supports_pedagogiques_adaptes",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "1ee05789-4e31-40ef-8694-b22daf30b41c",
+      "name": "Autre raison",
+      "value": "autre_raison",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

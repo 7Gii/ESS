@@ -1,0 +1,28 @@
+{
+  "id": "7b4e1bad-7c76-4360-a852-1b2f1281c5b9",
+  "name": "departements",
+  "label": "Départements du Sud-Bénin",
+  "options": [
+    {
+      "id": "6778b004-dfed-4a09-92d6-3c7296bb7995",
+      "name": "Littoral",
+      "value": "littoral",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "9dad7ffc-3542-453f-9242-a6d6edd54658",
+      "name": "Atlantique",
+      "value": "atlantique",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "fc8a9c4d-5bf2-462a-be29-9e5dab852059",
+      "name": "Ouémé",
+      "value": "oueme",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

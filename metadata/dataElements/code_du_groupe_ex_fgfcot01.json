@@ -1,0 +1,18 @@
+{
+  "id": "4bf0a8a0-61e7-46b0-a449-e3cea20dd3d0",
+  "dataType": "string",
+  "organisation": "Shellit",
+  "name": "code_du_groupe_ex_fgfcot01",
+  "label": "Code du groupe (ex. FG-F-COT-01)",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

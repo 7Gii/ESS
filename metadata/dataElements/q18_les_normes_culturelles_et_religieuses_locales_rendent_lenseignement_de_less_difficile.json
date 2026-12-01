@@ -1,0 +1,18 @@
+{
+  "id": "7ae8f2ac-fc94-4949-85aa-b4faab255aaa",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q18_les_normes_culturelles_et_religieuses_locales_rendent_lenseignement_de_less_difficile",
+  "label": "Q18. Les normes culturelles et religieuses locales rendent l'enseignement de l'ESS difficile",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "6b971a0b-ef5a-4759-900d-8f0437b2a1a6",
+  "tags": []
+}

@@ -1,0 +1,35 @@
+{
+  "id": "bd300a2b-97da-4ed1-b7b1-f4620b6e8545",
+  "name": "q45_souhaiteriezvous_recevoir_plus_dinformations_sur_la_sante_sexuelle_a_lecole",
+  "label": "Q45. Souhaiteriez-vous recevoir plus d'informations sur la santé sexuelle à l'école ?",
+  "options": [
+    {
+      "id": "b25a409e-ccfb-4138-820f-dcff50875a87",
+      "name": "Oui, beaucoup plus",
+      "value": "oui_beaucoup_plus",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "1ee8ef54-f34a-4327-9783-35a87f0eb356",
+      "name": "Oui, un peu plus",
+      "value": "oui_un_peu_plus",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "8fa238cf-4bbe-49f6-8bd1-ce68cbd331cb",
+      "name": "Non, j'en ai suffisamment",
+      "value": "non_jen_ai_suffisamment",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "a7c3bd23-8fa0-420d-8e09-fe418b535644",
+      "name": "Non, je ne souhaite pas ce type d'enseignement à l'école",
+      "value": "non_je_ne_souhaite_pas_ce_type_denseignement_a_lecole",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

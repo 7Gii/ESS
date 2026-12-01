@@ -1,0 +1,18 @@
+{
+  "id": "f2589b2f-6a6a-4bf5-b1f6-a7d665455402",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q18_parler_de_sexualite_en_classe_risque_dencourager_les_comportements_sexuels_precoces",
+  "label": "Q18. Parler de sexualité en classe risque d'encourager les comportements sexuels précoces",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "6b971a0b-ef5a-4759-900d-8f0437b2a1a6",
+  "tags": []
+}

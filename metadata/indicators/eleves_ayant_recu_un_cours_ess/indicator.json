@@ -1,0 +1,18 @@
+{
+  "id": "ee242381-5558-4bf5-a19f-ed1ffb9876e0",
+  "name": "eleves_ayant_recu_un_cours_ess",
+  "title": "Élèves ayant déjà reçu un cours d'ESS",
+  "icon": "graduation-cap",
+  "space": 2,
+  "view": "default",
+  "goalExpression": "",
+  "type": "percentage",
+  "displayExpression": "showIndicator",
+  "valueExpression": "calculateValue",
+  "description": [
+    "Part des questionnaires élèves où Q6a = Oui"
+  ],
+  "tags": [
+    "ess"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "3f012d6e-e09d-4228-96a0-c2759033bf89",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q25_le_vih_peutil_etre_transmis_par_les_poignees_de_main_accolades_toilettes_communes",
+  "label": "Q25. Le VIH peut-il être transmis par les poignées de main, accolades, toilettes communes ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "9a424a36-d3d8-4fc7-a65f-a006cfe1b424",
+  "tags": []
+}

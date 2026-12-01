@@ -1,0 +1,18 @@
+{
+  "id": "df58ed5e-af91-4cc5-a0f9-13cc27e80ade",
+  "dataType": "comment",
+  "organisation": "Shellit",
+  "name": "theme_3_normes_de_genre_et_pressions_sociales",
+  "label": "Thème 3 — Normes de genre et pressions sociales",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

@@ -1,0 +1,18 @@
+{
+  "id": "136c4fc1-7444-449e-8c10-a4550eb625a3",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q14a_avezvous_ete_exclue_ou_vu_une_camarade_exclue_de_lecole_en_raison_dune_grossesse",
+  "label": "Q14a. Avez-vous été exclu(e) ou vu un(e) camarade exclu(e) de l'école en raison d'une grossesse ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "6542b211-f32a-40ca-81f7-74e4b528b718",
+  "tags": []
+}

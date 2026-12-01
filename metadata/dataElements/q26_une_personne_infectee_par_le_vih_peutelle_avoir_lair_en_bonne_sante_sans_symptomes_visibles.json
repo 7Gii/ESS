@@ -1,0 +1,18 @@
+{
+  "id": "1fee1084-8319-4aff-856a-a64e177fcf00",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q26_une_personne_infectee_par_le_vih_peutelle_avoir_lair_en_bonne_sante_sans_symptomes_visibles",
+  "label": "Q26. Une personne infectée par le VIH peut-elle avoir l'air en bonne santé, sans symptômes visibles ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "19bc9ff6-32d7-4319-b67d-b4ace2e06e13",
+  "tags": []
+}

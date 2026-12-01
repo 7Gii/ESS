@@ -1,0 +1,42 @@
+{
+  "id": "d1027c85-43eb-4135-8031-8084ea1a3192",
+  "name": "q44a_lecole_estelle_un_endroit_approprie_pour_aborder_la_sexualite_et_la_sante_reproductive",
+  "label": "Q44a. L'école est-elle un endroit approprié pour aborder la sexualité et la santé reproductive ?",
+  "options": [
+    {
+      "id": "55c5f258-9f29-46a6-9555-8366d697a2e5",
+      "name": "Oui, absolument",
+      "value": "oui_absolument",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "05209d9e-84d3-4a81-8944-3092c3f943b3",
+      "name": "Oui, mais de façon limitée et encadrée",
+      "value": "oui_mais_de_facon_limitee_et_encadree",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "02d98f28-e89d-499e-b72e-d685382854d3",
+      "name": "Non, cela ne concerne pas l'école",
+      "value": "non_cela_ne_concerne_pas_lecole",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "17295df3-c322-4d0d-a70c-b800bebb9390",
+      "name": "Non, c'est contraire à mes valeurs religieuses ou culturelles",
+      "value": "non_cest_contraire_a_mes_valeurs_religieuses_ou_culturelles",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "85f34612-c363-46b5-801c-5989b90025ef",
+      "name": "Je ne sais pas",
+      "value": "je_ne_sais_pas",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

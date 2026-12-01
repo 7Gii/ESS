@@ -1,0 +1,42 @@
+{
+  "id": "9596b70c-255c-45c4-9eb2-63efe3590e41",
+  "name": "q16_frequence_de_consultation_dinternet_pour_des_informations_sur_la_sexualite",
+  "label": "Q16. Fréquence de consultation d'internet pour des informations sur la sexualité",
+  "options": [
+    {
+      "id": "a12e3b84-04cb-4f8d-bc8f-1c5f03424d96",
+      "name": "Tous les jours ou presque",
+      "value": "tous_les_jours_ou_presque",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "a59b5a87-073a-45fb-887b-40f4d0245bec",
+      "name": "Plusieurs fois par semaine",
+      "value": "plusieurs_fois_par_semaine",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "b36fc278-df87-4428-b781-37bb23d8eeb8",
+      "name": "Quelques fois par mois",
+      "value": "quelques_fois_par_mois",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "f8a75640-8c66-44da-8a7d-4f66a9265353",
+      "name": "Rarement",
+      "value": "rarement",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "e2ccd136-c164-45db-80d3-c07c2acdac2f",
+      "name": "Jamais",
+      "value": "jamais",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

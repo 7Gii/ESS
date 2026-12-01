@@ -1,0 +1,18 @@
+{
+  "id": "1f19fa11-1112-44e1-86cf-8e712fc88927",
+  "dataType": "select_multiple",
+  "organisation": "Shellit",
+  "name": "q46_sous_quelle_forme_prefereriezvous_recevoir_less_2_preferences",
+  "label": "Q46. Sous quelle forme préféreriez-vous recevoir l'ESS (2 préférences) ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "a612d61e-8db8-4b9d-89d0-14b09d49e5d2",
+  "tags": []
+}

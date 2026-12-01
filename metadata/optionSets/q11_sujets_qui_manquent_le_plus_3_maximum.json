@@ -1,0 +1,63 @@
+{
+  "id": "e0b83cb8-6dd0-403f-b604-a0cb65c69a52",
+  "name": "q11_sujets_qui_manquent_le_plus_3_maximum",
+  "label": "Q11. Sujets qui manquent le plus (3 maximum)",
+  "options": [
+    {
+      "id": "e0ca047e-1d70-4fc1-a722-3e625d773295",
+      "name": "Comment se protéger des violences sexuelles",
+      "value": "comment_se_proteger_des_violences_sexuelles",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "7217ab04-294c-4332-a8e7-271dcebcbe1e",
+      "name": "Comment négocier l'utilisation du préservatif",
+      "value": "comment_negocier_lutilisation_du_preservatif",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "e0c56952-294b-415e-8017-873b469f5294",
+      "name": "Droits et recours en cas d'abus",
+      "value": "droits_et_recours_en_cas_dabus",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "f44d39a4-058f-4d77-b48f-bd874c871492",
+      "name": "Contraception accessible aux jeunes",
+      "value": "contraception_accessible_aux_jeunes",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "18ad8924-eea1-4cdd-a088-a996d515a030",
+      "name": "Comment parler de sexualité avec un adulte de confiance",
+      "value": "comment_parler_de_sexualite_avec_un_adulte_de_confiance",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "b9b207a8-5c72-4e62-8ca2-839eeb01d82e",
+      "name": "Identité sexuelle et diversité",
+      "value": "identite_sexuelle_et_diversite",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "a95eb917-25aa-4a53-97db-a20477bc0e68",
+      "name": "Impact des réseaux sociaux sur la sexualité",
+      "value": "impact_des_reseaux_sociaux_sur_la_sexualite",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "3a6975d1-8e8e-484c-a681-0b144c5b0796",
+      "name": "Autre",
+      "value": "autre",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "62662c58-e7c6-4924-b2d1-8b495c87e6ad",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "g2_less_recue_ma_permis_de_mieux_connaitre_la_contraception",
+  "label": "G2. L'ESS reçue m'a permis de mieux connaître la contraception",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "222a3f78-f8e3-4fd9-970e-469a2c123e46",
+  "tags": []
+}

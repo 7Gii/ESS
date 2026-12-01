@@ -1,0 +1,18 @@
+{
+  "id": "61e6b5c8-ff41-4ce0-83f1-a5d0387924e2",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "d1_un_garcon_qui_a_plusieurs_petites_amies_est_admire_par_ses_camarades",
+  "label": "D1. Un garçon qui a plusieurs petites amies est admiré par ses camarades",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "ccc05781-3773-4e1a-ada6-a3abf80eeed4",
+  "tags": []
+}

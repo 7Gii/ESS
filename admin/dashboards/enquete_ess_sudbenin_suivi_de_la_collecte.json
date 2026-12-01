@@ -1,0 +1,74 @@
+{
+  "id": "3355284d-820d-42f1-80b3-5b08979e4485",
+  "name": "enquete_ess_sudbenin_suivi_de_la_collecte",
+  "version": 1,
+  "title": "Enquête ESS Sud-Bénin — suivi de la collecte",
+  "description": "Suivi de la collecte : volume, répartition public / privé, sexe, commune, rythme et avancement des autres outils",
+  "publicAccess": "VIEW",
+  "items": [
+    {
+      "id": "item_1",
+      "kind": "TEXT",
+      "visualizationId": null,
+      "text": "## Enquête ESS Sud-Bénin — collecte du 1er au 15 décembre 2026",
+      "width": 4,
+      "height": 1
+    },
+    {
+      "id": "item_2",
+      "kind": "VISUALIZATION",
+      "visualizationId": "f421374e-dc85-4137-a4ce-e0e1b97e8363",
+      "text": null,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "item_3",
+      "kind": "VISUALIZATION",
+      "visualizationId": "8d9448d2-e684-43d0-adfc-fd6ffdb71342",
+      "text": null,
+      "width": 3,
+      "height": 1
+    },
+    {
+      "id": "item_4",
+      "kind": "VISUALIZATION",
+      "visualizationId": "2bd0c47d-e603-4596-aa2b-aeb6ae35b961",
+      "text": null,
+      "width": 2,
+      "height": 1
+    },
+    {
+      "id": "item_5",
+      "kind": "VISUALIZATION",
+      "visualizationId": "05641ca0-3f6f-4a98-8057-f14ee95108ed",
+      "text": null,
+      "width": 2,
+      "height": 1
+    },
+    {
+      "id": "item_6",
+      "kind": "VISUALIZATION",
+      "visualizationId": "f8840e80-a124-415d-bec1-78f462b19035",
+      "text": null,
+      "width": 2,
+      "height": 1
+    },
+    {
+      "id": "item_7",
+      "kind": "VISUALIZATION",
+      "visualizationId": "5746fecd-6363-4821-bb0c-411d77dc6877",
+      "text": null,
+      "width": 2,
+      "height": 1
+    },
+    {
+      "id": "item_8",
+      "kind": "VISUALIZATION",
+      "visualizationId": "406a8f15-f108-4736-9da9-13d354536ffd",
+      "text": null,
+      "width": 4,
+      "height": 1
+    }
+  ]
+}

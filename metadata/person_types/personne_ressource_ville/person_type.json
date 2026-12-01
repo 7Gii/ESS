@@ -1,0 +1,97 @@
+{
+  "id": "6b92c61c-259d-4a9c-a5c4-1c03ce4450b7",
+  "name": "personne_ressource_ville",
+  "label": "Personne ressource ville",
+  "icon": "personne_ressource",
+  "orgUnitLevelId": "3a8c224c-ea35-4afc-9095-8d863d130f59",
+  "attributes": [
+    {
+      "key": "2f54c306-f067-4f42-89f2-da6b549d9303",
+      "title": "Identification Details",
+      "icon": "symbol-id-card",
+      "fields": [
+        {
+          "key": "person_name",
+          "label": "Person Full Name",
+          "dataType": "string",
+          "dataElementId": "abb51cfa-d57b-4bee-af38-4ed22e2729fd",
+          "required": true
+        },
+        {
+          "key": "person_gender",
+          "label": "Gender",
+          "dataType": "select_one",
+          "dataElementId": "17fea262-eed0-4a51-a00b-7d98cfbac120"
+        },
+        {
+          "key": "birthdate",
+          "label": "Date of Birth",
+          "dataType": "date",
+          "dataElementId": "6198a2c5-6eea-408b-a8e2-a2198cdd4dca"
+        },
+        {
+          "key": "person_is_deceased",
+          "label": "Is Deceased",
+          "dataType": "boolean",
+          "dataElementId": "b62d0731-213b-4924-a067-fc6976a78b78"
+        },
+        {
+          "key": "titre_fonction",
+          "label": "Titre / fonction",
+          "dataType": "string",
+          "dataElementId": "c5f439fe-c90d-40cd-945e-0243ec92a975",
+          "required": "true",
+          "placeholder": "",
+          "hint": "",
+          "requiredMessage": "This value is required",
+          "validationMessage": "The value is invalid"
+        },
+        {
+          "key": "structure_appartenance",
+          "label": "Structure d'appartenance (lieu de travail)",
+          "dataType": "string",
+          "dataElementId": "3e10662d-835b-4b3d-9fff-cba295128c94",
+          "required": "true",
+          "placeholder": "",
+          "hint": "",
+          "requiredMessage": "This value is required",
+          "validationMessage": "The value is invalid"
+        },
+        {
+          "key": "categorie_acteur",
+          "label": "Catégorie d'acteur",
+          "dataType": "select_one",
+          "dataElementId": "d91a6d1e-5bb1-4fb1-ad90-c85eb738c1f0",
+          "required": "true",
+          "placeholder": "",
+          "hint": "",
+          "requiredMessage": "This value is required",
+          "validationMessage": "The value is invalid"
+        },
+        {
+          "key": "sexe",
+          "label": "Sexe",
+          "dataType": "select_one",
+          "dataElementId": "4f205f24-2e04-44d8-be53-93410d7651e5",
+          "required": "true",
+          "placeholder": "",
+          "hint": "",
+          "requiredMessage": "This value is required",
+          "validationMessage": "The value is invalid"
+        },
+        {
+          "key": "age_revolu",
+          "label": "Âge (années révolues)",
+          "dataType": "int",
+          "dataElementId": "7fe7c8e6-69bd-455b-835b-9165c9ab9e84",
+          "required": false,
+          "placeholder": "",
+          "hint": "",
+          "requiredMessage": "This value is required",
+          "validationMessage": "The value is invalid"
+        }
+      ]
+    }
+  ],
+  "dashboard": []
+}

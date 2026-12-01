@@ -1,0 +1,77 @@
+{
+  "id": "6e05403a-584b-4ff1-9736-62a71dec8cde",
+  "name": "q16b_quels_themes_principalement",
+  "label": "Q16b. Quels thèmes principalement ?",
+  "options": [
+    {
+      "id": "676cadf2-4a86-4ecc-b362-15878e232594",
+      "name": "Anatomie et physiologie de la reproduction",
+      "value": "anatomie_et_physiologie_de_la_reproduction",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "499a4697-29de-4bf7-8b0b-b9c130ff2837",
+      "name": "Puberté, développement corporel et émotionnel",
+      "value": "puberte_developpement_corporel_et_emotionnel",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "cd83a8fd-157b-4ec7-b028-cda675416b33",
+      "name": "Prévention du VIH/SIDA et des IST",
+      "value": "prevention_du_vihsida_et_des_ist",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "4a72e343-0f1f-4a58-907f-43bbaca2094d",
+      "name": "Méthodes contraceptives",
+      "value": "methodes_contraceptives",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "77f8eafa-754c-478f-977c-1256b00cd1a2",
+      "name": "Grossesses non désirées et leur prévention",
+      "value": "grossesses_non_desirees_et_leur_prevention",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "78b4a1cf-5a5f-449a-970b-8c958f9ba623",
+      "name": "Violences sexuelles et harcèlement",
+      "value": "violences_sexuelles_et_harcelement",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "235f01dd-ca5f-42c5-ad65-f8875ef56db6",
+      "name": "Égalité de genre et droits des filles",
+      "value": "egalite_de_genre_et_droits_des_filles",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "cc206897-7da2-4504-a7aa-e219e959fed1",
+      "name": "Consentement et relations affectives saines",
+      "value": "consentement_et_relations_affectives_saines",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "b234390a-b31d-4162-a890-6237f1dc2117",
+      "name": "Droits sexuels et reproductifs",
+      "value": "droits_sexuels_et_reproductifs",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "9886bbb6-5f58-4ae6-80e4-c1cad2543096",
+      "name": "Numérique et risques liés à la sexualité en ligne",
+      "value": "numerique_et_risques_lies_a_la_sexualite_en_ligne",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

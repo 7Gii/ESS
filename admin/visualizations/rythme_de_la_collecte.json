@@ -1,0 +1,36 @@
+{
+  "id": "8d9448d2-e684-43d0-adfc-fd6ffdb71342",
+  "name": "rythme_de_la_collecte",
+  "version": 1,
+  "title": "Rythme de la collecte",
+  "description": "Questionnaires élèves enregistrés par jour du 1er au 15 décembre 2026 (marge incluse)",
+  "publicAccess": "VIEW",
+  "type": "LINE",
+  "definition": {
+    "data": [
+      {
+        "id": "questionnaires_eleves",
+        "kind": "SUBMISSIONS",
+        "label": "Questionnaires élèves",
+        "formId": "f1da46d1-ab65-4e07-ba1b-dc365a15d7b8"
+      }
+    ],
+    "layout": {
+      "rows": [
+        "pe"
+      ],
+      "columns": [
+        "dx"
+      ]
+    },
+    "period": {
+      "to": "2026-12-22",
+      "from": "2026-12-01",
+      "type": "DAY"
+    },
+    "orgUnit": {
+      "units": [],
+      "userUnit": true
+    }
+  }
+}

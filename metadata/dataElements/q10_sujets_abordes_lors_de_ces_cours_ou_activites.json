@@ -1,0 +1,18 @@
+{
+  "id": "22503e23-ea18-4b45-8a4d-02b59fe50805",
+  "dataType": "select_multiple",
+  "organisation": "Shellit",
+  "name": "q10_sujets_abordes_lors_de_ces_cours_ou_activites",
+  "label": "Q10. Sujets abordés lors de ces cours ou activités",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "6d67aa1e-f63c-4693-8e8d-42ea16dda687",
+  "tags": []
+}

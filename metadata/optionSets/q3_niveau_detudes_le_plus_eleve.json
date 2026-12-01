@@ -1,0 +1,42 @@
+{
+  "id": "11da550b-1518-4c3a-908a-434526a82248",
+  "name": "q3_niveau_detudes_le_plus_eleve",
+  "label": "Q3. Niveau d'études le plus élevé",
+  "options": [
+    {
+      "id": "c0126c5c-4759-41ad-a3b7-dae37ec4d393",
+      "name": "BEPC / CAP",
+      "value": "bepc_cap",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "67bd9f20-532c-4f1d-a185-9d18fa0cda7d",
+      "name": "Baccalauréat",
+      "value": "baccalaureat",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "669bb93d-1bf2-44e7-80b7-c2da90f43597",
+      "name": "Licence / DEUG",
+      "value": "licence_deug",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "6599e23b-ce35-4f61-b2f1-8217960e6993",
+      "name": "Master / Maîtrise",
+      "value": "master_maitrise",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "e560c028-b671-429e-8211-940d8fafedb4",
+      "name": "Doctorat / DEA",
+      "value": "doctorat_dea",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

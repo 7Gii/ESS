@@ -1,0 +1,18 @@
+{
+  "id": "0da3ea72-51d8-489c-a367-59885836084b",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q19_avezvous_discute_de_sexualite_avec_vos_parents_ou_un_adulte_de_votre_famille",
+  "label": "Q19. Avez-vous discuté de sexualité avec vos parents ou un adulte de votre famille ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "46a6d871-b9e5-4f1e-86c2-e631f32a6453",
+  "tags": []
+}

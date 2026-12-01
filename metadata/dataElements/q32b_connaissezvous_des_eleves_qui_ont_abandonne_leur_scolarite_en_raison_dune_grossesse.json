@@ -1,0 +1,18 @@
+{
+  "id": "88596ef8-a4be-4fd5-acbc-2d36af7d7ec4",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q32b_connaissezvous_des_eleves_qui_ont_abandonne_leur_scolarite_en_raison_dune_grossesse",
+  "label": "Q32b. Connaissez-vous des élèves qui ont abandonné leur scolarité en raison d'une grossesse ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "8208e438-a305-4415-a994-5c9dd48d9686",
+  "tags": []
+}

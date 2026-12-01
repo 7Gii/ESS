@@ -1,0 +1,18 @@
+{
+  "id": "245a1d01-1abd-4345-96d6-51ee229d6392",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q38_nombre_de_partenaires_sexuels_differents_au_cours_des_12_derniers_mois",
+  "label": "Q38. Nombre de partenaires sexuels différents au cours des 12 derniers mois",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "b5319d3f-eaad-4ac9-8647-6f3e7db3fb32",
+  "tags": []
+}

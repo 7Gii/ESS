@@ -1,0 +1,18 @@
+{
+  "id": "9294cbc4-f644-4d65-ad4f-8ec5af622f90",
+  "dataType": "select_multiple",
+  "organisation": "Shellit",
+  "name": "q19_obstacles_majeurs_a_la_mise_en_uvre_de_less_3_maximum",
+  "label": "Q19. Obstacles majeurs à la mise en œuvre de l'ESS (3 maximum)",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "c5321fed-2b29-466e-bf9a-50942c5df72d",
+  "tags": []
+}

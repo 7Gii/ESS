@@ -1,0 +1,18 @@
+{
+  "id": "8549efa0-706b-43ed-bfce-1cfdd0f1152a",
+  "dataType": "select_multiple",
+  "organisation": "Shellit",
+  "name": "q17_nature_des_contenus_consultes_sur_internet",
+  "label": "Q17. Nature des contenus consultés sur internet",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "5934435a-34d7-429b-af8a-fe3debde0f43",
+  "tags": []
+}

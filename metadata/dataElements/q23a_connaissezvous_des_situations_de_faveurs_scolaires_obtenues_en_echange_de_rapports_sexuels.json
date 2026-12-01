@@ -1,0 +1,18 @@
+{
+  "id": "255f4fb9-4fa1-4a91-99fe-dd520f1fcf2e",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q23a_connaissezvous_des_situations_de_faveurs_scolaires_obtenues_en_echange_de_rapports_sexuels",
+  "label": "Q23a. Connaissez-vous des situations de faveurs scolaires obtenues en échange de rapports sexuels ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "9c8d75a5-b484-48bb-b18c-e9972ef94bc2",
+  "tags": []
+}

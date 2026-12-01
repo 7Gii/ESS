@@ -1,0 +1,18 @@
+{
+  "id": "f1b45dd4-dcd0-4c9e-b499-1570bc7efa75",
+  "dataType": "comment",
+  "organisation": "Shellit",
+  "name": "q1_parcours_du_repondant_et_role_de_son_organisation_dans_less_au_benin",
+  "label": "Q1. Parcours du répondant et rôle de son organisation dans l'ESS au Bénin",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

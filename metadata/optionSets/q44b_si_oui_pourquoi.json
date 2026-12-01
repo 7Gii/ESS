@@ -1,0 +1,49 @@
+{
+  "id": "be871323-3b1a-47e6-ae2e-94ce9bbbde65",
+  "name": "q44b_si_oui_pourquoi",
+  "label": "Q44b. Si oui, pourquoi ?",
+  "options": [
+    {
+      "id": "98f38f2f-adb3-4630-b2d1-ea409289801a",
+      "name": "Pour le bien-être",
+      "value": "pour_le_bienetre",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "f8d6857c-441e-4967-b700-22b2a34bf25a",
+      "name": "Pour notre avenir",
+      "value": "pour_notre_avenir",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "59ed5d76-28de-476a-9af7-c81beb5d92f8",
+      "name": "Pour les droits humains",
+      "value": "pour_les_droits_humains",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "6d4a4090-43bc-4931-af41-095b3af4b5b2",
+      "name": "Droit à l'information",
+      "value": "droit_a_linformation",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "d716245a-9504-44dd-ae86-7c40fa21276c",
+      "name": "Pour avoir la bonne information",
+      "value": "pour_avoir_la_bonne_information",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "07a5e9fb-1663-4cb0-8755-8a63373591f1",
+      "name": "Pour faire avancer les mentalités",
+      "value": "pour_faire_avancer_les_mentalites",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

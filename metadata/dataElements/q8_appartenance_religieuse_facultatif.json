@@ -1,0 +1,18 @@
+{
+  "id": "ac917b4e-7381-43b6-b184-cbfcba205092",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q8_appartenance_religieuse_facultatif",
+  "label": "Q8. Appartenance religieuse (facultatif)",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "dc5e5ff8-eeb3-49ea-9f4b-c9be2bba7d97",
+  "tags": []
+}

@@ -1,0 +1,18 @@
+{
+  "id": "dd01d884-02b4-48b4-8c15-135f003d070c",
+  "dataType": "string",
+  "organisation": "Shellit",
+  "name": "q7_autre_discipline_preciser",
+  "label": "Q7. Autre discipline (préciser)",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

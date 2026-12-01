@@ -1,0 +1,18 @@
+{
+  "id": "84356d35-850c-4c80-b247-e35d2b97ebad",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q16_frequence_de_consultation_dinternet_pour_des_informations_sur_la_sexualite",
+  "label": "Q16. Fréquence de consultation d'internet pour des informations sur la sexualité",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "9596b70c-255c-45c4-9eb2-63efe3590e41",
+  "tags": []
+}

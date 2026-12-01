@@ -1,0 +1,42 @@
+{
+  "id": "b5319d3f-eaad-4ac9-8647-6f3e7db3fb32",
+  "name": "q38_nombre_de_partenaires_sexuels_differents_au_cours_des_12_derniers_mois",
+  "label": "Q38. Nombre de partenaires sexuels différents au cours des 12 derniers mois",
+  "options": [
+    {
+      "id": "326938a8-c4ad-4707-bdae-6c4a4baeb882",
+      "name": "Aucun",
+      "value": "aucun",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "a18a03b3-9542-44d5-8416-a3b84ef6185a",
+      "name": "Un seul",
+      "value": "un_seul",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "21c5b7ce-aabd-4f3e-95ce-0e79f2467a0b",
+      "name": "2 à 3",
+      "value": "2_a_3",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "cccda792-fe4d-4c21-89d2-a140dfe5cc40",
+      "name": "4 ou plus",
+      "value": "4_ou_plus",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "92e7b1bc-fffa-4e03-be64-c4d7886ef8eb",
+      "name": "Préfère ne pas répondre",
+      "value": "prefere_ne_pas_repondre",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

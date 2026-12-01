@@ -1,0 +1,18 @@
+{
+  "id": "77776c2a-3d7d-4f36-be50-dcc6b533619f",
+  "dataType": "comment",
+  "organisation": "Shellit",
+  "name": "t2q5_quelles_choses_auriezvous_aime_apprendre_a_lecole_et_quon_ne_vous_a_pas_dites",
+  "label": "T2-Q5. Quelles choses auriez-vous aimé apprendre à l'école et qu'on ne vous a pas dites ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

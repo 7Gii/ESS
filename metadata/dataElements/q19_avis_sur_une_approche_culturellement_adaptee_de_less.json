@@ -1,0 +1,18 @@
+{
+  "id": "b2dbd357-14d4-426b-9047-6ed318e25226",
+  "dataType": "comment",
+  "organisation": "Shellit",
+  "name": "q19_avis_sur_une_approche_culturellement_adaptee_de_less",
+  "label": "Q19. Avis sur une approche culturellement adaptée de l'ESS",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

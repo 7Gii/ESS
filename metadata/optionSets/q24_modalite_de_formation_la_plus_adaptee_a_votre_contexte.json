@@ -1,0 +1,49 @@
+{
+  "id": "13f8da99-1527-4998-8014-2c7a8d3bac23",
+  "name": "q24_modalite_de_formation_la_plus_adaptee_a_votre_contexte",
+  "label": "Q24. Modalité de formation la plus adaptée à votre contexte",
+  "options": [
+    {
+      "id": "a66ce8d5-3939-4b7a-a602-560d05bdd7cb",
+      "name": "Séminaires résidentiels de 2–3 jours pendant les vacances",
+      "value": "seminaires_residentiels_de_23_jours_pendant_les_vacances",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "e43c35c4-529c-47e3-b62f-a6b2e5798ec7",
+      "name": "Ateliers ponctuels organisés les week-ends",
+      "value": "ateliers_ponctuels_organises_les_weekends",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "3ca79492-5518-43ac-83ee-64b4cec301d8",
+      "name": "Formation intégrée dans le calendrier scolaire (journées pédagogiques)",
+      "value": "formation_integree_dans_le_calendrier_scolaire_journees_pedagogiques",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "12dd440b-7c1d-4350-97b9-1caec90b10a5",
+      "name": "Formation en ligne (e-learning)",
+      "value": "formation_en_ligne_elearning",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "49fd55da-54d9-416a-978b-d92b722b7a6a",
+      "name": "Encadrement par un pair ou un mentor dans l'établissement",
+      "value": "encadrement_par_un_pair_ou_un_mentor_dans_letablissement",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "35b3163e-6909-461f-a161-cc10d3a152e1",
+      "name": "Autre",
+      "value": "autre",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

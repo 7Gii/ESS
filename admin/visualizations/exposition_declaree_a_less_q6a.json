@@ -1,0 +1,43 @@
+{
+  "id": "5746fecd-6363-4821-bb0c-411d77dc6877",
+  "name": "exposition_declaree_a_less_q6a",
+  "version": 1,
+  "title": "Exposition déclarée à l'ESS (Q6a)",
+  "description": "Part des élèves déclarant avoir déjà reçu un cours d'ESS (Q6a)",
+  "publicAccess": "VIEW",
+  "type": "PIE",
+  "definition": {
+    "data": [
+      {
+        "id": "q6a_oui",
+        "kind": "OPTION_COUNT",
+        "field": "q6a_avezvous_deja_recu_dans_votre_parcours_scolaire_un_cours_sur_la_sexualite_la_sante_reproductive_ou_la_prevention_des_istvih",
+        "label": "A déjà reçu un cours d'ESS",
+        "formId": "f1da46d1-ab65-4e07-ba1b-dc365a15d7b8",
+        "option": "yes"
+      },
+      {
+        "id": "q6a_non",
+        "kind": "OPTION_COUNT",
+        "field": "q6a_avezvous_deja_recu_dans_votre_parcours_scolaire_un_cours_sur_la_sexualite_la_sante_reproductive_ou_la_prevention_des_istvih",
+        "label": "N'a jamais reçu de cours d'ESS",
+        "formId": "f1da46d1-ab65-4e07-ba1b-dc365a15d7b8",
+        "option": "no"
+      }
+    ],
+    "layout": {
+      "rows": [],
+      "columns": [
+        "dx"
+      ]
+    },
+    "period": {
+      "type": "COLLECTION",
+      "relative": "THIS_COLLECTION"
+    },
+    "orgUnit": {
+      "units": [],
+      "userUnit": true
+    }
+  }
+}

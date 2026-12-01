@@ -1,0 +1,18 @@
+{
+  "id": "f42998c8-cca6-47a8-bdc2-6f74d9d388fe",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q14_frequence_methodes_contraceptives",
+  "label": "Q14. Fréquence : méthodes contraceptives",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "371cebb2-a6f0-4d31-9ee2-da4693d76bcc",
+  "tags": []
+}

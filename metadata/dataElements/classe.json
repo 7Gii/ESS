@@ -1,0 +1,18 @@
+{
+  "id": "e649090a-11f5-4f2d-acb2-8d0acaa86942",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "classe",
+  "label": "Classe",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "8f091585-a9c1-4ee8-a90d-479bb30c75e4",
+  "tags": []
+}

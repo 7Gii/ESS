@@ -1,0 +1,18 @@
+{
+  "id": "f5c44df6-5e7b-4462-88d2-1ab8a5a86f70",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "d1_les_filles_et_les_garcons_ont_les_memes_droits_en_matiere_de_sexualite",
+  "label": "D1. Les filles et les garçons ont les mêmes droits en matière de sexualité",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "ccc05781-3773-4e1a-ada6-a3abf80eeed4",
+  "tags": []
+}

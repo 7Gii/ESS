@@ -1,0 +1,18 @@
+{
+  "id": "20918b7f-d48a-47be-a1db-5136b047fd9d",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "milieu",
+  "label": "Milieu",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "03c22e9b-4e8d-4b57-9f67-9a6a0ec1039e",
+  "tags": []
+}

@@ -1,0 +1,18 @@
+{
+  "id": "d0bd05a9-dec6-4fce-bd76-394f0258d434",
+  "dataType": "select_multiple",
+  "organisation": "Shellit",
+  "name": "q11_qui_a_organise_cette_formation_continue_en_ess",
+  "label": "Q11. Qui a organisé cette formation continue en ESS ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "fa1bc137-b88b-4015-baae-ca38ce09dd16",
+  "tags": []
+}

@@ -1,0 +1,18 @@
+{
+  "id": "286fe20d-7618-4b47-9354-40f88fa0af52",
+  "dataType": "comment",
+  "organisation": "Shellit",
+  "name": "q22_dimensions_non_abordees_documents_ou_personnes_recommandes",
+  "label": "Q22. Dimensions non abordées, documents ou personnes recommandés",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

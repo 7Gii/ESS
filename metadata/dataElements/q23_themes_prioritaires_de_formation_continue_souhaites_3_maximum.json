@@ -1,0 +1,18 @@
+{
+  "id": "ff56a1b3-0e44-4200-8af2-c3c85da9c9f7",
+  "dataType": "select_multiple",
+  "organisation": "Shellit",
+  "name": "q23_themes_prioritaires_de_formation_continue_souhaites_3_maximum",
+  "label": "Q23. Thèmes prioritaires de formation continue souhaités (3 maximum)",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "c9f26087-37bd-4b7d-9c4a-bda358325d37",
+  "tags": []
+}

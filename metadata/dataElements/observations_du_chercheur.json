@@ -1,0 +1,18 @@
+{
+  "id": "bf4f5370-d9d7-4fe6-ae39-5816dfb18b0e",
+  "dataType": "comment",
+  "organisation": "Shellit",
+  "name": "observations_du_chercheur",
+  "label": "Observations du chercheur",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

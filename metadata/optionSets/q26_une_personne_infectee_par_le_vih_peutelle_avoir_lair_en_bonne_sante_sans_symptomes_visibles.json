@@ -1,0 +1,28 @@
+{
+  "id": "19bc9ff6-32d7-4319-b67d-b4ace2e06e13",
+  "name": "q26_une_personne_infectee_par_le_vih_peutelle_avoir_lair_en_bonne_sante_sans_symptomes_visibles",
+  "label": "Q26. Une personne infectée par le VIH peut-elle avoir l'air en bonne santé, sans symptômes visibles ?",
+  "options": [
+    {
+      "id": "4e5f9f1f-e4a9-41ef-944b-1f173c5ac8f3",
+      "name": "Oui",
+      "value": "oui",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "790017ac-2db6-4a12-8e08-2b2fc36fa120",
+      "name": "Non",
+      "value": "non",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "fef7956f-83b4-4347-9b0b-89ab8d74fd3a",
+      "name": "Je ne sais pas",
+      "value": "je_ne_sais_pas",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

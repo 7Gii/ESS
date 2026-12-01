@@ -1,0 +1,35 @@
+{
+  "id": "be53a584-3a30-4f6a-bf40-987fe7c81991",
+  "name": "q47_aborder_la_sexualite_a_lecole_risquetil_dinciter_les_eleves_a_avoir_des_rapports_sexuels_plus_tot",
+  "label": "Q47. Aborder la sexualité à l'école risque-t-il d'inciter les élèves à avoir des rapports sexuels plus tôt ?",
+  "options": [
+    {
+      "id": "a8c4a979-0f4b-411d-b44e-bd7e32f7c9ca",
+      "name": "Oui, clairement",
+      "value": "oui_clairement",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "9be82280-74eb-4b3d-ae05-8b647a5af3dd",
+      "name": "Peut-être",
+      "value": "peutetre",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "890216f4-025f-4348-a622-f5f5454d6f3d",
+      "name": "Non, au contraire cela aide à mieux se protéger",
+      "value": "non_au_contraire_cela_aide_a_mieux_se_proteger",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "46622988-dba8-482b-8193-57358e595cde",
+      "name": "Je ne sais pas",
+      "value": "je_ne_sais_pas",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

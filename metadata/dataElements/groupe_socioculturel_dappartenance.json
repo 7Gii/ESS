@@ -1,0 +1,18 @@
+{
+  "id": "197acd01-a6db-4537-9114-973038622eaf",
+  "dataType": "string",
+  "organisation": "Shellit",
+  "name": "groupe_socioculturel_dappartenance",
+  "label": "Groupe socioculturel d'appartenance",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

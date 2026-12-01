@@ -1,0 +1,18 @@
+{
+  "id": "d6289695-16ce-4e65-bffb-f4b7f4aba98d",
+  "dataType": "string",
+  "organisation": "Shellit",
+  "name": "heure_de_debut",
+  "label": "Heure de début",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

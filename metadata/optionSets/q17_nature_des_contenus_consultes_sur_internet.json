@@ -1,0 +1,49 @@
+{
+  "id": "5934435a-34d7-429b-af8a-fe3debde0f43",
+  "name": "q17_nature_des_contenus_consultes_sur_internet",
+  "label": "Q17. Nature des contenus consultés sur internet",
+  "options": [
+    {
+      "id": "528c43ad-62e6-4f3d-b0af-7a2dc4257ca6",
+      "name": "Informations sur la prévention du VIH/SIDA et des IST",
+      "value": "informations_sur_la_prevention_du_vihsida_et_des_ist",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "4a40fed1-d1ee-4502-b19a-3d4b42db4e2b",
+      "name": "Informations sur la contraception",
+      "value": "informations_sur_la_contraception",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "d2f456a9-6103-4b27-b21d-757e1233116b",
+      "name": "Témoignages et discussions entre jeunes",
+      "value": "temoignages_et_discussions_entre_jeunes",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "7e7bf139-6571-4aa6-8e27-7ae76a5958ea",
+      "name": "Vidéos ou images à caractère pornographique",
+      "value": "videos_ou_images_a_caractere_pornographique",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "2c0c4f73-f167-4ab4-a383-1f8dd37c4ac9",
+      "name": "Conseils de santé (sites médicaux)",
+      "value": "conseils_de_sante_sites_medicaux",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "f80abd74-ddbb-4271-9141-aac6f40f7fad",
+      "name": "Autre",
+      "value": "autre",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

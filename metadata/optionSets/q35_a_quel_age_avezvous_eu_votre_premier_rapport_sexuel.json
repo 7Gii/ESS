@@ -1,0 +1,35 @@
+{
+  "id": "92efd32b-a83b-4e34-a3ff-c6587636604e",
+  "name": "q35_a_quel_age_avezvous_eu_votre_premier_rapport_sexuel",
+  "label": "Q35. À quel âge avez-vous eu votre premier rapport sexuel ?",
+  "options": [
+    {
+      "id": "4c03db74-77a7-4c24-8021-154a012abb01",
+      "name": "Avant 14 ans",
+      "value": "avant_14_ans",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "cd2398d6-041f-4e7d-a6d0-6990243426b8",
+      "name": "14 – 15 ans",
+      "value": "14_15_ans",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "d086c95c-80d8-4424-8ab7-f982af038b1b",
+      "name": "16 – 17 ans",
+      "value": "16_17_ans",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "3c4361e5-6422-42ad-8517-0baf8232b0d6",
+      "name": "18 ans ou plus",
+      "value": "18_ans_ou_plus",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

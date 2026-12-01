@@ -1,0 +1,18 @@
+{
+  "id": "21a416d5-e067-46be-af95-4187cc366b84",
+  "dataType": "select_multiple",
+  "organisation": "Shellit",
+  "name": "q16b_quels_themes_principalement",
+  "label": "Q16b. Quels thèmes principalement ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "6e05403a-584b-4ff1-9736-62a71dec8cde",
+  "tags": []
+}

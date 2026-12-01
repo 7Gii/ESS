@@ -1,0 +1,18 @@
+{
+  "id": "b74b2368-cc07-40bf-853d-a0fc5d408934",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q18_aborder_la_sexualite_en_classe_est_contraire_aux_valeurs_beninoises_traditionnelles",
+  "label": "Q18. Aborder la sexualité en classe est contraire aux valeurs béninoises traditionnelles",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "6b971a0b-ef5a-4759-900d-8f0437b2a1a6",
+  "tags": []
+}

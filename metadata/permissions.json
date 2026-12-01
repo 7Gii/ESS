@@ -1,0 +1,146 @@
+[
+  {
+    "id": "09c24aef-9778-46af-88aa-2058367dd69f",
+    "name": "permission_view_tasks",
+    "label": "View Missions Tab",
+    "description": "Allows the user to view the Missions tab."
+  },
+  {
+    "id": "4223b0c7-10f2-438c-8474-c5c0ff07c9ff",
+    "name": "permission_view_people",
+    "label": "View Places tab",
+    "description": "Allows the user to view the Places tab (org units and their subjects)."
+  },
+  {
+    "id": "f8a0cf32-19fa-4e02-b30a-69cedf657f13",
+    "name": "permission_view_reports",
+    "label": "View Reports Tab",
+    "description": "Allows the user to view the Reports tab."
+  },
+  {
+    "id": "e19364be-7221-4e27-8dc1-9d413bb2d6b2",
+    "name": "permission_view_indicators",
+    "label": "View Indicators Tab",
+    "description": "Allows the user to view the Indicators tab."
+  },
+  {
+    "id": "a5dcd1e1-429f-4465-838c-804e48193e97",
+    "name": "permission_edit_report",
+    "label": "Edit Submitted Report",
+    "description": "Allows the user to edit submitted reports."
+  },
+  {
+    "id": "7c38d5c9-1036-4afc-9bf3-9224144c0c0e",
+    "name": "permission_delete_report",
+    "label": "Delete Submitted Report",
+    "description": "Allows the user to delete submitted reports."
+  },
+  {
+    "id": "b6b013c8-7318-49f5-9ccd-afcdd7d8fde7",
+    "name": "permission_automatic_sync",
+    "label": "Automatic Sync",
+    "description": "Allows the user to perform automatic synchronization."
+  },
+  {
+    "id": "05334465-dcef-4cb8-903e-07a76929ebab",
+    "name": "permission_manual_sync",
+    "label": "Manual Sync",
+    "description": "Allows the user to perform manual synchronization."
+  },
+  {
+    "id": "15192210-7e8c-44ed-900f-fbf692da9fa5",
+    "name": "permission_deferred_collection",
+    "label": "Deferred Collection",
+    "description": "Allows the user to enter data at another date than today (app clock), marked deferred."
+  },
+  {
+    "id": "f3733f3d-420a-4212-90b4-af9b9c77affb",
+    "name": "permission_create_ville",
+    "label": "Create Ville",
+    "description": "Allows creating a new 'Ville'."
+  },
+  {
+    "id": "9fee8f2d-6f8e-46b1-8925-304fa6a76079",
+    "name": "permission_edit_ville",
+    "label": "Edit Ville",
+    "description": "Allows editing an existing 'Ville'."
+  },
+  {
+    "id": "7d7edc16-3212-4d3f-b40f-876eea6c6469",
+    "name": "permission_delete_ville",
+    "label": "Delete Ville",
+    "description": "Allows deleting a 'Ville'."
+  },
+  {
+    "id": "e863e2e6-3a51-47a7-a91d-0180cd89ef89",
+    "name": "permission_create_ecole",
+    "label": "Create École",
+    "description": "Allows creating a new 'École'."
+  },
+  {
+    "id": "6699af1d-e29c-406b-922c-e6709ee8f704",
+    "name": "permission_edit_ecole",
+    "label": "Edit École",
+    "description": "Allows editing an existing 'École'."
+  },
+  {
+    "id": "91c669fa-d0f4-4df2-a657-0256663a778c",
+    "name": "permission_delete_ecole",
+    "label": "Delete École",
+    "description": "Allows deleting a 'École'."
+  },
+  {
+    "id": "302c874b-ecbb-4da2-a90f-1a80558c82bf",
+    "name": "permission_create_eleve",
+    "label": "Create Élève",
+    "description": "Allows creating a new 'Élève'."
+  },
+  {
+    "id": "6a12f87a-10d6-4a38-ba87-18c64a57c776",
+    "name": "permission_edit_eleve",
+    "label": "Edit Élève",
+    "description": "Allows editing an existing 'Élève'."
+  },
+  {
+    "id": "94f4b767-9607-472d-a190-75c26d3b031e",
+    "name": "permission_delete_eleve",
+    "label": "Delete Élève",
+    "description": "Allows deleting a 'Élève'."
+  },
+  {
+    "id": "30c90557-fa4a-4e00-93f6-474a175aff97",
+    "name": "permission_create_personne_ressource_ecole",
+    "label": "Create Personne ressource école",
+    "description": "Allows creating a new 'Personne ressource école'."
+  },
+  {
+    "id": "ffd19307-eb33-4ced-8a9c-b8562019c410",
+    "name": "permission_edit_personne_ressource_ecole",
+    "label": "Edit Personne ressource école",
+    "description": "Allows editing an existing 'Personne ressource école'."
+  },
+  {
+    "id": "1a9919d2-f5e3-4318-b06e-bfcd77abcad3",
+    "name": "permission_delete_personne_ressource_ecole",
+    "label": "Delete Personne ressource école",
+    "description": "Allows deleting a 'Personne ressource école'."
+  },
+  {
+    "id": "3197247c-d5eb-4f29-9262-03e06fa0c989",
+    "name": "permission_create_personne_ressource_ville",
+    "label": "Create Personne ressource ville",
+    "description": "Allows creating a new 'Personne ressource ville'."
+  },
+  {
+    "id": "855e515c-9939-44e5-9bb6-fb21c5537f15",
+    "name": "permission_edit_personne_ressource_ville",
+    "label": "Edit Personne ressource ville",
+    "description": "Allows editing an existing 'Personne ressource ville'."
+  },
+  {
+    "id": "4423f563-a31a-4cad-a8ff-20ff7b361f65",
+    "name": "permission_delete_personne_ressource_ville",
+    "label": "Delete Personne ressource ville",
+    "description": "Allows deleting a 'Personne ressource ville'."
+  }
+]

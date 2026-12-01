@@ -1,0 +1,28 @@
+{
+  "id": "d87184dd-fc25-4ec7-9fda-b30d4290e952",
+  "name": "q24a_connaissezvous_la_notion_de_consentement_sexuel",
+  "label": "Q24a. Connaissez-vous la notion de consentement sexuel ?",
+  "options": [
+    {
+      "id": "17041a43-c814-44ee-a385-248fa8fb47b4",
+      "name": "Oui, je comprends très bien ce que c'est",
+      "value": "oui_je_comprends_tres_bien_ce_que_cest",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "78199e61-00cf-41f5-b0a7-9045f373e840",
+      "name": "J'en ai entendu parler mais je ne suis pas sûr(e) de bien comprendre",
+      "value": "jen_ai_entendu_parler_mais_je_ne_suis_pas_sure_de_bien_comprendre",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "f4a7590a-ffb4-42ef-9fa8-9eb9deada8ac",
+      "name": "Non, c'est la première fois que j'entends ce terme",
+      "value": "non_cest_la_premiere_fois_que_jentends_ce_terme",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

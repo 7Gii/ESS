@@ -1,0 +1,28 @@
+{
+  "id": "603c5feb-d13b-4118-b336-b34d7b96aaf7",
+  "name": "sexe_repondant",
+  "label": "Sexe",
+  "options": [
+    {
+      "id": "bccccae4-68b0-44f9-b551-50a5e7f00d46",
+      "name": "Masculin",
+      "value": "masculin",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "0e078683-7ed4-4d4a-933e-4f44fd28b74b",
+      "name": "Féminin",
+      "value": "feminin",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "346b31d6-42a0-4ebc-93cc-f50cd1404964",
+      "name": "Autre / Préfère ne pas répondre",
+      "value": "autre_nsp",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

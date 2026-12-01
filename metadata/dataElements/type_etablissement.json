@@ -1,0 +1,18 @@
+{
+  "id": "fa657959-ad1e-4c3d-891c-6dfd59f8bf91",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "type_etablissement",
+  "label": "Type d'établissement",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "00bbc459-8c25-4243-b548-0d29ee9f2388",
+  "tags": []
+}

@@ -1,0 +1,18 @@
+{
+  "id": "005c1315-9d7f-4e74-b7bf-7f2cf8da2b4c",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "g2_less_recue_ma_donne_confiance_pour_refuser_un_rapport_sexuel_non_desire",
+  "label": "G2. L'ESS reçue m'a donné confiance pour refuser un rapport sexuel non désiré",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "222a3f78-f8e3-4fd9-970e-469a2c123e46",
+  "tags": []
+}

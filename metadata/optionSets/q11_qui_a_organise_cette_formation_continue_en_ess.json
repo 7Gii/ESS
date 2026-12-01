@@ -1,0 +1,49 @@
+{
+  "id": "fa1bc137-b88b-4015-baae-ca38ce09dd16",
+  "name": "q11_qui_a_organise_cette_formation_continue_en_ess",
+  "label": "Q11. Qui a organisé cette formation continue en ESS ?",
+  "options": [
+    {
+      "id": "531cbbb4-9839-4e81-9d4e-ec14d1d5a315",
+      "name": "Le MESTFP / l'inspection pédagogique",
+      "value": "le_mestfp_linspection_pedagogique",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "e17affa4-fd25-4a0b-a63e-470eb1059eb3",
+      "name": "L'INFRE",
+      "value": "linfre",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "79e6dc36-015b-4464-b397-a5d191206e9c",
+      "name": "Une ONG ou organisation internationale (ABPF, FNUAP, UNICEF...)",
+      "value": "une_ong_ou_organisation_internationale_abpf_fnuap_unicef",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "2ee81856-2f33-4bc5-bb23-3fcc1232bc07",
+      "name": "Une organisation confessionnelle",
+      "value": "une_organisation_confessionnelle",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "6a94629a-4388-4399-8da8-9658157baca5",
+      "name": "Initiative personnelle (autoformation)",
+      "value": "initiative_personnelle_autoformation",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "cdb392c1-5254-40d5-9eac-329db02d7fd8",
+      "name": "Autre",
+      "value": "autre",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "d6ffc10f-7f20-49ff-b0ef-5abc104fe625",
+  "dataType": "select_multiple",
+  "organisation": "Shellit",
+  "name": "q44b_si_oui_pourquoi",
+  "label": "Q44b. Si oui, pourquoi ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "be871323-3b1a-47e6-ae2e-94ce9bbbde65",
+  "tags": []
+}

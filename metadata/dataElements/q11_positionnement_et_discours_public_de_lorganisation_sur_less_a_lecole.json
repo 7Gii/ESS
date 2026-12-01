@@ -1,0 +1,18 @@
+{
+  "id": "db60351a-809e-4a1f-b137-1652bd994b08",
+  "dataType": "comment",
+  "organisation": "Shellit",
+  "name": "q11_positionnement_et_discours_public_de_lorganisation_sur_less_a_lecole",
+  "label": "Q11. Positionnement et discours public de l'organisation sur l'ESS à l'école",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

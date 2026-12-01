@@ -1,0 +1,18 @@
+{
+  "id": "b62afd5b-2229-4005-99f1-b6b40c2bc7c1",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "d1_les_garcons_ont_plus_de_difficultes_a_refuser_un_rapport_sexuel_que_les_filles",
+  "label": "D1. Les garçons ont plus de difficultés à refuser un rapport sexuel que les filles",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "ccc05781-3773-4e1a-ada6-a3abf80eeed4",
+  "tags": []
+}

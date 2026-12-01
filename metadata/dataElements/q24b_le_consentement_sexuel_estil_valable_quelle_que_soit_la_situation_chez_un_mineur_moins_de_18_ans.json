@@ -1,0 +1,18 @@
+{
+  "id": "eccb6554-7725-4e0b-918e-9e15da958142",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q24b_le_consentement_sexuel_estil_valable_quelle_que_soit_la_situation_chez_un_mineur_moins_de_18_ans",
+  "label": "Q24b. Le consentement sexuel est-il valable quelle que soit la situation chez un mineur (moins de 18 ans) ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "93ef349e-dcf5-4453-b124-47a922feea24",
+  "tags": []
+}

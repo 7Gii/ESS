@@ -1,0 +1,56 @@
+{
+  "id": "327666cc-e885-45ae-9a2d-ccbbf4a50186",
+  "name": "q28_methodes_qui_protegent_efficacement_contre_les_ist_et_le_vih",
+  "label": "Q28. Méthodes qui protègent efficacement contre les IST et le VIH",
+  "options": [
+    {
+      "id": "39365322-0b88-4ca9-bb08-3133ea5f61c1",
+      "name": "Le préservatif masculin (capote)",
+      "value": "le_preservatif_masculin_capote",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "7ffe91b4-779a-41ae-84e6-19798b8f24e5",
+      "name": "Le préservatif féminin",
+      "value": "le_preservatif_feminin",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "8ae590f2-445a-4857-8492-f4b7d1aa3fd5",
+      "name": "La pilule contraceptive",
+      "value": "la_pilule_contraceptive",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "09bca0c0-59cc-4b0b-87a8-35815c4bb8c4",
+      "name": "L'abstinence sexuelle",
+      "value": "labstinence_sexuelle",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "d0d56759-dd7f-49d8-bd87-94cb20ea3b3d",
+      "name": "Le dépistage régulier",
+      "value": "le_depistage_regulier",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "44c322f1-cea7-4494-83b0-16e49ebbecc3",
+      "name": "Les injections de plantes médicinales",
+      "value": "les_injections_de_plantes_medicinales",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "f4e91f33-acae-4947-9214-230b17a424e7",
+      "name": "Je ne sais pas",
+      "value": "je_ne_sais_pas",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

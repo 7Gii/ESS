@@ -1,0 +1,18 @@
+{
+  "id": "92c4361b-6cdc-4624-a378-64ffdad7bf15",
+  "dataType": "comment",
+  "organisation": "Shellit",
+  "name": "q10_prise_en_compte_de_ces_systemes_normatifs_par_lorganisation",
+  "label": "Q10. Prise en compte de ces systèmes normatifs par l'organisation",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

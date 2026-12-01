@@ -1,0 +1,18 @@
+{
+  "id": "3490fc56-f1e5-449d-ad37-8565cddc5fda",
+  "dataType": "string",
+  "organisation": "Shellit",
+  "name": "q03_arrondissement",
+  "label": "Q03. Arrondissement",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

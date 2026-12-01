@@ -1,0 +1,18 @@
+{
+  "id": "b3061008-5c4d-43a2-8a03-e3c53921a2b8",
+  "dataType": "comment",
+  "organisation": "Shellit",
+  "name": "theme_1_ou_apprendon_ce_quon_sait_sur_la_sexualite_sources_famille_pairs_numerique",
+  "label": "Thème 1 — Où apprend-on ce qu'on sait sur la sexualité (sources, famille, pairs, numérique)",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

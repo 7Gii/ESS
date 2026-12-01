@@ -1,0 +1,18 @@
+{
+  "id": "8ab0f9da-f000-4b12-81ae-4a702d313637",
+  "dataType": "string",
+  "organisation": "Shellit",
+  "name": "q5_autre_religion_preciser",
+  "label": "Q5. Autre religion (préciser)",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

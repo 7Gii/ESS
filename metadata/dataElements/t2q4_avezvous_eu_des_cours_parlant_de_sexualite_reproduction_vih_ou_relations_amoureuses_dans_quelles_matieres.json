@@ -1,0 +1,18 @@
+{
+  "id": "b5505635-1ef1-4c61-b8f3-e484dc774850",
+  "dataType": "comment",
+  "organisation": "Shellit",
+  "name": "t2q4_avezvous_eu_des_cours_parlant_de_sexualite_reproduction_vih_ou_relations_amoureuses_dans_quelles_matieres",
+  "label": "T2-Q4. Avez-vous eu des cours parlant de sexualité, reproduction, VIH ou relations amoureuses ? Dans quelles matières ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

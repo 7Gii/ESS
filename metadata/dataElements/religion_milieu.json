@@ -1,0 +1,18 @@
+{
+  "id": "8449d55a-ee87-4041-96a4-87b04462dd9b",
+  "dataType": "string",
+  "organisation": "Shellit",
+  "name": "religion_milieu",
+  "label": "Religion / milieu",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

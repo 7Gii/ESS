@@ -1,0 +1,18 @@
+{
+  "id": "076f6f13-f188-47fb-bdde-4e16a20f2226",
+  "dataType": "comment",
+  "organisation": "Shellit",
+  "name": "t1q1_quand_vous_avez_des_questions_sur_la_sexualite_ou_cherchezvous_les_reponses_a_qui_en_parlezvous",
+  "label": "T1-Q1. Quand vous avez des questions sur la sexualité, où cherchez-vous les réponses ? À qui en parlez-vous ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

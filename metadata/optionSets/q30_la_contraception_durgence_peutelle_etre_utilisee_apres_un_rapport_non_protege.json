@@ -1,0 +1,35 @@
+{
+  "id": "3e0a76f4-0d60-4992-bdd2-88981d75a78d",
+  "name": "q30_la_contraception_durgence_peutelle_etre_utilisee_apres_un_rapport_non_protege",
+  "label": "Q30. La contraception d'urgence peut-elle être utilisée après un rapport non protégé ?",
+  "options": [
+    {
+      "id": "0d3fd4d4-350a-4669-b44a-cbb1a499c7a6",
+      "name": "Oui, et je sais comment l'obtenir",
+      "value": "oui_et_je_sais_comment_lobtenir",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "c05bc0e7-35e9-49e1-a2e1-94b40863fbf9",
+      "name": "Oui, mais je ne sais pas comment l'obtenir",
+      "value": "oui_mais_je_ne_sais_pas_comment_lobtenir",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "d42c3bbd-cb91-4ed7-a176-1c7d564b652e",
+      "name": "Non",
+      "value": "non",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "bde54561-a4e0-4ebc-887c-755fdb8e83dd",
+      "name": "Je ne sais pas",
+      "value": "je_ne_sais_pas",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

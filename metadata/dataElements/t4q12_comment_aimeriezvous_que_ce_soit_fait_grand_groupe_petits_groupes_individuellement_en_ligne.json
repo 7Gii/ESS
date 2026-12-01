@@ -1,0 +1,18 @@
+{
+  "id": "ae48bc84-32e4-41f5-be83-6af68d9acdac",
+  "dataType": "comment",
+  "organisation": "Shellit",
+  "name": "t4q12_comment_aimeriezvous_que_ce_soit_fait_grand_groupe_petits_groupes_individuellement_en_ligne",
+  "label": "T4-Q12. Comment aimeriez-vous que ce soit fait (grand groupe, petits groupes, individuellement, en ligne) ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

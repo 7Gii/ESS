@@ -1,0 +1,18 @@
+{
+  "id": "b755cb01-836d-43af-8b1a-9543cc07adea",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q28_les_communautes_religieuses_doiventelles_etre_associees_aux_programmes_dess",
+  "label": "Q28. Les communautés religieuses doivent-elles être associées aux programmes d'ESS ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "a25f7ed5-f880-4928-8dd8-ccba0bc9e98b",
+  "tags": []
+}

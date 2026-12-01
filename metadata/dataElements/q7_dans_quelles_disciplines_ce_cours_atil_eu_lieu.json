@@ -1,0 +1,18 @@
+{
+  "id": "207afc86-5795-46b5-8d75-7fdeb703532f",
+  "dataType": "select_multiple",
+  "organisation": "Shellit",
+  "name": "q7_dans_quelles_disciplines_ce_cours_atil_eu_lieu",
+  "label": "Q7. Dans quelle(s) discipline(s) ce cours a-t-il eu lieu ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "6dd6b3c7-3485-4d4e-aa82-071a041255ef",
+  "tags": []
+}

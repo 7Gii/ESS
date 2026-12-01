@@ -1,0 +1,18 @@
+{
+  "id": "48c349d5-1730-48be-9bd7-4cbc0da91344",
+  "dataType": "audio",
+  "organisation": "Shellit",
+  "name": "enregistrement_audio_de_lentretien",
+  "label": "Enregistrement audio de l'entretien",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

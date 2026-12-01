@@ -1,0 +1,56 @@
+{
+  "id": "a612d61e-8db8-4b9d-89d0-14b09d49e5d2",
+  "name": "q46_sous_quelle_forme_prefereriezvous_recevoir_less_2_preferences",
+  "label": "Q46. Sous quelle forme préféreriez-vous recevoir l'ESS (2 préférences) ?",
+  "options": [
+    {
+      "id": "5651f6da-32a5-40aa-9cfc-a46db8822f27",
+      "name": "Cours magistral dispensé par l'enseignant en classe",
+      "value": "cours_magistral_dispense_par_lenseignant_en_classe",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "55dccc15-374c-4f48-abe3-7e8bb7d40173",
+      "name": "Ateliers animés par des pairs-éducateurs",
+      "value": "ateliers_animes_par_des_pairseducateurs",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "e1633725-cacc-415f-8b03-505a809b0a79",
+      "name": "Consultations individuelles avec une infirmière ou un médecin scolaire",
+      "value": "consultations_individuelles_avec_une_infirmiere_ou_un_medecin_scolaire",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "602ed082-f23a-49ca-a6e2-98491397d4ad",
+      "name": "Contenus numériques validés et adaptés",
+      "value": "contenus_numeriques_valides_et_adaptes",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "4fc9e9ce-5dd0-455c-a15d-ceac1e3aa459",
+      "name": "Groupes de discussion mixtes",
+      "value": "groupes_de_discussion_mixtes",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "762f3d95-ed3c-48ef-b6e2-4e6808812003",
+      "name": "Groupes de discussion séparés selon le sexe",
+      "value": "groupes_de_discussion_separes_selon_le_sexe",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "8ad46757-e0a3-42f3-8511-2695cb6436ec",
+      "name": "Semaines / journées culturelles et conférences",
+      "value": "semaines_journees_culturelles_et_conferences",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

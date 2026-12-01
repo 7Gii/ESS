@@ -1,0 +1,18 @@
+{
+  "id": "4bec902a-e496-44c4-81b4-3a64b8d1d74f",
+  "dataType": "comment",
+  "organisation": "Shellit",
+  "name": "q17_arrangements_informels_trouves_par_les_enseignants",
+  "label": "Q17. Arrangements informels trouvés par les enseignants",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

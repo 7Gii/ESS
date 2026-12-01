@@ -1,0 +1,35 @@
+{
+  "id": "a6c8e1df-62b7-4b4a-8e9e-95f977052898",
+  "name": "q21_avezvous_ete_victime_ou_temoin_de_harcelement_sexuel_dans_votre_etablissement",
+  "label": "Q21. Avez-vous été victime ou témoin de harcèlement sexuel dans votre établissement ?",
+  "options": [
+    {
+      "id": "c51ec825-52e6-44fa-b01c-06a1132b80f4",
+      "name": "Oui, j'en ai été victime",
+      "value": "oui_jen_ai_ete_victime",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "cf9148b2-1dbf-4e0a-89a5-0e14ca8b268a",
+      "name": "Oui, j'en ai été témoin",
+      "value": "oui_jen_ai_ete_temoin",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "29e910c4-7527-4c7c-8236-e298d701bab1",
+      "name": "Non",
+      "value": "non",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "d8b3cfda-8e1b-46c7-a049-96acd192c3c0",
+      "name": "Préfère ne pas répondre",
+      "value": "prefere_ne_pas_repondre",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

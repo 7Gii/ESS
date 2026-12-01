@@ -1,0 +1,42 @@
+{
+  "id": "1ad87bb8-3cf9-4c2d-9c38-508f66f581d0",
+  "name": "q27_les_contenus_dess_enseignes_sontils_adaptes_aux_realites_locales",
+  "label": "Q27. Les contenus d'ESS enseignés sont-ils adaptés aux réalités locales ?",
+  "options": [
+    {
+      "id": "9960b21d-5e86-4533-adec-28f7a7cb0145",
+      "name": "Oui, tout à fait",
+      "value": "oui_tout_a_fait",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "2039b306-262a-4420-9253-b6deb26472de",
+      "name": "Oui, dans l'ensemble",
+      "value": "oui_dans_lensemble",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "ecc9bc92-bd6e-4181-a766-b5fd502008fb",
+      "name": "Non, ils sont trop importés de contextes occidentaux",
+      "value": "non_ils_sont_trop_importes_de_contextes_occidentaux",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "d9ac46ec-325c-4e9c-a124-0c24f97b370f",
+      "name": "Non, ils sont trop superficiels ou incomplets",
+      "value": "non_ils_sont_trop_superficiels_ou_incomplets",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "58da8378-ad59-42bd-8810-affba55d4fab",
+      "name": "Je n'ai pas d'opinion sur ce point",
+      "value": "je_nai_pas_dopinion_sur_ce_point",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

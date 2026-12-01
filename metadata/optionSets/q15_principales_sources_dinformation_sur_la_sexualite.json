@@ -1,0 +1,77 @@
+{
+  "id": "45794b8c-6a60-4ec8-af22-bfcfd8598100",
+  "name": "q15_principales_sources_dinformation_sur_la_sexualite",
+  "label": "Q15. Principales sources d'information sur la sexualité",
+  "options": [
+    {
+      "id": "091b6d80-5975-4db3-89b6-ad15c05b43b2",
+      "name": "L'école (enseignants, programmes officiels)",
+      "value": "lecole_enseignants_programmes_officiels",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "ab90c0fe-f26d-426b-8d98-673f0446bf50",
+      "name": "Les parents ou tuteurs",
+      "value": "les_parents_ou_tuteurs",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "4e33a087-8482-4adf-a032-957bfeb38a36",
+      "name": "Les ami(e)s et camarades de classe",
+      "value": "les_amies_et_camarades_de_classe",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "66ab99f4-2a86-42b3-bcfa-a4268d6cb946",
+      "name": "Internet, réseaux sociaux",
+      "value": "internet_reseaux_sociaux",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "4d6ae691-792c-412f-8ca8-bb99c2fee922",
+      "name": "Les leaders religieux",
+      "value": "les_leaders_religieux",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "a77ac15b-3290-4edf-b62f-94e261d0d6be",
+      "name": "Radio",
+      "value": "radio",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "96d28245-fb31-443a-b814-689af2ed835f",
+      "name": "Télé",
+      "value": "tele",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "886c1ee7-9d1b-4539-93ae-6bef167d4999",
+      "name": "Journaux",
+      "value": "journaux",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "2dccc76e-048a-4dbf-acaa-67607912dc8e",
+      "name": "ONG",
+      "value": "ong",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "1c2fe71c-d8e5-432b-93b6-a679731cdfce",
+      "name": "Autres",
+      "value": "autres",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

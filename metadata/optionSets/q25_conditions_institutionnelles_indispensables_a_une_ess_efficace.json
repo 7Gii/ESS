@@ -1,0 +1,70 @@
+{
+  "id": "898de408-5b40-4d51-a1ab-f2d1b44a506c",
+  "name": "q25_conditions_institutionnelles_indispensables_a_une_ess_efficace",
+  "label": "Q25. Conditions institutionnelles indispensables à une ESS efficace",
+  "options": [
+    {
+      "id": "d6525ecc-b8bc-488a-a827-08f3bd020f4b",
+      "name": "Formation des enseignants sur l'ESS",
+      "value": "formation_des_enseignants_sur_less",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "27931fbc-7aef-4ac2-96d9-31ce6456b6cd",
+      "name": "Ancrage curriculaire",
+      "value": "ancrage_curriculaire",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "66229eb1-53dd-4093-8633-fa6ced875e9c",
+      "name": "Gouvernance et pilotage",
+      "value": "gouvernance_et_pilotage",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "a04eb427-7485-4015-925c-6b22275e1878",
+      "name": "Participation communautaire",
+      "value": "participation_communautaire",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "f53ed605-63e4-48f4-a256-9fbac0afe3c1",
+      "name": "Ressources et environnement scolaire",
+      "value": "ressources_et_environnement_scolaire",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "e6079670-a0e2-45b3-a22c-6721a4160495",
+      "name": "Cadre juridique et protection des acteurs",
+      "value": "cadre_juridique_et_protection_des_acteurs",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "44ecb63c-44b2-4f0a-9b18-31967705a27c",
+      "name": "Articulation école–système de santé",
+      "value": "articulation_ecolesysteme_de_sante",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "bf4bc191-a5a8-42de-94e5-d18098f5cb35",
+      "name": "Suivi, évaluation et redevabilité",
+      "value": "suivi_evaluation_et_redevabilite",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "20f71119-e4e2-425e-b4d0-197841ec1160",
+      "name": "Autres",
+      "value": "autres",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

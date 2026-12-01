@@ -1,0 +1,18 @@
+{
+  "id": "19c30a34-d279-4d9b-92ab-1659edccd3f2",
+  "dataType": "select_multiple",
+  "organisation": "Shellit",
+  "name": "q17_raisons_principales_de_levitement_de_certains_themes",
+  "label": "Q17. Raisons principales de l'évitement de certains thèmes",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "3b1fd47a-3ffe-4860-a1c2-b1b38838e635",
+  "tags": []
+}

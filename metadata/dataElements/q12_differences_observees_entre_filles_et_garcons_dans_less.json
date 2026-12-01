@@ -1,0 +1,18 @@
+{
+  "id": "d8146cb5-1f75-4c1e-b908-8f449aa84cfe",
+  "dataType": "comment",
+  "organisation": "Shellit",
+  "name": "q12_differences_observees_entre_filles_et_garcons_dans_less",
+  "label": "Q12. Différences observées entre filles et garçons dans l'ESS",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

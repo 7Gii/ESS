@@ -1,0 +1,18 @@
+{
+  "id": "f3953072-89f1-455a-b745-fa2a6f53b0ac",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q25_le_vih_peutil_etre_transmis_par_le_partage_de_seringues_ou_daiguilles",
+  "label": "Q25. Le VIH peut-il être transmis par le partage de seringues ou d'aiguilles ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "9a424a36-d3d8-4fc7-a65f-a006cfe1b424",
+  "tags": []
+}

@@ -1,0 +1,21 @@
+{
+  "id": "03c22e9b-4e8d-4b57-9f67-9a6a0ec1039e",
+  "name": "milieu",
+  "label": "Milieu",
+  "options": [
+    {
+      "id": "8167a558-a545-4041-a42e-af90c7159aae",
+      "name": "Urbain",
+      "value": "urbain",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "9d52cd1d-b7f0-4590-9256-c704cf44105c",
+      "name": "Rural",
+      "value": "rural",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

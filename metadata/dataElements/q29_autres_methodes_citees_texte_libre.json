@@ -1,0 +1,18 @@
+{
+  "id": "e26b33c2-80b5-4f78-9b83-77fa7cd9395d",
+  "dataType": "comment",
+  "organisation": "Shellit",
+  "name": "q29_autres_methodes_citees_texte_libre",
+  "label": "Q29. Autres méthodes citées (texte libre)",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

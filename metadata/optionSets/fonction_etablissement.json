@@ -1,0 +1,42 @@
+{
+  "id": "cdda900d-f28a-45e2-a746-c6a2f2a3618a",
+  "name": "fonction_etablissement",
+  "label": "Fonction dans l'établissement",
+  "options": [
+    {
+      "id": "ea9841d5-2123-49dd-8c2c-dbdf543e9e6d",
+      "name": "Enseignant(e)",
+      "value": "enseignant",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "6e931f7b-c144-4446-8b13-d110d1fc1097",
+      "name": "Direction / administration",
+      "value": "direction",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "f84ac316-bc57-4ce7-8e71-6e7ac71e9163",
+      "name": "Conseiller(ère) / surveillant(e)",
+      "value": "conseiller",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "1220483f-fa89-4761-8807-f018c002d3e1",
+      "name": "Infirmier(ère) scolaire",
+      "value": "infirmier",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "ab7ace41-61b1-4c5b-81ac-06e2ca099be7",
+      "name": "Autre",
+      "value": "autre",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

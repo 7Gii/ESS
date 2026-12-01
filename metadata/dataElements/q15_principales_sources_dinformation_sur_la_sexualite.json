@@ -1,0 +1,18 @@
+{
+  "id": "5690822e-2b2a-4687-81fe-3fee47a4b7fd",
+  "dataType": "select_multiple",
+  "organisation": "Shellit",
+  "name": "q15_principales_sources_dinformation_sur_la_sexualite",
+  "label": "Q15. Principales sources d'information sur la sexualité",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "45794b8c-6a60-4ec8-af22-bfcfd8598100",
+  "tags": []
+}

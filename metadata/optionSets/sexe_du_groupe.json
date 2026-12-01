@@ -1,0 +1,21 @@
+{
+  "id": "e78b4e28-b257-47e9-be76-841bd8c04346",
+  "name": "sexe_du_groupe",
+  "label": "Sexe du groupe",
+  "options": [
+    {
+      "id": "c80e5263-e8ce-4b96-9721-153c8a8e29a4",
+      "name": "Filles",
+      "value": "filles",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "aee96141-4e6b-492d-846a-656634a4fd20",
+      "name": "Garçons",
+      "value": "garcons",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "820b5a05-6e2b-4ac1-9f50-d80705a072f5",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "g2_avec_une_meilleure_education_sexuelle_a_lecole_jaurais_pris_de_meilleures_decisions",
+  "label": "G2. Avec une meilleure éducation sexuelle à l'école, j'aurais pris de meilleures décisions",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "222a3f78-f8e3-4fd9-970e-469a2c123e46",
+  "tags": []
+}

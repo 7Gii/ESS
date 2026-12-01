@@ -1,0 +1,18 @@
+{
+  "id": "13a2e45d-a187-460d-81a1-b63d315af6d3",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q8_avezvous_participe_a_des_activites_dess_organisees_par_une_ong_ou_une_association",
+  "label": "Q8. Avez-vous participé à des activités d'ESS organisées par une ONG ou une association ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "dfc2240d-172e-41a9-8367-851db510260d",
+  "tags": []
+}

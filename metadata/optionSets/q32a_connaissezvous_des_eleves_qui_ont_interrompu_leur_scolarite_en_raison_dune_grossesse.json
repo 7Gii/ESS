@@ -1,0 +1,28 @@
+{
+  "id": "8208e438-a305-4415-a994-5c9dd48d9686",
+  "name": "q32a_connaissezvous_des_eleves_qui_ont_interrompu_leur_scolarite_en_raison_dune_grossesse",
+  "label": "Q32a. Connaissez-vous des élèves qui ont interrompu leur scolarité en raison d'une grossesse ?",
+  "options": [
+    {
+      "id": "5d1d80bb-4374-404e-b6ce-58ebcb7e04d1",
+      "name": "Oui, plusieurs",
+      "value": "oui_plusieurs",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "c991e5a1-ba48-4843-a392-714696a33ffa",
+      "name": "Oui, une ou deux personnes",
+      "value": "oui_une_ou_deux_personnes",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "a8e74a08-3092-4bb9-bbd1-b42a0eed9728",
+      "name": "Non",
+      "value": "non",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

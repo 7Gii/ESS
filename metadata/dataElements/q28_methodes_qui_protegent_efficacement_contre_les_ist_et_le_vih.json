@@ -1,0 +1,18 @@
+{
+  "id": "ef67a721-3653-412f-a85f-f510b00642d4",
+  "dataType": "select_multiple",
+  "organisation": "Shellit",
+  "name": "q28_methodes_qui_protegent_efficacement_contre_les_ist_et_le_vih",
+  "label": "Q28. Méthodes qui protègent efficacement contre les IST et le VIH",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "327666cc-e885-45ae-9a2d-ccbbf4a50186",
+  "tags": []
+}

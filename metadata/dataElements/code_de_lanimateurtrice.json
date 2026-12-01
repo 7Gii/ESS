@@ -1,0 +1,18 @@
+{
+  "id": "d2831ca6-aaa2-4e4a-89f8-11391333d02f",
+  "dataType": "string",
+  "organisation": "Shellit",
+  "name": "code_de_lanimateurtrice",
+  "label": "Code de l'animateur(trice)",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

@@ -1,0 +1,18 @@
+{
+  "id": "25b3ecef-8cfa-4a45-8fe4-2a0ffdd8430b",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "d1_une_fille_qui_demande_a_son_partenaire_dutiliser_un_preservatif_est_mal_jugee",
+  "label": "D1. Une fille qui demande à son partenaire d'utiliser un préservatif est mal jugée",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "ccc05781-3773-4e1a-ada6-a3abf80eeed4",
+  "tags": []
+}

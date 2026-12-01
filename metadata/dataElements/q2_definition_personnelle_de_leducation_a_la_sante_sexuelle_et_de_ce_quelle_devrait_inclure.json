@@ -1,0 +1,18 @@
+{
+  "id": "74c1d539-0c79-4e90-8145-1d792a9d7345",
+  "dataType": "comment",
+  "organisation": "Shellit",
+  "name": "q2_definition_personnelle_de_leducation_a_la_sante_sexuelle_et_de_ce_quelle_devrait_inclure",
+  "label": "Q2. Définition personnelle de l'éducation à la santé sexuelle et de ce qu'elle devrait inclure",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

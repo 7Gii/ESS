@@ -1,0 +1,35 @@
+{
+  "id": "91c109cd-1a56-405e-8d41-fc8a9ba5be52",
+  "name": "q41_avezvous_deja_effectue_un_test_de_depistage_du_vih",
+  "label": "Q41. Avez-vous déjà effectué un test de dépistage du VIH ?",
+  "options": [
+    {
+      "id": "93c78e43-6e14-44cd-9cf2-e93bdf701771",
+      "name": "Oui, dans les 12 derniers mois",
+      "value": "oui_dans_les_12_derniers_mois",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "676c2ad3-914b-4e7a-a907-b964b34d01e8",
+      "name": "Oui, il y a plus d'un an",
+      "value": "oui_il_y_a_plus_dun_an",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "52c28c60-3628-4e1b-9b8c-e57773c4d588",
+      "name": "Non, jamais",
+      "value": "non_jamais",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "ca7a7039-3a1b-4e86-a20a-2a3765332d02",
+      "name": "Je voudrais le faire mais je ne sais pas comment",
+      "value": "je_voudrais_le_faire_mais_je_ne_sais_pas_comment",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

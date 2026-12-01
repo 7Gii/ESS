@@ -1,0 +1,70 @@
+{
+  "id": "6d67aa1e-f63c-4693-8e8d-42ea16dda687",
+  "name": "q10_sujets_abordes_lors_de_ces_cours_ou_activites",
+  "label": "Q10. Sujets abordés lors de ces cours ou activités",
+  "options": [
+    {
+      "id": "cb0eb1b1-bae7-447f-8a49-52e591426439",
+      "name": "Anatomie et physiologie sexuelle",
+      "value": "anatomie_et_physiologie_sexuelle",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "5dd39545-182e-4fe1-b81a-e3dcd5e41bf1",
+      "name": "Prévention du VIH/SIDA et des IST",
+      "value": "prevention_du_vihsida_et_des_ist",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "f22a60b6-98bb-402c-81c3-225d3b194dc5",
+      "name": "Contraception et planification familiale",
+      "value": "contraception_et_planification_familiale",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "7b3a0f58-b8f4-4909-8b4e-d13fe7a63ca6",
+      "name": "Grossesses non désirées / prévention",
+      "value": "grossesses_non_desirees_prevention",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "b125e061-29a6-4f06-bea3-bfdacdcc8126",
+      "name": "Consentement sexuel et violences",
+      "value": "consentement_sexuel_et_violences",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "f6c15842-7780-455f-b872-d6d6c2e6f383",
+      "name": "Égalité filles-garçons / genre",
+      "value": "egalite_fillesgarcons_genre",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "c6fb8c70-62bf-4ce6-b12d-879fcb3a0035",
+      "name": "Relations amoureuses et émotions",
+      "value": "relations_amoureuses_et_emotions",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "fd2ce0f1-bacf-46e0-a490-68226f4af05b",
+      "name": "Droits sexuels et reproductifs",
+      "value": "droits_sexuels_et_reproductifs",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "d03b73a3-e54b-4944-a857-e6bd60805fa4",
+      "name": "Aucun des sujets ci-dessus",
+      "value": "aucun_des_sujets_cidessus",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

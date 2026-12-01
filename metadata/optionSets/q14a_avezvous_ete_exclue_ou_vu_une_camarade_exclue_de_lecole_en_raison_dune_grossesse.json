@@ -1,0 +1,35 @@
+{
+  "id": "6542b211-f32a-40ca-81f7-74e4b528b718",
+  "name": "q14a_avezvous_ete_exclue_ou_vu_une_camarade_exclue_de_lecole_en_raison_dune_grossesse",
+  "label": "Q14a. Avez-vous été exclu(e) ou vu un(e) camarade exclu(e) de l'école en raison d'une grossesse ?",
+  "options": [
+    {
+      "id": "2ea507e2-f577-4777-8de0-b104e2babf75",
+      "name": "Oui, moi-même",
+      "value": "oui_moimeme",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "4b0e54a6-5bb7-42bc-a4e6-55e845687369",
+      "name": "Oui, une camarade",
+      "value": "oui_une_camarade",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "2798f85a-3294-4c09-a5fe-ee1697dfb226",
+      "name": "Non",
+      "value": "non",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "f469fa47-22ca-4f3e-b510-18ceecb59948",
+      "name": "Je ne sais pas",
+      "value": "je_ne_sais_pas",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

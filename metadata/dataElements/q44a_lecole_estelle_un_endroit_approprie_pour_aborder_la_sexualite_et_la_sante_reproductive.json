@@ -1,0 +1,18 @@
+{
+  "id": "1bd7fb94-f667-4667-a2ab-06588602486e",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q44a_lecole_estelle_un_endroit_approprie_pour_aborder_la_sexualite_et_la_sante_reproductive",
+  "label": "Q44a. L'école est-elle un endroit approprié pour aborder la sexualité et la santé reproductive ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "d1027c85-43eb-4135-8031-8084ea1a3192",
+  "tags": []
+}

@@ -1,0 +1,18 @@
+{
+  "id": "9c1a3a0a-2f8b-46a9-b9c8-f628c1c24e4d",
+  "name": "questionnaires_eleves_saisis",
+  "title": "Questionnaires élèves saisis",
+  "icon": "clipboard-list",
+  "space": 2,
+  "view": "default",
+  "goalExpression": "",
+  "type": "number",
+  "displayExpression": "showIndicator",
+  "valueExpression": "calculateValue",
+  "description": [
+    "Nombre de questionnaires élèves enregistrés sur cet appareil"
+  ],
+  "tags": [
+    "ess"
+  ]
+}

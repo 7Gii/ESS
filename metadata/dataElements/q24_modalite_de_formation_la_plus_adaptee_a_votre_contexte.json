@@ -1,0 +1,18 @@
+{
+  "id": "399c1d82-b395-43a0-9bfb-e91ce42febef",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q24_modalite_de_formation_la_plus_adaptee_a_votre_contexte",
+  "label": "Q24. Modalité de formation la plus adaptée à votre contexte",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "13f8da99-1527-4998-8014-2c7a8d3bac23",
+  "tags": []
+}

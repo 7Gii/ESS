@@ -1,0 +1,18 @@
+{
+  "id": "4f205f24-2e04-44d8-be53-93410d7651e5",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "sexe",
+  "label": "Sexe",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "603c5feb-d13b-4118-b336-b34d7b96aaf7",
+  "tags": []
+}

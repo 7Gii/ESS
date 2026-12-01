@@ -1,0 +1,18 @@
+{
+  "id": "8e9eda44-f748-4a70-b99f-2b8f74abea37",
+  "dataType": "audio",
+  "organisation": "Shellit",
+  "name": "enregistrement_audio_de_la_passation",
+  "label": "Enregistrement audio de la passation",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

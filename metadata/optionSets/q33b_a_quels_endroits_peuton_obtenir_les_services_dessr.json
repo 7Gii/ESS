@@ -1,0 +1,49 @@
+{
+  "id": "1ee0ade5-7d53-4782-904f-ee4c572acd07",
+  "name": "q33b_a_quels_endroits_peuton_obtenir_les_services_dessr",
+  "label": "Q33b. À quels endroits peut-on obtenir les services d'ESSR ?",
+  "options": [
+    {
+      "id": "9f30be91-592b-4d42-bc54-12043837f28b",
+      "name": "Centres de santé",
+      "value": "centres_de_sante",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "6d57bf31-f39c-4efb-be3f-03941c7124c4",
+      "name": "Écoles",
+      "value": "ecoles",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "5a42885c-ef06-4279-8653-f4b24e0eb478",
+      "name": "ONG",
+      "value": "ong",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "88b61d4d-7e30-4c45-b226-4eb878fc5a7f",
+      "name": "Maison",
+      "value": "maison",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "408acee8-8be0-48df-8268-7c9d4863d869",
+      "name": "Pharmacie",
+      "value": "pharmacie",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "37c55f7e-f0ac-4e11-8712-ca4ddd9b14a2",
+      "name": "Autre",
+      "value": "autre",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "36658e8f-e111-49f5-94c0-963893576151",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "fonction_etablissement",
+  "label": "Fonction dans l'établissement",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "cdda900d-f28a-45e2-a746-c6a2f2a3618a",
+  "tags": []
+}

@@ -1,0 +1,18 @@
+{
+  "id": "3a623aa1-a766-4f14-9ffc-e2e8975a3ed4",
+  "dataType": "comment",
+  "organisation": "Shellit",
+  "name": "q20_partenariat_necessaire_entre_etat_ong_communautes_religieuses_et_familles",
+  "label": "Q20. Partenariat nécessaire entre État, ONG, communautés religieuses et familles",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

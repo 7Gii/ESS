@@ -1,0 +1,18 @@
+{
+  "id": "9b9435d2-edef-4bbc-9594-7641fb1075de",
+  "dataType": "select_multiple",
+  "organisation": "Shellit",
+  "name": "q15_approches_pedagogiques_les_plus_utilisees_3_maximum",
+  "label": "Q15. Approches pédagogiques les plus utilisées (3 maximum)",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "0f759501-e63f-4aa0-bb3e-f31ddd94198c",
+  "tags": []
+}

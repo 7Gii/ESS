@@ -1,0 +1,18 @@
+{
+  "id": "438065ce-7b0a-4549-b8fb-86ddd97ace59",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q18_les_informations_trouvees_sur_internet_sontelles_fiables",
+  "label": "Q18. Les informations trouvées sur internet sont-elles fiables ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "80ad1a14-755a-4565-ae1e-037738b228ff",
+  "tags": []
+}

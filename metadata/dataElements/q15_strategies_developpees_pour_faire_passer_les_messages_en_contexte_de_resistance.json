@@ -1,0 +1,18 @@
+{
+  "id": "00f97ad9-4ebe-493f-b136-f6e0bb767634",
+  "dataType": "comment",
+  "organisation": "Shellit",
+  "name": "q15_strategies_developpees_pour_faire_passer_les_messages_en_contexte_de_resistance",
+  "label": "Q15. Stratégies développées pour faire passer les messages en contexte de résistance",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

@@ -1,0 +1,18 @@
+{
+  "id": "7723b307-7761-42d9-861d-3fbc8e874e95",
+  "dataType": "select_multiple",
+  "organisation": "Shellit",
+  "name": "q11_sujets_qui_manquent_le_plus_3_maximum",
+  "label": "Q11. Sujets qui manquent le plus (3 maximum)",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "e0b83cb8-6dd0-403f-b604-a0cb65c69a52",
+  "tags": []
+}

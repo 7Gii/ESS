@@ -1,0 +1,70 @@
+{
+  "id": "723e9ca8-3572-4499-b406-4a240ae1a977",
+  "name": "q20_facteurs_facilitant_la_mise_en_uvre_de_less_3_maximum",
+  "label": "Q20. Facteurs facilitant la mise en œuvre de l'ESS (3 maximum)",
+  "options": [
+    {
+      "id": "16ac5748-b3f9-4827-879d-2a013d68377c",
+      "name": "Une formation professionnelle continue de qualité",
+      "value": "une_formation_professionnelle_continue_de_qualite",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "2cd31745-6347-412e-bdf6-bb1ff3a92280",
+      "name": "Des supports pédagogiques adaptés et disponibles",
+      "value": "des_supports_pedagogiques_adaptes_et_disponibles",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "7fde8686-f961-4a25-988d-34c6bccea214",
+      "name": "Le soutien explicite de la direction de l'établissement",
+      "value": "le_soutien_explicite_de_la_direction_de_letablissement",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "5ba1e9e2-4caf-48c2-a58b-db576be56feb",
+      "name": "Une politique institutionnelle claire du MESTFP",
+      "value": "une_politique_institutionnelle_claire_du_mestfp",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "29a20d0f-561f-4c0b-9097-6d6f6ccd4572",
+      "name": "La collaboration avec des ONG ou professionnels de santé",
+      "value": "la_collaboration_avec_des_ong_ou_professionnels_de_sante",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "68a2a500-7840-44a4-8430-885f5791af5e",
+      "name": "La sensibilisation préalable des parents d'élèves",
+      "value": "la_sensibilisation_prealable_des_parents_deleves",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "fda0987c-308e-4037-bbbd-de225a276db7",
+      "name": "Des espaces de discussion sécurisés avec les collègues",
+      "value": "des_espaces_de_discussion_securises_avec_les_collegues",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "ebddf1db-1e71-440b-a56e-1f498c46246f",
+      "name": "Un cadrage culturel adapté au contexte béninois",
+      "value": "un_cadrage_culturel_adapte_au_contexte_beninois",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "3f504317-f56c-4b47-ab2e-e1b29c31af26",
+      "name": "Autre",
+      "value": "autre",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

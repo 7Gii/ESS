@@ -1,0 +1,18 @@
+{
+  "id": "278a2761-bb9e-47ed-9c27-05ed6619c413",
+  "dataType": "comment",
+  "organisation": "Shellit",
+  "name": "t4q11_qui_serait_la_personne_la_mieux_placee_pour_parler_de_sexualite_avec_vous_pourquoi",
+  "label": "T4-Q11. Qui serait la personne la mieux placée pour parler de sexualité avec vous ? Pourquoi ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

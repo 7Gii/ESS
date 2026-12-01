@@ -1,0 +1,18 @@
+{
+  "id": "55a0a734-bd39-4594-b29f-82653047661c",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q14_frequence_puberte_developpement_corporel_et_emotionnel",
+  "label": "Q14. Fréquence : puberté, développement corporel et émotionnel",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "371cebb2-a6f0-4d31-9ee2-da4693d76bcc",
+  "tags": []
+}

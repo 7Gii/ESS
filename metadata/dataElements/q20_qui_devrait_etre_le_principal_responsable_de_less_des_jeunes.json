@@ -1,0 +1,18 @@
+{
+  "id": "a30fcf71-ac46-4ef6-a12b-cea729849801",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q20_qui_devrait_etre_le_principal_responsable_de_less_des_jeunes",
+  "label": "Q20. Qui devrait être le principal responsable de l'ESS des jeunes ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "a7759aff-eda7-4f73-a4ee-c84843265a62",
+  "tags": []
+}

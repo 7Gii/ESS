@@ -1,0 +1,18 @@
+{
+  "id": "f2d899db-a2f0-4065-b7d8-efef503c3cdd",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q42_pour_les_filles_uniquement_avezvous_deja_eu_une_grossesse_non_desiree",
+  "label": "Q42. Pour les filles uniquement — avez-vous déjà eu une grossesse non désirée ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "fa784239-f248-47df-85ed-5de17b106c5f",
+  "tags": []
+}

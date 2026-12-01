@@ -1,0 +1,36 @@
+{
+  "id": "f8840e80-a124-415d-bec1-78f462b19035",
+  "name": "eleves_enquetes_par_commune",
+  "version": 1,
+  "title": "Élèves enquêtés par commune",
+  "description": "Questionnaires élèves par ville (commune d'enquête)",
+  "publicAccess": "VIEW",
+  "type": "BAR",
+  "definition": {
+    "data": [
+      {
+        "id": "questionnaires_eleves",
+        "kind": "SUBMISSIONS",
+        "label": "Questionnaires élèves",
+        "formId": "f1da46d1-ab65-4e07-ba1b-dc365a15d7b8"
+      }
+    ],
+    "layout": {
+      "rows": [
+        "ou"
+      ],
+      "columns": [
+        "dx"
+      ]
+    },
+    "period": {
+      "type": "COLLECTION",
+      "relative": "THIS_COLLECTION"
+    },
+    "orgUnit": {
+      "level": 1,
+      "units": [],
+      "userUnit": true
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "d670bbe2-7dae-433b-bc53-fdbea002c69c",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q34a_avezvous_deja_un_copain_une_copine",
+  "label": "Q34a. Avez-vous déjà un copain / une copine ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "0df847b4-39f8-4ca6-9bfc-a9fb36de503e",
+  "tags": []
+}

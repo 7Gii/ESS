@@ -1,0 +1,42 @@
+{
+  "ess_sudbenin_enquete_en_milieu_scolaire": {
+    "description": "Generated seed configuration for project 'ess_sudbenin_enquete_en_milieu_scolaire'.",
+    "users": 100,
+    "devices": {
+      "types": [
+        "Samsung A51 - Android",
+        "Tecno Spark - Android"
+      ],
+      "distribution": [
+        0.8,
+        0.2
+      ]
+    },
+    "orgUnits": [
+      {
+        "levelName": "ville",
+        "minCountPerParent": 1,
+        "maxCountPerParent": 1
+      },
+      {
+        "levelName": "ecole",
+        "minCountPerParent": 3,
+        "maxCountPerParent": 10
+      }
+    ],
+    "persons": {
+      "eleve": {
+        "minCountPerOrgUnit": 2,
+        "maxCountPerOrgUnit": 10
+      },
+      "personne_ressource_ecole": {
+        "minCountPerOrgUnit": 2,
+        "maxCountPerOrgUnit": 10
+      },
+      "personne_ressource_ville": {
+        "minCountPerOrgUnit": 2,
+        "maxCountPerOrgUnit": 10
+      }
+    }
+  }
+}

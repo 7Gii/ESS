@@ -1,0 +1,35 @@
+{
+  "id": "55e6ee94-a7f0-4c1a-8717-7e3f2067aa9d",
+  "name": "q16a_avezvous_deja_refuse_daborder_un_theme_dess_du_curriculum_officiel",
+  "label": "Q16a. Avez-vous déjà refusé d'aborder un thème d'ESS du curriculum officiel ?",
+  "options": [
+    {
+      "id": "2cebc08c-69d9-4084-86c3-ec47eb57a5a0",
+      "name": "Oui, souvent",
+      "value": "oui_souvent",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "440cede1-b480-4c52-a9df-e5ecffd033a9",
+      "name": "Oui, parfois",
+      "value": "oui_parfois",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "b8280e3a-d67a-45e3-9158-4a8f4cb75821",
+      "name": "Rarement",
+      "value": "rarement",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "a2b0645f-799c-438e-a7a4-ce0eef9f7b7c",
+      "name": "Jamais",
+      "value": "jamais",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

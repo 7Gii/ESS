@@ -1,0 +1,18 @@
+{
+  "id": "857829d5-8469-4ae0-8655-d5641e155b09",
+  "dataType": "select_multiple",
+  "organisation": "Shellit",
+  "name": "q33b_a_quels_endroits_peuton_obtenir_les_services_dessr",
+  "label": "Q33b. À quels endroits peut-on obtenir les services d'ESSR ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "1ee0ade5-7d53-4782-904f-ee4c572acd07",
+  "tags": []
+}

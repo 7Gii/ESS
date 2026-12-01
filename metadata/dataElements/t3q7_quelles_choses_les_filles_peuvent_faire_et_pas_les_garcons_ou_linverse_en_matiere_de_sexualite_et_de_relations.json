@@ -1,0 +1,18 @@
+{
+  "id": "8c33bd26-5007-41d2-afb2-05de6376f3eb",
+  "dataType": "comment",
+  "organisation": "Shellit",
+  "name": "t3q7_quelles_choses_les_filles_peuvent_faire_et_pas_les_garcons_ou_linverse_en_matiere_de_sexualite_et_de_relations",
+  "label": "T3-Q7. Quelles choses les filles peuvent faire et pas les garçons (ou l'inverse) en matière de sexualité et de relations ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

@@ -1,0 +1,51 @@
+{
+  "id": "05641ca0-3f6f-4a98-8057-f14ee95108ed",
+  "name": "repartition_par_sexe_des_eleves_enquetes",
+  "version": 1,
+  "title": "Répartition par sexe des élèves enquêtés",
+  "description": "Répartition par sexe des élèves enquêtés",
+  "publicAccess": "VIEW",
+  "type": "PIE",
+  "definition": {
+    "data": [
+      {
+        "id": "masculin",
+        "kind": "OPTION_COUNT",
+        "field": "sexe_eleve",
+        "label": "Masculin",
+        "formId": "f1da46d1-ab65-4e07-ba1b-dc365a15d7b8",
+        "option": "masculin"
+      },
+      {
+        "id": "feminin",
+        "kind": "OPTION_COUNT",
+        "field": "sexe_eleve",
+        "label": "Féminin",
+        "formId": "f1da46d1-ab65-4e07-ba1b-dc365a15d7b8",
+        "option": "feminin"
+      },
+      {
+        "id": "autre_nsp",
+        "kind": "OPTION_COUNT",
+        "field": "sexe_eleve",
+        "label": "Autre / Préfère ne pas répondre",
+        "formId": "f1da46d1-ab65-4e07-ba1b-dc365a15d7b8",
+        "option": "autre_nsp"
+      }
+    ],
+    "layout": {
+      "rows": [],
+      "columns": [
+        "dx"
+      ]
+    },
+    "period": {
+      "type": "COLLECTION",
+      "relative": "THIS_COLLECTION"
+    },
+    "orgUnit": {
+      "units": [],
+      "userUnit": true
+    }
+  }
+}

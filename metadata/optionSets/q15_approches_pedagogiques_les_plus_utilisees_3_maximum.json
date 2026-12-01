@@ -1,0 +1,63 @@
+{
+  "id": "0f759501-e63f-4aa0-bb3e-f31ddd94198c",
+  "name": "q15_approches_pedagogiques_les_plus_utilisees_3_maximum",
+  "label": "Q15. Approches pédagogiques les plus utilisées (3 maximum)",
+  "options": [
+    {
+      "id": "3efe3aed-fa51-45ea-a0c7-1ca65c163726",
+      "name": "Cours magistral",
+      "value": "cours_magistral",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "2bd5f03e-ae99-4fe5-9ca9-3674998bb89f",
+      "name": "Débat ou discussion ouverte en classe",
+      "value": "debat_ou_discussion_ouverte_en_classe",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "46c5feb7-48a7-47c0-a352-035313816110",
+      "name": "Travail en groupes",
+      "value": "travail_en_groupes",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "14badc34-026a-425a-b0a1-cf2f8114e9dd",
+      "name": "Projection de vidéos / supports audiovisuels",
+      "value": "projection_de_videos_supports_audiovisuels",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "b9417962-9daf-48d3-81dc-4dc90020b77c",
+      "name": "Jeux de rôle ou mises en situation",
+      "value": "jeux_de_role_ou_mises_en_situation",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "0e70ee20-92f4-45c5-8f75-f83a09e56585",
+      "name": "Lecture de documents / textes",
+      "value": "lecture_de_documents_textes",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "20ab850b-c3db-4567-ac7f-d4e2f1fd06e8",
+      "name": "Questions-réponses des élèves",
+      "value": "questionsreponses_des_eleves",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "4134c429-2334-4d66-9d90-41ef0f80d6eb",
+      "name": "Intervention d'un professionnel externe (médecin, ONG...)",
+      "value": "intervention_dun_professionnel_externe_medecin_ong",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

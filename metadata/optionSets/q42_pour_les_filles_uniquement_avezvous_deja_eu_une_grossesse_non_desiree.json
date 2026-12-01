@@ -1,0 +1,28 @@
+{
+  "id": "fa784239-f248-47df-85ed-5de17b106c5f",
+  "name": "q42_pour_les_filles_uniquement_avezvous_deja_eu_une_grossesse_non_desiree",
+  "label": "Q42. Pour les filles uniquement — avez-vous déjà eu une grossesse non désirée ?",
+  "options": [
+    {
+      "id": "feeb19e2-2419-4dda-a7cc-ae33e01eecab",
+      "name": "Oui",
+      "value": "oui",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "32ae5294-dc0e-49e6-accc-d7b585fc5d03",
+      "name": "Non",
+      "value": "non",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "a5a2518c-b679-4891-8fc3-b02e2cb8f4d6",
+      "name": "Sans objet",
+      "value": "sans_objet",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

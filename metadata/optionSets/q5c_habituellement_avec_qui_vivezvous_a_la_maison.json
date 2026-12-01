@@ -1,0 +1,42 @@
+{
+  "id": "6736ebfc-d1cb-4b5a-8187-07e9d8b003f0",
+  "name": "q5c_habituellement_avec_qui_vivezvous_a_la_maison",
+  "label": "Q5c. Habituellement, avec qui vivez-vous à la maison ?",
+  "options": [
+    {
+      "id": "22805443-010f-4cf3-bca3-01176295ad76",
+      "name": "Seul",
+      "value": "seul",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "c7741265-95ae-4339-9aaf-d58025244e56",
+      "name": "Père et mère",
+      "value": "pere_et_mere",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "1c06b5bc-e844-4712-9893-7c8239b2e206",
+      "name": "Mère",
+      "value": "mere",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "b9c1287a-be57-40bf-9abe-57981d603271",
+      "name": "Père",
+      "value": "pere",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "0f36c599-7acc-4638-8059-68f0a8569c85",
+      "name": "Autre parent/tuteur",
+      "value": "autre_parenttuteur",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

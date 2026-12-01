@@ -1,0 +1,18 @@
+{
+  "id": "03ecde4b-5ff5-4dae-9b65-84ad32d104b2",
+  "dataType": "comment",
+  "organisation": "Shellit",
+  "name": "q25_precisions_sur_les_conditions_institutionnelles",
+  "label": "Q25. Précisions sur les conditions institutionnelles",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

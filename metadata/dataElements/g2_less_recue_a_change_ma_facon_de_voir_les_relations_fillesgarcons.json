@@ -1,0 +1,18 @@
+{
+  "id": "69df031e-b733-4320-a376-d0143ba3196f",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "g2_less_recue_a_change_ma_facon_de_voir_les_relations_fillesgarcons",
+  "label": "G2. L'ESS reçue a changé ma façon de voir les relations filles-garçons",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "222a3f78-f8e3-4fd9-970e-469a2c123e46",
+  "tags": []
+}

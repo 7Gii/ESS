@@ -1,0 +1,70 @@
+{
+  "id": "c9f26087-37bd-4b7d-9c4a-bda358325d37",
+  "name": "q23_themes_prioritaires_de_formation_continue_souhaites_3_maximum",
+  "label": "Q23. Thèmes prioritaires de formation continue souhaités (3 maximum)",
+  "options": [
+    {
+      "id": "ee674713-9fd6-4492-a66b-7ebaffaf8d28",
+      "name": "Approches pédagogiques participatives pour l'ESS",
+      "value": "approches_pedagogiques_participatives_pour_less",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "90d53797-069a-4056-a024-9e9f12512946",
+      "name": "Droits sexuels et reproductifs des adolescents",
+      "value": "droits_sexuels_et_reproductifs_des_adolescents",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "6d4c3de6-8785-4681-a282-a3231bd8dab3",
+      "name": "Prise en charge des situations de grossesse scolaire",
+      "value": "prise_en_charge_des_situations_de_grossesse_scolaire",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "c398585a-1902-4021-8345-0004a124732e",
+      "name": "Prévention des violences sexuelles et du harcèlement",
+      "value": "prevention_des_violences_sexuelles_et_du_harcelement",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "34202759-079f-4694-915e-65064f1dee92",
+      "name": "Genre, masculinités et féminités dans l'éducation",
+      "value": "genre_masculinites_et_feminites_dans_leducation",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "14bebe69-a5b7-4f7d-a70c-1d312d0a7410",
+      "name": "Risques liés au numérique et à la sexualité en ligne",
+      "value": "risques_lies_au_numerique_et_a_la_sexualite_en_ligne",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "ae7b886a-ef57-4a8b-8148-411fe499aa2c",
+      "name": "Gestion des résistances des parents et de la communauté",
+      "value": "gestion_des_resistances_des_parents_et_de_la_communaute",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "37bb8180-717e-4c4e-a5d7-7faa168617a7",
+      "name": "Articulation entre normes culturelles / religieuses et santé publique",
+      "value": "articulation_entre_normes_culturelles_religieuses_et_sante_publique",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "f0c024b1-256a-4099-9767-cdbb9973af9e",
+      "name": "Autre",
+      "value": "autre",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

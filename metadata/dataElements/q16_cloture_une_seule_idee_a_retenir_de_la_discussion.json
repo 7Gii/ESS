@@ -1,0 +1,18 @@
+{
+  "id": "abbb4081-5855-405e-b2d3-896e02ec0532",
+  "dataType": "comment",
+  "organisation": "Shellit",
+  "name": "q16_cloture_une_seule_idee_a_retenir_de_la_discussion",
+  "label": "Q16. Clôture : une seule idée à retenir de la discussion",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

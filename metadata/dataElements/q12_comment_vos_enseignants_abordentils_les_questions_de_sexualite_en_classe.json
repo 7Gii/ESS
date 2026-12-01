@@ -1,0 +1,18 @@
+{
+  "id": "b31454b2-9d08-47af-9f31-c0bd95970b7d",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q12_comment_vos_enseignants_abordentils_les_questions_de_sexualite_en_classe",
+  "label": "Q12. Comment vos enseignants abordent-ils les questions de sexualité en classe ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "6d2cd0a5-ea40-472e-82d4-491899054c81",
+  "tags": []
+}

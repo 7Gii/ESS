@@ -1,0 +1,18 @@
+{
+  "id": "be4b454b-7eca-4472-9f26-283455772bf0",
+  "dataType": "string",
+  "organisation": "Shellit",
+  "name": "religion_declaree",
+  "label": "Religion déclarée",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

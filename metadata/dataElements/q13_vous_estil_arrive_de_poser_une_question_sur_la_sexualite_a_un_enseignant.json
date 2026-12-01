@@ -1,0 +1,18 @@
+{
+  "id": "1949cbed-24a2-4995-9967-5313d70fc633",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q13_vous_estil_arrive_de_poser_une_question_sur_la_sexualite_a_un_enseignant",
+  "label": "Q13. Vous est-il arrivé de poser une question sur la sexualité à un enseignant ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "90e630b3-4d06-4d89-8878-9559fdc01b57",
+  "tags": []
+}

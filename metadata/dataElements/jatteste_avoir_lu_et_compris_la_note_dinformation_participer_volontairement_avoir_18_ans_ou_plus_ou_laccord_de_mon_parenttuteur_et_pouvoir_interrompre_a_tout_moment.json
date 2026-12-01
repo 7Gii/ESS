@@ -1,0 +1,18 @@
+{
+  "id": "7c23179d-a262-466d-9237-5d733bc48252",
+  "dataType": "boolean",
+  "organisation": "Shellit",
+  "name": "jatteste_avoir_lu_et_compris_la_note_dinformation_participer_volontairement_avoir_18_ans_ou_plus_ou_laccord_de_mon_parenttuteur_et_pouvoir_interrompre_a_tout_moment",
+  "label": "J'atteste avoir lu et compris la note d'information, participer volontairement, avoir 18 ans ou plus ou l'accord de mon parent/tuteur, et pouvoir interrompre à tout moment",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

@@ -1,0 +1,70 @@
+{
+  "id": "f2299222-f844-4a45-80b2-ced9f001cc61",
+  "name": "q29_methodes_contraceptives_que_vous_connaissez",
+  "label": "Q29. Méthodes contraceptives que vous connaissez",
+  "options": [
+    {
+      "id": "6d323db4-a744-4d61-a614-7811617b468e",
+      "name": "Méthodes hormonales (pilule, implant, injection, patch, anneau)",
+      "value": "methodes_hormonales_pilule_implant_injection_patch_anneau",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "4500a2e8-5611-4da5-9dd2-a8a4ce5e3104",
+      "name": "Méthodes de barrière (préservatifs, diaphragme, cape, éponge)",
+      "value": "methodes_de_barriere_preservatifs_diaphragme_cape_eponge",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "5a9f9cf2-3129-4ffc-8cb4-ab52e6425e11",
+      "name": "Dispositifs intra-utérins (stérilet)",
+      "value": "dispositifs_intrauterins_sterilet",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "97660afb-b694-4d41-aee9-6bd430d6ae32",
+      "name": "Spermicides (gels, crèmes, ovules)",
+      "value": "spermicides_gels_cremes_ovules",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "d6feed87-a36e-4123-b02c-b220c043e9d9",
+      "name": "Méthodes naturelles (températures, Billings, calendrier, MAMA)",
+      "value": "methodes_naturelles_temperatures_billings_calendrier_mama",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "53a16710-5e68-48d4-bb47-8ec294a336df",
+      "name": "Contraception d'urgence (pilule du lendemain, DIU au cuivre)",
+      "value": "contraception_durgence_pilule_du_lendemain_diu_au_cuivre",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "a41281ea-47de-4451-92c0-166e27c9868b",
+      "name": "Méthodes chirurgicales (ligature des trompes, vasectomie)",
+      "value": "methodes_chirurgicales_ligature_des_trompes_vasectomie",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "b2fe766d-23dd-40b1-839c-7dbd7e71edca",
+      "name": "Méthodes émergentes (pilule ou gel masculin)",
+      "value": "methodes_emergentes_pilule_ou_gel_masculin",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "9214f7d6-7bc2-4015-aa40-c5b8659b21a1",
+      "name": "Autres",
+      "value": "autres",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

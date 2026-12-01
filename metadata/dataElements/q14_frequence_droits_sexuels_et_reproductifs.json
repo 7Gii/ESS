@@ -1,0 +1,18 @@
+{
+  "id": "0cb795ae-0438-450f-a995-11d7da87507a",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q14_frequence_droits_sexuels_et_reproductifs",
+  "label": "Q14. Fréquence : droits sexuels et reproductifs",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "371cebb2-a6f0-4d31-9ee2-da4693d76bcc",
+  "tags": []
+}

@@ -1,0 +1,35 @@
+{
+  "id": "00cb82b5-3faf-4c99-98b0-b8eb06396f05",
+  "name": "q44c_si_non_pourquoi",
+  "label": "Q44c. Si non, pourquoi ?",
+  "options": [
+    {
+      "id": "a96ecff8-ae02-4dde-a50d-1761b7da5a3b",
+      "name": "Contraire aux coutumes",
+      "value": "contraire_aux_coutumes",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "0f3fe7f5-7956-4bfa-bdf3-74db29b7921c",
+      "name": "Va pousser les élèves à aller très tôt à l'acte",
+      "value": "va_pousser_les_eleves_a_aller_tres_tot_a_lacte",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "c0990254-ede6-4711-99b3-1109877d6e6e",
+      "name": "Expose les enfants à la débauche / dépravation",
+      "value": "expose_les_enfants_a_la_debauche_depravation",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "3b025969-7594-45c5-83b2-834327d75b54",
+      "name": "Trop jeunes pour avoir ce genre d'information",
+      "value": "trop_jeunes_pour_avoir_ce_genre_dinformation",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "02c6f7e7-cc00-467b-9704-e59e6020f47e",
+  "dataType": "comment",
+  "organisation": "Shellit",
+  "name": "synthese_participative_idee_cle_retenue_question_sans_reponse",
+  "label": "Synthèse participative (idée clé retenue, question sans réponse)",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

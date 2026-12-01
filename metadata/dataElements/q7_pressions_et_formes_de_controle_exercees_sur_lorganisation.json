@@ -1,0 +1,18 @@
+{
+  "id": "d36897be-21bc-436d-99be-576ff97701c2",
+  "dataType": "comment",
+  "organisation": "Shellit",
+  "name": "q7_pressions_et_formes_de_controle_exercees_sur_lorganisation",
+  "label": "Q7. Pressions et formes de contrôle exercées sur l'organisation",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

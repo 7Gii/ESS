@@ -1,0 +1,42 @@
+{
+  "id": "dc5e5ff8-eeb3-49ea-9f4b-c9be2bba7d97",
+  "name": "q8_appartenance_religieuse_facultatif",
+  "label": "Q8. Appartenance religieuse (facultatif)",
+  "options": [
+    {
+      "id": "63731a36-c43e-4860-afc6-bed07c2743bd",
+      "name": "Chrétien(ne)",
+      "value": "chretienne",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "e4a91a8f-0a86-4325-a988-eaeeabc12e27",
+      "name": "Musulman(e)",
+      "value": "musulmane",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "1f9d2eb4-610e-474e-a5c1-97475f7a32da",
+      "name": "Pratiquant(e) vodoun / tradition locale",
+      "value": "pratiquante_vodoun_tradition_locale",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "8a604cef-b982-49bf-8423-1d6dce096cf3",
+      "name": "Aucune / non pratiquant(e)",
+      "value": "aucune_non_pratiquante",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "37007de5-2c2e-46e8-9d61-89b5ae943a83",
+      "name": "Autre",
+      "value": "autre",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

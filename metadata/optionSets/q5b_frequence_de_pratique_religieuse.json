@@ -1,0 +1,35 @@
+{
+  "id": "dae91f6d-b7cc-41e8-b3cf-c0ddf06f8a5d",
+  "name": "q5b_frequence_de_pratique_religieuse",
+  "label": "Q5b. Fréquence de pratique religieuse",
+  "options": [
+    {
+      "id": "bec2b76c-a0ef-47fe-88ca-c87bc327c9c7",
+      "name": "Très pratiquant(e)",
+      "value": "tres_pratiquante",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "114bd382-0a6a-4293-aa63-00c9e99b52b1",
+      "name": "Assez pratiquant(e)",
+      "value": "assez_pratiquante",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "694a512f-3b6a-4263-bbb4-7c1e61e0db15",
+      "name": "Peu pratiquant(e)",
+      "value": "peu_pratiquante",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "28e2d5ed-88eb-4a14-a152-9043f9377b69",
+      "name": "Pas du tout pratiquant(e)",
+      "value": "pas_du_tout_pratiquante",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

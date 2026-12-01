@@ -1,0 +1,18 @@
+{
+  "id": "32ee1459-b889-40ab-a841-1a7484aa3320",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q21_avezvous_ete_victime_ou_temoin_de_harcelement_sexuel_dans_votre_etablissement",
+  "label": "Q21. Avez-vous été victime ou témoin de harcèlement sexuel dans votre établissement ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "a6c8e1df-62b7-4b4a-8e9e-95f977052898",
+  "tags": []
+}

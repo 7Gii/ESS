@@ -1,0 +1,18 @@
+{
+  "id": "8df1ea42-58b2-44b8-b681-2e35061b44a8",
+  "dataType": "select_multiple",
+  "organisation": "Shellit",
+  "name": "q37_pourquoi_navezvous_pas_utilise_de_preservatif_lors_de_ce_rapport",
+  "label": "Q37. Pourquoi n'avez-vous pas utilisé de préservatif lors de ce rapport ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "b024ca6f-eb05-4813-b008-b5087e875326",
+  "tags": []
+}

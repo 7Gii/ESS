@@ -1,0 +1,18 @@
+{
+  "id": "d2c7ae6d-5655-4408-aa29-ad309deff1fc",
+  "dataType": "comment",
+  "organisation": "Shellit",
+  "name": "t3q8_quand_une_fille_ou_un_garcon_ne_respecte_pas_ces_normes_que_se_passetil",
+  "label": "T3-Q8. Quand une fille ou un garçon ne respecte pas ces normes, que se passe-t-il ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

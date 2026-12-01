@@ -1,0 +1,18 @@
+{
+  "id": "5c5b868b-269f-49d9-b35f-953338cbe750",
+  "dataType": "comment",
+  "organisation": "Shellit",
+  "name": "theme_2_less_a_lecole_ce_quon_vit_ce_quon_apprend",
+  "label": "Thème 2 — L'ESS à l'école : ce qu'on vit, ce qu'on apprend",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

@@ -1,0 +1,57 @@
+{
+  "id": "17456021-385f-42bb-9e9a-0585fd18bf93",
+  "name": "ecole",
+  "label": "École",
+  "icon": "school",
+  "level": 2,
+  "attributes": [
+    {
+      "key": "8d599859-e006-4b14-a350-9c2e821719b3",
+      "title": "Identification details",
+      "icon": "symbol-id-card",
+      "fields": [
+        {
+          "key": "ou_name",
+          "label": "Organisation Unit Name",
+          "dataType": "string",
+          "dataElementId": "52bff903-6135-4124-8ea0-ebafbb50d5db",
+          "required": true
+        },
+        {
+          "key": "type_etablissement",
+          "label": "Type d'établissement",
+          "dataType": "select_one",
+          "dataElementId": "fa657959-ad1e-4c3d-891c-6dfd59f8bf91",
+          "required": "true",
+          "placeholder": "",
+          "hint": "",
+          "requiredMessage": "This value is required",
+          "validationMessage": "The value is invalid"
+        },
+        {
+          "key": "milieu",
+          "label": "Milieu",
+          "dataType": "select_one",
+          "dataElementId": "20918b7f-d48a-47be-a1db-5136b047fd9d",
+          "required": "true",
+          "placeholder": "",
+          "hint": "",
+          "requiredMessage": "This value is required",
+          "validationMessage": "The value is invalid"
+        },
+        {
+          "key": "arrondissement",
+          "label": "Arrondissement",
+          "dataType": "string",
+          "dataElementId": "4c636800-e051-44e9-bede-e866be8d87d8",
+          "required": false,
+          "placeholder": "",
+          "hint": "",
+          "requiredMessage": "This value is required",
+          "validationMessage": "The value is invalid"
+        }
+      ]
+    }
+  ],
+  "dashboard": []
+}

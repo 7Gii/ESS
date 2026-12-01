@@ -1,0 +1,18 @@
+{
+  "id": "2b4aac38-ef45-46a7-b037-3a5f0cf99fe4",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q14b_avezvous_eu_lenvie_de_quitter_ou_vu_une_camarade_quitter_lecole_en_raison_dune_grossesse",
+  "label": "Q14b. Avez-vous eu l'envie de quitter, ou vu un(e) camarade quitter l'école en raison d'une grossesse ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "0df847b4-39f8-4ca6-9bfc-a9fb36de503e",
+  "tags": []
+}

@@ -1,0 +1,18 @@
+{
+  "id": "9ea8ce52-36eb-4487-a123-ae938444fcb4",
+  "dataType": "string",
+  "organisation": "Shellit",
+  "name": "q11_autre_sujet_manquant_preciser",
+  "label": "Q11. Autre sujet manquant (préciser)",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

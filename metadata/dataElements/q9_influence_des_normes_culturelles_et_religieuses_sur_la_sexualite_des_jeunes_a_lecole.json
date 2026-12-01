@@ -1,0 +1,18 @@
+{
+  "id": "0cc38fcb-c2f0-41ef-b377-0dc858b556df",
+  "dataType": "comment",
+  "organisation": "Shellit",
+  "name": "q9_influence_des_normes_culturelles_et_religieuses_sur_la_sexualite_des_jeunes_a_lecole",
+  "label": "Q9. Influence des normes culturelles et religieuses sur la sexualité des jeunes à l'école",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

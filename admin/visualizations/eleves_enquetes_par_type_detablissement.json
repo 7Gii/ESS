@@ -1,0 +1,59 @@
+{
+  "id": "2bd0c47d-e603-4596-aa2b-aeb6ae35b961",
+  "name": "eleves_enquetes_par_type_detablissement",
+  "version": 1,
+  "title": "Élèves enquêtés par type d'établissement",
+  "description": "Questionnaires élèves par type d'établissement (public / privé)",
+  "publicAccess": "VIEW",
+  "type": "COLUMN",
+  "definition": {
+    "data": [
+      {
+        "id": "public",
+        "kind": "OPTION_COUNT",
+        "field": "type_etablissement",
+        "label": "Public",
+        "formId": "f1da46d1-ab65-4e07-ba1b-dc365a15d7b8",
+        "option": "public"
+      },
+      {
+        "id": "prive_laic",
+        "kind": "OPTION_COUNT",
+        "field": "type_etablissement",
+        "label": "Privé laïc",
+        "formId": "f1da46d1-ab65-4e07-ba1b-dc365a15d7b8",
+        "option": "prive_laic"
+      },
+      {
+        "id": "prive_chretien",
+        "kind": "OPTION_COUNT",
+        "field": "type_etablissement",
+        "label": "Privé confessionnel (chrétien)",
+        "formId": "f1da46d1-ab65-4e07-ba1b-dc365a15d7b8",
+        "option": "prive_chretien"
+      },
+      {
+        "id": "prive_islamique",
+        "kind": "OPTION_COUNT",
+        "field": "type_etablissement",
+        "label": "Privé confessionnel (islamique)",
+        "formId": "f1da46d1-ab65-4e07-ba1b-dc365a15d7b8",
+        "option": "prive_islamique"
+      }
+    ],
+    "layout": {
+      "rows": [
+        "dx"
+      ],
+      "columns": []
+    },
+    "period": {
+      "type": "COLLECTION",
+      "relative": "THIS_COLLECTION"
+    },
+    "orgUnit": {
+      "units": [],
+      "userUnit": true
+    }
+  }
+}

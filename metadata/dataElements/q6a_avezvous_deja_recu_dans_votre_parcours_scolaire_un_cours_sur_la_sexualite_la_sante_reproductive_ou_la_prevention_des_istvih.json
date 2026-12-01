@@ -1,0 +1,18 @@
+{
+  "id": "c1e162d8-634d-4093-ada9-673abb894b28",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q6a_avezvous_deja_recu_dans_votre_parcours_scolaire_un_cours_sur_la_sexualite_la_sante_reproductive_ou_la_prevention_des_istvih",
+  "label": "Q6a. Avez-vous déjà reçu dans votre parcours scolaire un cours sur la sexualité, la santé reproductive ou la prévention des IST/VIH ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "0df847b4-39f8-4ca6-9bfc-a9fb36de503e",
+  "tags": []
+}

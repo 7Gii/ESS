@@ -1,0 +1,35 @@
+{
+  "id": "c2a8374a-da6e-4149-a89f-f900150e6fc3",
+  "name": "q12_estimezvous_avoir_recu_une_formation_suffisante_pour_aborder_less",
+  "label": "Q12. Estimez-vous avoir reçu une formation suffisante pour aborder l'ESS ?",
+  "options": [
+    {
+      "id": "b46b9519-8c69-46a7-a9e1-71ff13e742e3",
+      "name": "Tout à fait suffisante",
+      "value": "tout_a_fait_suffisante",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "c5ddbf99-f0d9-4d28-8535-69471b46cae9",
+      "name": "Plutôt suffisante",
+      "value": "plutot_suffisante",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "cc92c611-0348-4e32-8490-7045e0a691c3",
+      "name": "Plutôt insuffisante",
+      "value": "plutot_insuffisante",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "f0fdff70-3194-46cc-bdda-5ef6af31f93f",
+      "name": "Tout à fait insuffisante",
+      "value": "tout_a_fait_insuffisante",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

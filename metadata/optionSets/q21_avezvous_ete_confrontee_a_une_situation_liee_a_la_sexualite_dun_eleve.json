@@ -1,0 +1,28 @@
+{
+  "id": "be91ab1f-79f3-46da-a81d-01879d0bc2a4",
+  "name": "q21_avezvous_ete_confrontee_a_une_situation_liee_a_la_sexualite_dun_eleve",
+  "label": "Q21. Avez-vous été confronté(e) à une situation liée à la sexualité d'un élève ?",
+  "options": [
+    {
+      "id": "6460388e-9f59-4950-80f5-7b1e73c85d0a",
+      "name": "Oui, plusieurs fois",
+      "value": "oui_plusieurs_fois",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "4afd7f50-4c18-4880-b99a-19052fc85548",
+      "name": "Oui, une ou deux fois",
+      "value": "oui_une_ou_deux_fois",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "e9f1b727-5665-4007-a3fb-9e36ee33fae6",
+      "name": "Non, jamais",
+      "value": "non_jamais",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

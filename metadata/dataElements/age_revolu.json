@@ -1,0 +1,18 @@
+{
+  "id": "7fe7c8e6-69bd-455b-835b-9165c9ab9e84",
+  "dataType": "int",
+  "organisation": "Shellit",
+  "name": "age_revolu",
+  "label": "Âge (années révolues)",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

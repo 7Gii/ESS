@@ -1,0 +1,18 @@
+{
+  "id": "427641b5-59b5-43b7-b576-b97442647365",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q18_je_me_sens_a_laise_pour_discuter_de_sexualite_avec_mes_eleves",
+  "label": "Q18. Je me sens à l'aise pour discuter de sexualité avec mes élèves",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "6b971a0b-ef5a-4759-900d-8f0437b2a1a6",
+  "tags": []
+}

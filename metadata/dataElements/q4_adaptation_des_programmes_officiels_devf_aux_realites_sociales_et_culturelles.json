@@ -1,0 +1,18 @@
+{
+  "id": "e4bfff57-1b39-416c-ac9f-7663fbd5fdf9",
+  "dataType": "comment",
+  "organisation": "Shellit",
+  "name": "q4_adaptation_des_programmes_officiels_devf_aux_realites_sociales_et_culturelles",
+  "label": "Q4. Adaptation des programmes officiels d'EVF aux réalités sociales et culturelles",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

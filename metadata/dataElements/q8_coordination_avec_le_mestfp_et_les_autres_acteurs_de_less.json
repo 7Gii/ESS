@@ -1,0 +1,18 @@
+{
+  "id": "2067ae9d-5c16-4dc0-844b-8b8d20ea2085",
+  "dataType": "comment",
+  "organisation": "Shellit",
+  "name": "q8_coordination_avec_le_mestfp_et_les_autres_acteurs_de_less",
+  "label": "Q8. Coordination avec le MESTFP et les autres acteurs de l'ESS",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

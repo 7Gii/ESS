@@ -1,0 +1,18 @@
+{
+  "id": "bf5807f1-69ba-4178-bcac-3735bba8aa9a",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q41_avezvous_deja_effectue_un_test_de_depistage_du_vih",
+  "label": "Q41. Avez-vous déjà effectué un test de dépistage du VIH ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "91c109cd-1a56-405e-8d41-fc8a9ba5be52",
+  "tags": []
+}

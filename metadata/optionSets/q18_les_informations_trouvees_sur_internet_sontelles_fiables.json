@@ -1,0 +1,42 @@
+{
+  "id": "80ad1a14-755a-4565-ae1e-037738b228ff",
+  "name": "q18_les_informations_trouvees_sur_internet_sontelles_fiables",
+  "label": "Q18. Les informations trouvées sur internet sont-elles fiables ?",
+  "options": [
+    {
+      "id": "af9fc0b2-5578-4636-9df7-abb86c369527",
+      "name": "Oui, toujours ou presque",
+      "value": "oui_toujours_ou_presque",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "5133358b-d6ae-422e-b053-5679118c2e05",
+      "name": "Oui, la plupart du temps",
+      "value": "oui_la_plupart_du_temps",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "0ce92f4d-aaca-4267-9a12-e86c1019849d",
+      "name": "Rarement",
+      "value": "rarement",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "43b4e50d-b25e-433b-bccb-1b4ecc34f28b",
+      "name": "Non, pas du tout",
+      "value": "non_pas_du_tout",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "e0d3c852-ea6e-413e-ab41-ecaa34d2c135",
+      "name": "Je ne sais pas évaluer leur fiabilité",
+      "value": "je_ne_sais_pas_evaluer_leur_fiabilite",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

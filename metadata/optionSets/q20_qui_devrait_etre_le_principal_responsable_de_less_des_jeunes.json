@@ -1,0 +1,63 @@
+{
+  "id": "a7759aff-eda7-4f73-a4ee-c84843265a62",
+  "name": "q20_qui_devrait_etre_le_principal_responsable_de_less_des_jeunes",
+  "label": "Q20. Qui devrait être le principal responsable de l'ESS des jeunes ?",
+  "options": [
+    {
+      "id": "688b87ae-7dd9-4b3a-abbe-2b4de4bb2178",
+      "name": "L'école (les enseignants)",
+      "value": "lecole_les_enseignants",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "28b8a458-7391-4bc3-bcd5-eb6c9c0b1e12",
+      "name": "Les parents et la famille",
+      "value": "les_parents_et_la_famille",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "77febff1-ce33-47a0-ad22-fb8248ddccac",
+      "name": "Les centres de santé et médecins",
+      "value": "les_centres_de_sante_et_medecins",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "1f47939a-7ba7-40f2-afc7-f36301742b2e",
+      "name": "Les ONG et associations de jeunesse",
+      "value": "les_ong_et_associations_de_jeunesse",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "5bc7b606-0a7b-42fd-b159-c6c427ce2880",
+      "name": "Les leaders religieux",
+      "value": "les_leaders_religieux",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "7533e27b-43aa-42b9-8a0f-60954c37cdbd",
+      "name": "Les pairs-éducateurs",
+      "value": "les_pairseducateurs",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "82d3f0a7-c68c-4c16-a996-440c81fc2055",
+      "name": "Les médias",
+      "value": "les_medias",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "08cc08b4-f510-4e55-b6e0-2f9e80e8c144",
+      "name": "Autres",
+      "value": "autres",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

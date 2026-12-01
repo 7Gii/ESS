@@ -1,0 +1,49 @@
+{
+  "id": "6dd6b3c7-3485-4d4e-aa82-071a041255ef",
+  "name": "q7_dans_quelles_disciplines_ce_cours_atil_eu_lieu",
+  "label": "Q7. Dans quelle(s) discipline(s) ce cours a-t-il eu lieu ?",
+  "options": [
+    {
+      "id": "5b610ed3-b9e5-4150-b20a-bf4b459b19ca",
+      "name": "Sciences de la Vie et de la Terre (SVT)",
+      "value": "sciences_de_la_vie_et_de_la_terre_svt",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "af442155-0feb-4306-9b2b-7d28d4a8e4c2",
+      "name": "Économie Familiale et Sociale (EFS)",
+      "value": "economie_familiale_et_sociale_efs",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "0e55b632-caa3-4805-a718-3440517100da",
+      "name": "Français / Lettres",
+      "value": "francais_lettres",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "94ed2fb7-639f-484b-bdca-e4211698ef18",
+      "name": "Histoire-géographie",
+      "value": "histoiregeographie",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "fc1dc898-47ac-464a-9b14-8785346c7b6a",
+      "name": "Autre discipline",
+      "value": "autre_discipline",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "082c87f5-2903-436b-af33-47b943ec62e3",
+      "name": "Aucune — ce sujet n'a jamais été abordé en classe",
+      "value": "aucune_ce_sujet_na_jamais_ete_aborde_en_classe",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

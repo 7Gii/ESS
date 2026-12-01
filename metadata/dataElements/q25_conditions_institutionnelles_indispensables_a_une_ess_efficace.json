@@ -1,0 +1,18 @@
+{
+  "id": "069c038d-b366-45a1-90fb-5fd1490fb849",
+  "dataType": "select_multiple",
+  "organisation": "Shellit",
+  "name": "q25_conditions_institutionnelles_indispensables_a_une_ess_efficace",
+  "label": "Q25. Conditions institutionnelles indispensables à une ESS efficace",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "898de408-5b40-4d51-a1ab-f2d1b44a506c",
+  "tags": []
+}

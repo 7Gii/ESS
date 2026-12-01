@@ -1,0 +1,18 @@
+{
+  "id": "ec30f066-1341-45ea-99ed-fe1191b86ecb",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "discipline_principale",
+  "label": "Discipline principale enseignée",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "cf4812e8-f499-48a6-884c-b6220e6b2459",
+  "tags": []
+}

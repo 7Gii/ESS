@@ -1,0 +1,42 @@
+{
+  "id": "c3f48f79-e3de-4c2d-be56-b2772410f52c",
+  "name": "q5_appartenance_religieuse_principale",
+  "label": "Q5. Appartenance religieuse principale",
+  "options": [
+    {
+      "id": "ba17660f-de2f-426e-aa2b-358181d6bbc0",
+      "name": "Christianisme",
+      "value": "christianisme",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "eee9a02c-1989-45bf-93c5-e8029977eeb9",
+      "name": "Islam",
+      "value": "islam",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "1042aa28-854f-4bf0-852e-b78d665ca929",
+      "name": "Vodoun / religion traditionnelle",
+      "value": "vodoun_religion_traditionnelle",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "5d6a551a-153c-4918-b4df-113da3713410",
+      "name": "Aucune",
+      "value": "aucune",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "4ff84606-3262-4f74-a00d-3fb77d61bf6b",
+      "name": "Autre",
+      "value": "autre",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

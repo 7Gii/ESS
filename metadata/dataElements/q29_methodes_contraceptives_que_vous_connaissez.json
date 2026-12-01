@@ -1,0 +1,18 @@
+{
+  "id": "a1b88a70-2b07-4ec5-860a-ab7138efb6d2",
+  "dataType": "select_multiple",
+  "organisation": "Shellit",
+  "name": "q29_methodes_contraceptives_que_vous_connaissez",
+  "label": "Q29. Méthodes contraceptives que vous connaissez",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "f2299222-f844-4a45-80b2-ced9f001cc61",
+  "tags": []
+}

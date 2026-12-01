@@ -1,0 +1,18 @@
+{
+  "id": "905a7852-c7e2-479b-a7f1-39b136047fd4",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q5b_frequence_de_pratique_religieuse",
+  "label": "Q5b. Fréquence de pratique religieuse",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "dae91f6d-b7cc-41e8-b3cf-c0ddf06f8a5d",
+  "tags": []
+}

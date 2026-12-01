@@ -1,0 +1,42 @@
+{
+  "id": "6b971a0b-ef5a-4759-900d-8f0437b2a1a6",
+  "name": "q18_less_a_pleinement_sa_place_a_lecole_secondaire",
+  "label": "Q18. L'ESS a pleinement sa place à l'école secondaire",
+  "options": [
+    {
+      "id": "6ce4dae0-10b6-41b5-963b-12190082136d",
+      "name": "1 Pas du tout d'accord",
+      "value": "1_pas_du_tout_daccord",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "73b4054d-d263-4e6b-a8bc-69d29274a595",
+      "name": "2 Plutôt pas d'accord",
+      "value": "2_plutot_pas_daccord",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "310a7416-1400-469a-b44b-b67681ba05a6",
+      "name": "3 Neutre",
+      "value": "3_neutre",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "a2db33a5-c02c-4253-a105-b3b1a84374ee",
+      "name": "4 Plutôt d'accord",
+      "value": "4_plutot_daccord",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "b8fa4abf-4152-4725-8af4-6d4c1a248f29",
+      "name": "5 Tout à fait d'accord",
+      "value": "5_tout_a_fait_daccord",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

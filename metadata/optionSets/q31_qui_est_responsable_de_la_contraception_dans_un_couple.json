@@ -1,0 +1,35 @@
+{
+  "id": "3c8c6e1d-376b-473f-b581-0f27417a7320",
+  "name": "q31_qui_est_responsable_de_la_contraception_dans_un_couple",
+  "label": "Q31. Qui est responsable de la contraception dans un couple ?",
+  "options": [
+    {
+      "id": "010e386b-b84b-4d47-9246-bb4aff4af39b",
+      "name": "Principalement la femme / la fille",
+      "value": "principalement_la_femme_la_fille",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "0d81697f-145e-4292-8fc3-0d8139c2d283",
+      "name": "Principalement l'homme / le garçon",
+      "value": "principalement_lhomme_le_garcon",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "ea9a4763-15ce-4581-8b4d-df22e2f8ccb9",
+      "name": "Les deux, de façon égale",
+      "value": "les_deux_de_facon_egale",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "09c8fd62-1738-480e-8b07-1d6c1fad720d",
+      "name": "Je ne sais pas",
+      "value": "je_ne_sais_pas",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

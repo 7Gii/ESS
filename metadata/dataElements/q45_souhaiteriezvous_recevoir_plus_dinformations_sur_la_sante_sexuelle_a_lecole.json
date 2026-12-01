@@ -1,0 +1,18 @@
+{
+  "id": "6bdba4d0-77ff-46a0-b1d9-8482d9293429",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q45_souhaiteriezvous_recevoir_plus_dinformations_sur_la_sante_sexuelle_a_lecole",
+  "label": "Q45. Souhaiteriez-vous recevoir plus d'informations sur la santé sexuelle à l'école ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "bd300a2b-97da-4ed1-b7b1-f4620b6e8545",
+  "tags": []
+}

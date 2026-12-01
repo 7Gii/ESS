@@ -1,0 +1,18 @@
+{
+  "id": "d3ac3c68-f937-4317-935a-e088f41d3fab",
+  "dataType": "comment",
+  "organisation": "Shellit",
+  "name": "q6_principales_contraintes_et_obstacles_rencontres_dans_le_travail_sur_less",
+  "label": "Q6. Principales contraintes et obstacles rencontrés dans le travail sur l'ESS",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

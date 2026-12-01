@@ -1,0 +1,18 @@
+{
+  "id": "d91a6d1e-5bb1-4fb1-ad90-c85eb738c1f0",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "categorie_acteur",
+  "label": "Catégorie d'acteur",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "23c99ee2-09d2-4ba0-9d4c-91bff9fd605f",
+  "tags": []
+}

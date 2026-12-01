@@ -1,0 +1,18 @@
+{
+  "id": "a58bbd8f-e4dd-4090-b85e-e1cf49025b7a",
+  "dataType": "string",
+  "organisation": "Shellit",
+  "name": "q07_profession",
+  "label": "Q07. Profession",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

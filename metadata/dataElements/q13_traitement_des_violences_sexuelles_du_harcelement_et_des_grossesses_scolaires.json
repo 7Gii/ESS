@@ -1,0 +1,18 @@
+{
+  "id": "66989775-c38f-4ad9-a6fa-18ddfc8e803a",
+  "dataType": "comment",
+  "organisation": "Shellit",
+  "name": "q13_traitement_des_violences_sexuelles_du_harcelement_et_des_grossesses_scolaires",
+  "label": "Q13. Traitement des violences sexuelles, du harcèlement et des grossesses scolaires",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

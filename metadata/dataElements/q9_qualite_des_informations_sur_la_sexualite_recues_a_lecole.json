@@ -1,0 +1,18 @@
+{
+  "id": "befa04b3-0fd4-4b42-adbc-a31223fb6b76",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q9_qualite_des_informations_sur_la_sexualite_recues_a_lecole",
+  "label": "Q9. Qualité des informations sur la sexualité reçues à l'école",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "b3bd8591-09e7-4be0-9218-198b5d97ba6e",
+  "tags": []
+}

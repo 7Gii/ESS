@@ -1,0 +1,18 @@
+{
+  "id": "67a555f6-40dc-4dda-91ff-4f614259267b",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q15_source_la_plus_utilisee_rang_1",
+  "label": "Q15. Source la plus utilisée (rang 1)",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "45794b8c-6a60-4ec8-af22-bfcfd8598100",
+  "tags": []
+}

@@ -1,0 +1,28 @@
+{
+  "id": "93ef349e-dcf5-4453-b124-47a922feea24",
+  "name": "q24b_le_consentement_sexuel_estil_valable_quelle_que_soit_la_situation_chez_un_mineur_moins_de_18_ans",
+  "label": "Q24b. Le consentement sexuel est-il valable quelle que soit la situation chez un mineur (moins de 18 ans) ?",
+  "options": [
+    {
+      "id": "26952ee6-bb34-4ace-8ff6-523a3b9e0dfb",
+      "name": "Oui",
+      "value": "oui",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "e72e99e9-76d2-4f97-be72-294b3986b338",
+      "name": "Non",
+      "value": "non",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "7973c88b-81ed-4fc3-a10f-1a1579d1afd0",
+      "name": "Ne sait pas",
+      "value": "ne_sait_pas",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

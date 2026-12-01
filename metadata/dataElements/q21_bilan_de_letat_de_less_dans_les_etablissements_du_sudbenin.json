@@ -1,0 +1,18 @@
+{
+  "id": "89d62205-82a7-4062-976f-d92e8d076a9f",
+  "dataType": "comment",
+  "organisation": "Shellit",
+  "name": "q21_bilan_de_letat_de_less_dans_les_etablissements_du_sudbenin",
+  "label": "Q21. Bilan de l'état de l'ESS dans les établissements du Sud-Bénin",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

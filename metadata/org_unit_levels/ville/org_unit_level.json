@@ -1,0 +1,35 @@
+{
+  "id": "3a8c224c-ea35-4afc-9095-8d863d130f59",
+  "name": "ville",
+  "label": "Ville",
+  "icon": "map-pin",
+  "level": 1,
+  "attributes": [
+    {
+      "key": "7ad2f0b6-725f-4923-93d7-93d7caa436df",
+      "title": "Identification details",
+      "icon": "symbol-id-card",
+      "fields": [
+        {
+          "key": "ou_name",
+          "label": "Organisation Unit Name",
+          "dataType": "string",
+          "dataElementId": "52bff903-6135-4124-8ea0-ebafbb50d5db",
+          "required": true
+        },
+        {
+          "key": "departement",
+          "label": "Département",
+          "dataType": "select_one",
+          "dataElementId": "77002782-3174-412f-b8bd-ab8f78234361",
+          "required": "true",
+          "placeholder": "",
+          "hint": "",
+          "requiredMessage": "This value is required",
+          "validationMessage": "The value is invalid"
+        }
+      ]
+    }
+  ],
+  "dashboard": []
+}

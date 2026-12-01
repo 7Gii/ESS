@@ -1,0 +1,18 @@
+{
+  "id": "011b35af-5c40-4bc6-8790-fe2b3f2797ea",
+  "dataType": "select_multiple",
+  "organisation": "Shellit",
+  "name": "q44c_si_non_pourquoi",
+  "label": "Q44c. Si non, pourquoi ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "00cb82b5-3faf-4c99-98b0-b8eb06396f05",
+  "tags": []
+}

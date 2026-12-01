@@ -1,0 +1,18 @@
+{
+  "id": "c796d0bb-4fdd-401c-a5d4-b5ba18bfd6a9",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q30_la_contraception_durgence_peutelle_etre_utilisee_apres_un_rapport_non_protege",
+  "label": "Q30. La contraception d'urgence peut-elle être utilisée après un rapport non protégé ?",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "3e0a76f4-0d60-4992-bdd2-88981d75a78d",
+  "tags": []
+}

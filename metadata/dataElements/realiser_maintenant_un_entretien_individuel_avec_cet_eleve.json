@@ -1,0 +1,18 @@
+{
+  "id": "a728ab8d-cafc-4d33-b152-79b41574f5a9",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "realiser_maintenant_un_entretien_individuel_avec_cet_eleve",
+  "label": "Réaliser maintenant un entretien individuel avec cet élève",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "0df847b4-39f8-4ca6-9bfc-a9fb36de503e",
+  "tags": []
+}

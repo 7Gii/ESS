@@ -1,0 +1,18 @@
+{
+  "id": "3c6220b3-8fcb-4ef0-9056-f3629b1567bd",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q18_les_enseignants_sont_les_mieux_places_pour_dispenser_less_aux_eleves",
+  "label": "Q18. Les enseignants sont les mieux placés pour dispenser l'ESS aux élèves",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "6b971a0b-ef5a-4759-900d-8f0437b2a1a6",
+  "tags": []
+}

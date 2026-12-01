@@ -1,0 +1,35 @@
+{
+  "id": "90e630b3-4d06-4d89-8878-9559fdc01b57",
+  "name": "q13_vous_estil_arrive_de_poser_une_question_sur_la_sexualite_a_un_enseignant",
+  "label": "Q13. Vous est-il arrivé de poser une question sur la sexualité à un enseignant ?",
+  "options": [
+    {
+      "id": "172a6c12-d51f-49f3-8588-7f8c8aadb233",
+      "name": "Oui, et j'ai obtenu une réponse satisfaisante",
+      "value": "oui_et_jai_obtenu_une_reponse_satisfaisante",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "154142f9-f3fd-4c2b-909a-8debb5a733c6",
+      "name": "Oui, mais ma question a été ignorée ou mal reçue",
+      "value": "oui_mais_ma_question_a_ete_ignoree_ou_mal_recue",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "e5db0f68-c261-46e8-ad5c-d81d096dae20",
+      "name": "Non, j'aurais aimé mais je n'ai pas osé",
+      "value": "non_jaurais_aime_mais_je_nai_pas_ose",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "c06b18fb-773e-43db-8ce8-715031860bd4",
+      "name": "Non, parce que ce n'est pas approprié selon moi",
+      "value": "non_parce_que_ce_nest_pas_approprie_selon_moi",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

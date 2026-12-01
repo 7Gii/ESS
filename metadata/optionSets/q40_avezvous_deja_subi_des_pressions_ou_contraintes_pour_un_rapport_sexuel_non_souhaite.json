@@ -1,0 +1,28 @@
+{
+  "id": "de55ea02-03e3-4360-8308-0c98e562a4bc",
+  "name": "q40_avezvous_deja_subi_des_pressions_ou_contraintes_pour_un_rapport_sexuel_non_souhaite",
+  "label": "Q40. Avez-vous déjà subi des pressions ou contraintes pour un rapport sexuel non souhaité ?",
+  "options": [
+    {
+      "id": "268d7dfe-40be-411c-8486-34193c2a82f5",
+      "name": "Oui",
+      "value": "oui",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "256d537a-31ab-43cb-962a-2326bd12b389",
+      "name": "Non",
+      "value": "non",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "f4389a54-f8bb-40be-8b2d-5ff37576e194",
+      "name": "Préfère ne pas répondre",
+      "value": "prefere_ne_pas_repondre",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

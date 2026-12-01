@@ -1,0 +1,28 @@
+{
+  "id": "187f45e2-c729-4948-8e2d-c8181faf3bb1",
+  "name": "q36_avezvous_utilise_un_preservatif_lors_de_votre_dernier_rapport_sexuel",
+  "label": "Q36. Avez-vous utilisé un préservatif lors de votre dernier rapport sexuel ?",
+  "options": [
+    {
+      "id": "52cc92e6-430b-4cc7-b5f4-db2d15476e36",
+      "name": "Oui",
+      "value": "oui",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "98f9bca2-1606-4317-b3e4-fbf0e9263fc6",
+      "name": "Non",
+      "value": "non",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "16c03e04-284c-4c6e-9b34-a639a1c37e36",
+      "name": "Je ne me souviens pas",
+      "value": "je_ne_me_souviens_pas",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

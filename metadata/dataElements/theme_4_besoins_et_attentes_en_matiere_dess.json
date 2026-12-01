@@ -1,0 +1,18 @@
+{
+  "id": "c2cc4a64-be15-45c2-95b2-05b8a9f8a5a2",
+  "dataType": "comment",
+  "organisation": "Shellit",
+  "name": "theme_4_besoins_et_attentes_en_matiere_dess",
+  "label": "Thème 4 — Besoins et attentes en matière d'ESS",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

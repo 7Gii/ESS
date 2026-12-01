@@ -1,0 +1,42 @@
+{
+  "id": "ccc05781-3773-4e1a-ada6-a3abf80eeed4",
+  "name": "d1_une_fille_qui_parle_ouvertement_de_sexualite_manque_de_respect",
+  "label": "D1. Une fille qui parle ouvertement de sexualité manque de respect",
+  "options": [
+    {
+      "id": "1bf02b0f-281b-4221-8299-f7af41eafa63",
+      "name": "Tout à fait d'accord",
+      "value": "tout_a_fait_daccord",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "bed09719-dc3b-4701-b538-bbc9d022193e",
+      "name": "Plutôt d'accord",
+      "value": "plutot_daccord",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "6433a032-8bbc-4d52-a898-3b08fa150b3f",
+      "name": "Plutôt pas d'accord",
+      "value": "plutot_pas_daccord",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "5ff21a23-2ad4-47ec-96f2-8f645f75c23a",
+      "name": "Pas du tout d'accord",
+      "value": "pas_du_tout_daccord",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "1fa5a0d6-e928-4751-ad83-03916f7c0664",
+      "name": "Sans opinion",
+      "value": "sans_opinion",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

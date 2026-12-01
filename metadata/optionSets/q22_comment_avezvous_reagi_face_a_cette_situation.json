@@ -1,0 +1,56 @@
+{
+  "id": "d5e1edc7-be55-4a74-bb46-cc7235955476",
+  "name": "q22_comment_avezvous_reagi_face_a_cette_situation",
+  "label": "Q22. Comment avez-vous réagi face à cette situation ?",
+  "options": [
+    {
+      "id": "67762108-d825-452d-aea3-b772b70dcd47",
+      "name": "J'en ai parlé directement avec l'élève concerné(e)",
+      "value": "jen_ai_parle_directement_avec_leleve_concernee",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "990db6ae-973c-48de-8919-5437b42d8402",
+      "name": "J'ai orienté l'élève vers la direction ou l'administration",
+      "value": "jai_oriente_leleve_vers_la_direction_ou_ladministration",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "6b93d7a1-2544-497b-8aa5-70f65ac15a8d",
+      "name": "J'ai orienté l'élève vers un service de santé ou une ONG",
+      "value": "jai_oriente_leleve_vers_un_service_de_sante_ou_une_ong",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "13b92d95-9723-4a7b-9123-95be778ba8c6",
+      "name": "J'ai informé les parents",
+      "value": "jai_informe_les_parents",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "35a32780-f954-4211-ac0a-24d7961506f0",
+      "name": "Je n'ai rien fait, ne sachant pas comment réagir",
+      "value": "je_nai_rien_fait_ne_sachant_pas_comment_reagir",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "57a624eb-f9bc-4064-9dda-325b134f1f8d",
+      "name": "Je n'ai rien fait par crainte des conséquences",
+      "value": "je_nai_rien_fait_par_crainte_des_consequences",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "66ac10b1-911e-47a4-8b7f-d16473d612da",
+      "name": "Autre",
+      "value": "autre",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

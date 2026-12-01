@@ -1,0 +1,18 @@
+{
+  "id": "c9a88083-2cf1-401e-bf4a-96ff9182e463",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q14_frequence_consentement_et_relations_affectives_saines",
+  "label": "Q14. Fréquence : consentement et relations affectives saines",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "371cebb2-a6f0-4d31-9ee2-da4693d76bcc",
+  "tags": []
+}

@@ -1,0 +1,18 @@
+{
+  "id": "37809deb-959e-40eb-9c28-3b498532c157",
+  "dataType": "comment",
+  "organisation": "Shellit",
+  "name": "observations_de_lenqueteur",
+  "label": "Observations de l'enquêteur",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

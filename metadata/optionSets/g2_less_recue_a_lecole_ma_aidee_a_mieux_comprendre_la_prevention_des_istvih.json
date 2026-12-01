@@ -1,0 +1,42 @@
+{
+  "id": "222a3f78-f8e3-4fd9-970e-469a2c123e46",
+  "name": "g2_less_recue_a_lecole_ma_aidee_a_mieux_comprendre_la_prevention_des_istvih",
+  "label": "G2. L'ESS reçue à l'école m'a aidé(e) à mieux comprendre la prévention des IST/VIH",
+  "options": [
+    {
+      "id": "cbdf4cab-ba04-4f74-b433-29b2c39192cd",
+      "name": "Tout à fait d'accord",
+      "value": "tout_a_fait_daccord",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "dc6ee6f6-8bdb-4069-a07e-25aaebacd767",
+      "name": "Plutôt d'accord",
+      "value": "plutot_daccord",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "59ffd0f9-f19c-4d2c-b0f7-87ed8bf62333",
+      "name": "Plutôt pas d'accord",
+      "value": "plutot_pas_daccord",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "f8b37484-3183-40f1-a6c3-0ba072b9d8f0",
+      "name": "Pas du tout d'accord",
+      "value": "pas_du_tout_daccord",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "bbf79ba8-2ca1-4878-9a14-88dcca508e71",
+      "name": "Sans objet",
+      "value": "sans_objet",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

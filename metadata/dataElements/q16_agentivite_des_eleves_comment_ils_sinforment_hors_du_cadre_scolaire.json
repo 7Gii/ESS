@@ -1,0 +1,18 @@
+{
+  "id": "1e3f5bb4-0bc4-46f8-a3fb-ed3e53c9a4da",
+  "dataType": "comment",
+  "organisation": "Shellit",
+  "name": "q16_agentivite_des_eleves_comment_ils_sinforment_hors_du_cadre_scolaire",
+  "label": "Q16. Agentivité des élèves : comment ils s'informent hors du cadre scolaire",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": null,
+  "tags": []
+}

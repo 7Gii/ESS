@@ -1,0 +1,35 @@
+{
+  "id": "7f83bcf8-8f96-4786-975d-fed07078ede0",
+  "name": "q13_le_curriculum_officiel_de_votre_discipline_contientil_des_contenus_dess",
+  "label": "Q13. Le curriculum officiel de votre discipline contient-il des contenus d'ESS ?",
+  "options": [
+    {
+      "id": "33209c73-0ee4-411e-8ef5-96a6b3616993",
+      "name": "Oui, explicitement",
+      "value": "oui_explicitement",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "802ce298-99fc-470a-adbf-2704fc43375a",
+      "name": "Oui, implicitement (thèmes transversaux)",
+      "value": "oui_implicitement_themes_transversaux",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "5b633ab2-fdda-43b5-b973-06549908a7af",
+      "name": "Non",
+      "value": "non",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "5bbc8e99-306c-4f07-9f5f-aaa198c55e54",
+      "name": "Je ne sais pas",
+      "value": "je_ne_sais_pas",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

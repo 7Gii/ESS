@@ -1,0 +1,28 @@
+{
+  "id": "a53b20c5-d785-4a7e-9eed-f0be1adeabaa",
+  "name": "q27_existetil_un_medicament_qui_guerit_definitivement_le_vihsida",
+  "label": "Q27. Existe-t-il un médicament qui guérit définitivement le VIH/SIDA ?",
+  "options": [
+    {
+      "id": "c4806e56-a073-429c-9efe-e3570895614d",
+      "name": "Oui",
+      "value": "oui",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "01e1816e-659b-455a-9665-0b87b73b22e0",
+      "name": "Non, mais des médicaments permettent de contrôler la maladie (antirétroviraux)",
+      "value": "non_mais_des_medicaments_permettent_de_controler_la_maladie_antiretroviraux",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "811a7133-4811-424c-b5f7-4c8b23ff9d27",
+      "name": "Je ne sais pas",
+      "value": "je_ne_sais_pas",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

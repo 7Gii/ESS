@@ -1,0 +1,75 @@
+{
+  "id": "e3cec859-fb63-40c1-9d3c-0bbd3e0c6288",
+  "name": "eleve",
+  "label": "Élève",
+  "icon": "eleve",
+  "orgUnitLevelId": "17456021-385f-42bb-9e9a-0585fd18bf93",
+  "attributes": [
+    {
+      "key": "f2b490d1-42d2-485b-bc5a-f9714f6a1886",
+      "title": "Identification Details",
+      "icon": "symbol-id-card",
+      "fields": [
+        {
+          "key": "person_name",
+          "label": "Person Full Name",
+          "dataType": "string",
+          "dataElementId": "abb51cfa-d57b-4bee-af38-4ed22e2729fd",
+          "required": true
+        },
+        {
+          "key": "person_gender",
+          "label": "Gender",
+          "dataType": "select_one",
+          "dataElementId": "17fea262-eed0-4a51-a00b-7d98cfbac120"
+        },
+        {
+          "key": "birthdate",
+          "label": "Date of Birth",
+          "dataType": "date",
+          "dataElementId": "6198a2c5-6eea-408b-a8e2-a2198cdd4dca"
+        },
+        {
+          "key": "person_is_deceased",
+          "label": "Is Deceased",
+          "dataType": "boolean",
+          "dataElementId": "b62d0731-213b-4924-a067-fc6976a78b78"
+        },
+        {
+          "key": "sexe",
+          "label": "Sexe",
+          "dataType": "select_one",
+          "dataElementId": "4f205f24-2e04-44d8-be53-93410d7651e5",
+          "required": "true",
+          "placeholder": "",
+          "hint": "",
+          "requiredMessage": "This value is required",
+          "validationMessage": "The value is invalid"
+        },
+        {
+          "key": "age_revolu",
+          "label": "Âge (années révolues)",
+          "dataType": "int",
+          "dataElementId": "7fe7c8e6-69bd-455b-835b-9165c9ab9e84",
+          "required": "true",
+          "placeholder": "",
+          "hint": "",
+          "requiredMessage": "This value is required",
+          "validationMessage": "The value is invalid"
+        },
+        {
+          "key": "classe",
+          "label": "Classe",
+          "dataType": "select_one",
+          "dataElementId": "e649090a-11f5-4f2d-acb2-8d0acaa86942",
+          "required": "true",
+          "placeholder": "",
+          "hint": "",
+          "requiredMessage": "This value is required",
+          "validationMessage": "The value is invalid"
+        }
+      ]
+    }
+  ],
+  "dashboard": []
+}

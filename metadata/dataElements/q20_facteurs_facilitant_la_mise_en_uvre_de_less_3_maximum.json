@@ -1,0 +1,18 @@
+{
+  "id": "8c7383e6-30aa-4458-8b94-baadf33ca2ed",
+  "dataType": "select_multiple",
+  "organisation": "Shellit",
+  "name": "q20_facteurs_facilitant_la_mise_en_uvre_de_less_3_maximum",
+  "label": "Q20. Facteurs facilitant la mise en œuvre de l'ESS (3 maximum)",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "723e9ca8-3572-4499-b406-4a240ae1a977",
+  "tags": []
+}

@@ -1,0 +1,63 @@
+{
+  "id": "b024ca6f-eb05-4813-b008-b5087e875326",
+  "name": "q37_pourquoi_navezvous_pas_utilise_de_preservatif_lors_de_ce_rapport",
+  "label": "Q37. Pourquoi n'avez-vous pas utilisé de préservatif lors de ce rapport ?",
+  "options": [
+    {
+      "id": "1b1a148a-97bb-4a88-84f6-4a75c1cf3b50",
+      "name": "Je n'en avais pas sur moi",
+      "value": "je_nen_avais_pas_sur_moi",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "355296c7-1028-46bc-be24-adbfd6a7c359",
+      "name": "Mon partenaire a refusé",
+      "value": "mon_partenaire_a_refuse",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "8d1b64f3-eb8f-4bea-b3b6-cd2afb670c0a",
+      "name": "Je n'osais pas en demander un",
+      "value": "je_nosais_pas_en_demander_un",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "616ca275-1760-4d08-97db-0bbf182c174d",
+      "name": "Je faisais confiance à mon partenaire",
+      "value": "je_faisais_confiance_a_mon_partenaire",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "2648fb35-3965-4015-b8dd-e575c990cfe6",
+      "name": "Je pensais que ce n'était pas nécessaire",
+      "value": "je_pensais_que_ce_netait_pas_necessaire",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "abb78969-8dba-4afa-9d00-773f5099fb73",
+      "name": "Je ne savais pas comment l'utiliser correctement",
+      "value": "je_ne_savais_pas_comment_lutiliser_correctement",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "1219984a-2444-452b-8a35-4b7f48c9d0c3",
+      "name": "Raison culturelle ou religieuse",
+      "value": "raison_culturelle_ou_religieuse",
+      "nameAudio": null,
+      "icon": null
+    },
+    {
+      "id": "4185bd2b-dc5c-423f-b232-f47fdfdd72cc",
+      "name": "Sans objet (j'ai utilisé un préservatif)",
+      "value": "sans_objet_jai_utilise_un_preservatif",
+      "nameAudio": null,
+      "icon": null
+    }
+  ]
+}

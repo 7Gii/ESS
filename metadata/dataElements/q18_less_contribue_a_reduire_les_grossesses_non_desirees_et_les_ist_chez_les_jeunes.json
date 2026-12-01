@@ -1,0 +1,18 @@
+{
+  "id": "f8d8b87d-7902-4e54-8a6a-f72dcfe01117",
+  "dataType": "select_one",
+  "organisation": "Shellit",
+  "name": "q18_less_contribue_a_reduire_les_grossesses_non_desirees_et_les_ist_chez_les_jeunes",
+  "label": "Q18. L'ESS contribue à réduire les grossesses non désirées et les IST chez les jeunes",
+  "icon": "symbol-string",
+  "description": "",
+  "placeholder": "",
+  "hint": "",
+  "requiredMessage": "This value is required",
+  "validationMessage": "The value is invalid",
+  "defaultValue": "(app) => ''",
+  "calculationExpression": null,
+  "isConfidential": false,
+  "optionSetId": "6b971a0b-ef5a-4759-900d-8f0437b2a1a6",
+  "tags": []
+}
